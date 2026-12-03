@@ -1,0 +1,28 @@
+{
+  "version": 2026120301,
+  "updatedAt": "2026-12-03T06:56:16.295Z",
+  "source": "agent:availability.json",
+  "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
+  "items": [
+    {
+      "team": "Arsenal",
+      "attack": 0.87,
+      "defence": 1.02,
+      "note": "伤停：Bukayo Saka 伤缺；Declan Rice 存疑"
+    },
+    {
+      "team": "Chelsea",
+      "attack": 0.97,
+      "defence": 1.1,
+      "note": "伤停：Reece James 停赛；Wesley Fofana 伤缺"
+    }
+  ],
+  "meta": {
+    "competitions": {
+      "epl": 2
+    },
+    "competitionsIncluded": [
+      "epl"
+    ]
+  }
+}

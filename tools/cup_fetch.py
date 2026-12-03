@@ -67,11 +67,17 @@ def main(argv=None):
     ap.add_argument("--start", required=True)
     ap.add_argument("--end", required=True)
     ap.add_argument("--workers", type=int, default=2)
+    ap.add_argument("--weekdays", default="",
+                    help="只扫这些星期几（0=周一 … 6=周日，逗号分隔）；留空扫全部")
     args = ap.parse_args(argv)
 
     start = datetime.date.fromisoformat(args.start)
     end = datetime.date.fromisoformat(args.end)
     days = [start + datetime.timedelta(days=i) for i in range((end - start).days + 1)]
+    if args.weekdays:
+        allowed = {int(item) for item in args.weekdays.split(",") if item.strip()}
+        days = [d for d in days if d.weekday() in allowed]
+        print("按星期过滤 %s，保留 %d 天" % (args.weekdays, len(days)))
     print("扫描 %d 天：%s ~ %s（并发 %d）" % (len(days), start, end, args.workers))
 
     payloads = {}

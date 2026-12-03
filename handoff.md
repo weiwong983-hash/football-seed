@@ -17,6 +17,20 @@
 
 ## 2026-12-03
 
+### 19:20 主导（质检切换 v1 细则 + 数据放行）
+
+- 质检口径切换：不再用旧 `qc_seed.py` 的自拟 10 条，改按《足球质检规则细则 v1》执行——P0 三道前置闸门（可解析 / 体积合理 / 字段齐全）+ R1~R8 八条，**全过才标 `trusted` 推送，任一不过即退回并列出规则号、队、球员、实际值与期望值**
+- 细则原文入库：`docs/足球质检规则细则_v1.md`（与飞书那份同源，148 行），以后口径以它为准，改规则先改这份
+- 质检器入库：`tools/qc_v1.py` + `tools/qc_config.json`（阈值、状态权重、区间、窗口都在配置里，不写死在代码）
+  - 用法：`python tools/qc_v1.py --seed lineup_seed.json --prev <上一版> --avail <availability.json> --brief <latest.md> --remote <远端 seed> --out qc/`
+  - 退出码 0=trusted / 1=有规则不过 / 2=P0 拦截，三种非 0 都不推
+- 本轮结果（seed `2026120307`，73 队 / 13,193 B）：**8 条全过，trust=trusted，0 问题 0 待核**，报告落 `qc/qc_report_2026120307.json`、人读版 `qc/qc_summary_2026120307.md`
+  - R1 逐名核了 226 名（ESPN 公开 roster），其中 3 名靠第二、第三来源确认：`Cala`＝Álex Calatrava（ESPN 球员页 firstName/lastName 即 Álex Calatrava、team Espanyol）、Mateo Joseph（球员页 team 仍是 Leeds United，只是 squad 列表未收录）、Enzo Koffi（Le Havre AC）
+  - R6 三方一致：本地产出、仓库入库、简报引用同一版 307，sha256 `909243bd…66d116d1`，与 306 之间只差巴列卡诺一队，R7 判定为可解释差异
+- 顺手修的两处（都是质检器自己的毛病，与数据无关）：R1 名字匹配之前把「名单未收录」误判成「挂错队」；R5 的语法与状态冲突判断会引用循环外变量
+- 数据层待办（需抓取侧改，不是本次放行条件）：`refresh.py` 的 `notes[:6]` 仍在截断备注，6 队共 11 人（Bayern 3 / 多特 1 / Bournemouth 2 / HSV 1 / Hoffenheim 2 / Le Havre 2）在备注里但源条目没补齐；v1 只当观察项，不计入闸门
+- 出包侧注意：本轮种子未变（仍是 307，远端 blob 未动），**不需要因此重出包**；要重出时照 18:45 那三步，且新加一道——出包前可顺手跑一次 `qc_v1.py` 对着随包 seed 复核
+
 ### 18:45 主导（审核回推 + 数据推送）
 
 - 审核 preflight 1.1：C1 七种情形（正常/未bump/只改code/只改尾号/尾号+2/`.999→.0`进位/进位但code错）、C2 三种、C3、C6 四种全部复跑，判定与预期一致，上一轮的三处修正确实生效

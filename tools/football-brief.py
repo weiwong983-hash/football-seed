@@ -103,7 +103,7 @@ SYS_PROMPT = """你是足球赛前简报编辑。输入是若干场比赛的结�
 7. 若某队“伤停修正”的进攻或防守调整绝对值 ≥10%，必须用一句话点出，数字照抄输入。
 8. 每场用二级标题「## 主队 vs 客队（联赛，北京时间 时间）」，正文一段。
 9. 若输入里有「市场对比」，用一句话并列写出「纯模型」与「市场去水」的胜平负百分比，并说明最终概率是按给定「市场权重」融合后的结果；不要自行计算差值、不要做任何加减。若输入写「未提供市场赔率」，正文不要出现市场、赔率、盘口等字样。
-10. 标了「杯赛」的场次，正文只写模型概率和两队攻防强弱，禁止把杯赛概率和联赛概率横向比较，禁止说「数据样本充足」这类结论；样本年份与场次只能照抄输入的「口径」字段。"""
+10. 标了「杯赛」的场次，正文只写模型概率和两队攻防强弱，禁止把杯赛概率和联赛概率横向比较，禁止说「数据样本充足」这类结论；样本年份与场次只能照抄输入的「口径」字段。整篇简报禁止出现「样本」「波动」「状态起伏」「主场优势」「实力差距」等定性词，只允许照抄输入里的数字与事实。"""
 
 
 def log(msg):
@@ -264,10 +264,13 @@ def fixtures(conf, days=2, now=None):
 
 CUP_SOURCES = [
     ("欧冠", "uefa.champions", "ucl"),
+    ("欧联杯", "uefa.europa", "europa"),
 ]
 _CUP_TEAMS = {}
 _CUP_MODELS = {}
 _LEAGUE_TEAMS = None
+_LEAGUE_LABELS = {"epl": "英超", "laliga": "西甲", "seriea": "意甲",
+                  "bundesliga": "德甲", "ligue1": "法甲"}
 _LEAGUE_FILES = {
     "epl": "models/leagues/epl.json",
     "laliga": "models/leagues/laliga.json",
@@ -318,25 +321,54 @@ def league_teams():
     return _LEAGUE_TEAMS
 
 
+def cup_to_cup_prior(raw, cup_id):
+    """目标杯赛没有该队时，从另一项欧战借参数（按 crossPrior 偏移换算）。"""
+    if cup_id == "ucl":
+        source_id, sign = "europa", 1.0
+    elif cup_id == "europa":
+        source_id, sign = "ucl", -1.0
+    else:
+        return None
+    try:
+        source = cup_model(source_id)
+        reference = cup_model("europa")
+    except Exception:  # noqa: BLE001
+        return None
+    teams = source.get("teams") or {}
+    if raw not in teams:
+        return None
+    cross = (reference.get("meta") or {}).get("crossPrior") or {}
+    return {
+        "attack": teams[raw]["attack"] + sign * float(cross.get("attack", 0)),
+        "defense": teams[raw]["defense"] + sign * float(cross.get("defense", 0)),
+        "league": source_id, "ref": raw,
+        "sourceLabel": "欧冠" if source_id == "ucl" else "欧联杯",
+    }
+
+
 def prior_for(raw, cup_id):
-    """找某队的联赛先验，换算到杯赛尺度（加联赛偏移）。找不到返回 None。"""
+    """找某队的先验参数：先借另一项欧战数据，再退到国内联赛。找不到返回 None。"""
+    hit = cup_to_cup_prior(raw, cup_id)
+    if hit:
+        return hit
     model = cup_model(cup_id)
     offsets = ((model.get("meta") or {}).get("prior") or {}).get("offsets") or {}
     key = norm(raw)
     key = ALIAS.get(key, key)
-    hit = league_teams().get(key)
-    if not hit:
+    found = league_teams().get(key)
+    if not found:
         for cand, val in league_teams().items():
             if len(cand) >= 5 and (cand in key or key in cand):
-                hit = val
+                found = val
                 break
-    if not hit or hit["league"] not in offsets:
+    if not found or found["league"] not in offsets:
         return None
-    offset = offsets[hit["league"]]
+    offset = offsets[found["league"]]
     return {
-        "attack": hit["attack"] + offset.get("attack", 0),
-        "defense": hit["defense"] + offset.get("defense", 0),
-        "league": hit["league"], "ref": hit["ref"],
+        "attack": found["attack"] + offset.get("attack", 0),
+        "defense": found["defense"] + offset.get("defense", 0),
+        "league": found["league"], "ref": found["ref"],
+        "sourceLabel": _LEAGUE_LABELS.get(found["league"], found["league"]),
     }
 
 
@@ -422,6 +454,7 @@ def cup_fixtures(days=2, now=None):
             "homeModel": item["home"], "awayModel": item["away"],
             "modelPath": paths.get(cup_id) or ("models/cups/%s.json" % cup_id),
             "priorTeams": prior_teams,
+            "priorInfo": {name: added_all[name] for name in prior_teams if name in added_all},
             "start": item["start"], "startCst": item["start"].astimezone(CST).strftime("%m-%d %H:%M"),
         })
     out.sort(key=lambda item: item["start"])
@@ -512,8 +545,10 @@ def brief_input(game, prediction):
         }
     caliber = ("杯赛｜近三季欧冠 502 场真实比分训练，无市场赔率源" if game.get("isCup")
                else "联赛｜联赛历史数据训练，含市场赔率校正")
-    if game.get("priorTeams"):
-        caliber += "；%s 无欧冠样本，按其国内联赛攻防参数估计" % "、".join(game["priorTeams"])
+    if game.get("priorInfo"):
+        parts = ["%s 无本赛事样本，按%s数据估计" % (name, info.get("sourceLabel") or info.get("league", ""))
+                 for name, info in game["priorInfo"].items()]
+        caliber += "；" + "、".join(parts)
     return {
         "对阵": "%s vs %s（%s，北京时间 %s）" % (game["home"], game["away"], game["league"], game["startCst"]),
         "口径": caliber,
@@ -542,6 +577,23 @@ def pct(value):
     if value is None:
         return "无"
     return "%.1f%%" % (float(value) * 100)
+
+
+BAD_PHRASES = ("样本偏少", "样本较少", "样本不足", "样本量小", "波动较大", "状态波动",
+               "状态起伏", "主场优势", "实力差距", "交锋占优")
+
+
+def scrub(text):
+    """删掉 LLM 自己加的定性判断句，数字与事实保留；整行删空则原样保留，避免断句。"""
+    out = []
+    for line in text.split("\n"):
+        if not line.strip():
+            out.append(line)
+            continue
+        pieces = re.split(r"(?<=[。；])", line)
+        kept = "".join(p for p in pieces if not any(word in p for word in BAD_PHRASES))
+        out.append(kept if kept.strip() else line)
+    return "\n".join(out)
 
 
 def llm_brief(games_payload, conf):
@@ -622,7 +674,7 @@ def main():
         return 1
 
     try:
-        body = llm_brief([item for _g, item in payloads], conf)
+        body = scrub(llm_brief([item for _g, item in payloads], conf))
     except Exception as exc:  # noqa: BLE001
         log("LLM 生成失败: %s" % exc)
         return 1
@@ -652,8 +704,14 @@ def main():
         md += ("\n**市场赔率覆盖**：%d/%d 场（%s），无市场价的场次只给纯模型概率。\n"
                % (covered, len(league_payloads),
                   "、".join("%s %d/%d" % (k, v[0], v[1]) for k, v in by_league.items())))
-    if any(g.get("isCup") for g, _i in payloads):
-        md += "\n**杯赛口径**：样本为近三季欧冠 502 场真实比分，杯赛没有公开赔率可用，概率为纯模型输出，不与联赛概率横向比较。\n"
+    cup_samples = []
+    if any(g.get("cupId") == "ucl" for g, _i in payloads):
+        cup_samples.append("欧冠近三季 502 场")
+    if any(g.get("cupId") == "europa" for g, _i in payloads):
+        cup_samples.append("欧联杯近两季 378 场")
+    if cup_samples:
+        md += ("\n**杯赛口径**：样本为 %s 真实比分；欧战没有公开赔率可用，概率为纯模型输出，"
+               "不与联赛概率横向比较。\n" % "、".join(cup_samples))
     pending = list(failed) + list(cup_skipped)
     if pending:
         md += "\n**未生成**\n\n" + "\n".join("- %s" % item for item in pending) + "\n"

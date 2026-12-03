@@ -9,17 +9,21 @@
   出包前   python tools/preflight.py --project <安卓工程根> --stage post [--apk <apk>]
 
 校验项：
-  C1 版本成对    versionCode +1 且 versionName 尾号 +1（在 BUILD_LOG 台账基准之上），差值恒为 94
+  C1 版本成对    versionCode +1 且 versionName 尾号 +1（在 BUILD_LOG 台账基准之上）；
+                 versionCode-尾号 的差值由基准动态推算（同段内成立），尾号进位到新段
+                 （5.13.999→5.14.0）时自动放开差值校验，只认两者各自 +1
   C2 随包种子    assets/lineup_seed.json 的 version 必须等于远端仓库最新，同版本内容指纹一致
+                 （远端优先走 GitHub contents API，避开 raw 的 CDN 缓存，刚推完也能读到）
   C3 种子完整性  队数 = 73，文件 > 10KB，JSON 可解析（防 548 字节样例回流）
   C4 签名        release 证书 CN=Football Predictor；post 阶段对产物验签，拒 Android Debug
   C5 产物 SHA256 post 阶段打印，供 handoff 抄写
-  C6 数据文件    matches_export.csv / model_export.json / xg_profile.json 存在且体积非零
+  C6 数据文件    三个数据文件存在、非零且达到体积下限（防导出残缺）
 
 退出码：0 全过｜1 有项不过（禁止打包/出包）｜2 输入不可达（同样禁止）
 """
 
 import argparse
+import base64
 import hashlib
 import json
 import os
@@ -37,8 +41,16 @@ REMOTE_RAW = "https://raw.githubusercontent.com/" + REMOTE_REPO + "/main/lineup_
 REMOTE_API = "https://api.github.com/repos/" + REMOTE_REPO + "/contents/lineup_seed.json?ref=main"
 SEED_TEAMS = 73
 SEED_MIN_BYTES = 10 * 1024
-VERSION_OFFSET = 94  # versionCode - versionName 尾号，由台账 5.13.167 / 261 定标
-DATA_FILES = ["matches_export.csv", "model_export.json", "xg_profile.json"]
+# 版本差值不再写死：实际由台账基准动态推算（base_code - base_patch），
+# 这样尾号从 .999 进位到下一段 .0 时依然成立。下面只是 5.13.167/261 的参考值。
+VERSION_OFFSET_REF = 94
+TOOL_VERSION = "preflight 1.1 (2026-12-03)"
+# 数据文件连同体积下限，防止导出器写出空壳（只判非零挡不住 1KB 的残缺文件）
+DATA_FILES = [
+    ("matches_export.csv", 1 * 1024 * 1024),
+    ("model_export.json", 512 * 1024),
+    ("xg_profile.json", 100 * 1024),
+]
 DEFAULT_PROJECT = os.path.join(os.path.expanduser("~"), "Doubao_bak", "chats", "2026-11-02", "football-android")
 
 
@@ -58,6 +70,19 @@ def parse_gradle(text):
 def patch_of(version_name):
     m = re.search(r"(\d+)\s*$", version_name or "")
     return int(m.group(1)) if m else None
+
+
+def next_name(version_name):
+    """台账基准的下一版名称，供「未 bump」提示用；尾号到 999 时进位到下一段 .0。"""
+    patch = patch_of(version_name)
+    seg = version_name.rsplit(".", 1)[0]
+    if patch is None:
+        return version_name + ".1"
+    if patch >= 999:
+        parts = seg.split(".")
+        if len(parts) >= 2 and parts[-1].isdigit():
+            return "%s.%d.0" % (".".join(parts[:-1]), int(parts[-1]) + 1)
+    return "%s.%d" % (seg, patch + 1)
 
 
 def ledger_last(text):
@@ -82,6 +107,26 @@ def sem_sha(seed):
     }
     raw = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+
+
+def _fetch_api():
+    """GitHub contents API：不经过 raw 的 CDN 缓存层，刚推完也能立刻读到新版本。
+
+    raw.githubusercontent.com 的 X-Cache 会命中旧对象，且带随机 query 也照样 HIT，
+    所以拿它当首选会在"刚推种子马上打包"时误判。API 返回的是当次 blob 正文。
+    """
+    headers = {"User-Agent": "football-preflight/1.0", "Accept": "application/vnd.github.v3+json"}
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    if token:
+        headers["Authorization"] = "token " + token
+    req = urllib.request.Request(REMOTE_API, headers=headers)
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    if data.get("encoding") != "base64" or not data.get("content"):
+        raise RuntimeError("contents API 返回格式异常")
+    seed = json.loads(base64.b64decode(data["content"]).decode("utf-8"))
+    seed["_api_sha"] = data.get("sha")
+    return seed
 
 
 def _fetch_urllib():
@@ -125,11 +170,15 @@ def _fetch_gh():
 
 def fetch_remote():
     errors = []
-    order = (("urllib", _fetch_urllib), ("gh", _fetch_gh), ("powershell", _fetch_powershell))
+    order = (("api", _fetch_api), ("gh", _fetch_gh),
+             ("raw", _fetch_urllib), ("powershell", _fetch_powershell))
     for attempt in range(2):
         for label, fn in order:
             try:
-                return fn()
+                data = fn()
+                if isinstance(data, dict):
+                    data["_source"] = label
+                return data
             except Exception as exc:  # noqa: BLE001
                 errors.append("%s#%d: %s: %s" % (label, attempt + 1, type(exc).__name__, str(exc)[:80]))
         if attempt == 0:
@@ -208,7 +257,7 @@ def ledger_baseline(project):
         m = re.search(r"v(\d+)\.(\d+)\.(\d+)", os.path.basename(apk))
         if m:
             patch = int(m.group(3))
-            return ("%s.%s.%d" % (m.group(1), m.group(2), patch), patch + VERSION_OFFSET), "dist 产物"
+            return ("%s.%s.%d" % (m.group(1), m.group(2), patch), patch + VERSION_OFFSET_REF), "dist 产物"
     return None, "无"
 
 
@@ -231,12 +280,17 @@ def c1_version(project, res):
         res.fail("C1", "版本成对", "versionName 尾号无法解析", "如 5.13.167", name)
         return
 
-    dcode, dpatch = code - base_code, patch - base_patch
+    base_seg = base_name.rsplit(".", 1)[0]
+    new_seg = name.rsplit(".", 1)[0]
+    seg_roll = (new_seg != base_seg and patch == 0)  # 如 5.13.999 -> 5.14.0
+
+    dcode = code - base_code
+    dpatch = 1 if seg_roll else patch - base_patch
     summary = "%d/%s（基准 %d/%s，来自%s）" % (code, name, base_code, base_name, base_src)
 
     if dcode == 0 and dpatch == 0:
         res.fail("C1", "版本成对", "未 bump：与台账最新一行完全相同",
-                 "%d/%s" % (base_code + 1, base_name.rsplit(".", 1)[0] + "." + str(base_patch + 1)), summary)
+                 "%d/%s" % (base_code + 1, next_name(base_name)), summary)
         return
     if dcode == 1 and dpatch == 0:
         res.fail("C1", "版本成对", "只改了 versionCode，versionName 尾号未动",
@@ -250,31 +304,64 @@ def c1_version(project, res):
         res.fail("C1", "版本成对", "相对台账不是各 +1（疑似双方各改一次）",
                  "各 +1", summary)
         return
-    if code - patch != VERSION_OFFSET:
-        res.fail("C1", "版本成对", "versionCode 与 versionName 尾号不成对",
-                 "差值 %d" % VERSION_OFFSET, "差值 %d" % (code - patch))
-        return
-    res.ok("C1", "版本成对", summary + " 差值 %d" % VERSION_OFFSET,
+    if new_seg == base_seg:
+        dyn_offset = base_code - base_patch
+        if code - patch != dyn_offset:
+            res.fail("C1", "版本成对", "versionCode 与 versionName 尾号不成对",
+                     "差值 %d（基准 %d - %d）" % (dyn_offset, base_code, base_patch),
+                     "差值 %d" % (code - patch))
+            return
+        offset_note = "差值 %d（动态基准）" % dyn_offset
+    else:
+        offset_note = "段进位 %s→%s，差值校验已放开" % (base_seg, new_seg)
+    res.ok("C1", "版本成对", summary + " " + offset_note,
            "%d/%s" % (code, name), summary)
 
 
 def c2_seed_match(seed_path, seed, res):
-    try:
-        remote = fetch_remote()
-    except Exception as exc:  # noqa: BLE001
+    lv = seed.get("version")
+    remote, err = None, None
+    for attempt in range(3):
+        try:
+            remote = fetch_remote()
+        except Exception as exc:  # noqa: BLE001
+            err, remote = exc, None
+        if remote is None:
+            if attempt < 2:
+                time.sleep(10)
+                continue
+            break
+        rv = remote.get("version")
+        if rv == lv:
+            break
+        # 随包比远端新：多半是远端还没刷到刚推的那版，再等一轮（raw 的 CDN 约 1 分钟）
+        if isinstance(lv, int) and isinstance(rv, int) and lv > rv and attempt < 2:
+            time.sleep(20)
+            remote = None
+            continue
+        break
+    if remote is None:
         res.fail("C2", "随包种子=远端", "远端不可达，无法确认随包是不是线上那份",
-                 "可读取远端 lineup_seed.json", "%s" % exc)
+                 "可读取远端 lineup_seed.json", "%s" % err)
         return None
     lv, rv = seed.get("version"), remote.get("version")
+    src = remote.get("_source", "?")
     if lv != rv:
-        res.fail("C2", "随包种子=远端", "随包版本落后/超前于远端",
-                 str(rv), str(lv))
+        if isinstance(lv, int) and isinstance(rv, int) and lv > rv:
+            res.fail("C2", "随包种子=远端",
+                     "随包 %s 比远端读到的 %s 新（来源 %s，已重试 3 次）：若刚推送过种子，"
+                     "多为远端缓存未刷新；稍后重跑，或注入 GITHUB_TOKEN 让它走 API" % (lv, rv, src),
+                     str(rv), str(lv))
+        else:
+            res.fail("C2", "随包种子=远端", "随包版本落后于远端（来源 %s）" % src,
+                     str(rv), str(lv))
         return remote
     if sem_sha(seed) != sem_sha(remote):
         res.fail("C2", "随包种子=远端", "版本号相同但内容指纹不同（疑似手改或旧样例改名）",
                  "同版本内容一致", "指纹不一致")
         return remote
-    res.ok("C2", "随包种子=远端", "version %s，内容指纹一致，远端 %d 队" % (lv, len(remote.get("items") or [])),
+    res.ok("C2", "随包种子=远端", "version %s，内容指纹一致，远端 %d 队（来源 %s）" %
+           (lv, len(remote.get("items") or []), remote.get("_source", "?")),
            str(rv), str(lv))
     return remote
 
@@ -384,7 +471,7 @@ def c5_sha256(apk, res, stage):
 def c6_data_files(project, res):
     assets = os.path.join(project, "app", "src", "main", "assets")
     detail, bad = [], []
-    for name in DATA_FILES:
+    for name, floor in DATA_FILES:
         path = os.path.join(assets, name)
         if not os.path.exists(path):
             bad.append("%s 缺失" % name)
@@ -394,10 +481,12 @@ def c6_data_files(project, res):
         detail.append("%s=%.2fMB" % (name, size / 1048576.0))
         if size <= 0:
             bad.append("%s 体积为 0" % name)
+        elif size < floor:
+            bad.append("%s %.2fMB 低于下限 %.0fKB（疑似导出残缺）" % (name, size / 1048576.0, floor / 1024.0))
     if bad:
-        res.fail("C6", "数据文件", "；".join(bad), "三项均存在且非空", "；".join(detail))
+        res.fail("C6", "数据文件", "；".join(bad), "三项均存在且达到体积下限", "；".join(detail))
         return
-    res.ok("C6", "数据文件", "；".join(detail), "三项均存在且非空", "；".join(detail))
+    res.ok("C6", "数据文件", "；".join(detail), "三项均存在且达到体积下限", "；".join(detail))
 
 
 # ---------------------------------------------------------------- 主流程
@@ -441,7 +530,7 @@ def main(argv=None):
 
     now = datetime.now(CST).strftime("%Y-%m-%d %H:%M:%S")
     print("=" * 66)
-    print(" football 打包前硬闸 preflight   stage=%s" % stage)
+    print(" football 打包前硬闸 %s   stage=%s" % (TOOL_VERSION, stage))
     print(" project : %s" % project)
     print(" seed    : %s" % seed_path)
     print(" apk     : %s" % (apk or "(待生成)"))

@@ -1,6 +1,6 @@
 {
-  "version": 2026120301,
-  "updatedAt": "2026-12-03T07:18:34.086Z",
+  "version": 2026120302,
+  "updatedAt": "2026-12-03T07:19:40.955Z",
   "source": "agent:availability.json",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [

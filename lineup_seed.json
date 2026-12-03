@@ -1,6 +1,6 @@
 {
-  "version": 2026120302,
-  "updatedAt": "2026-12-03T07:19:40.955Z",
+  "version": 2026120304,
+  "updatedAt": "2026-12-03T07:21:58.384Z",
   "source": "agent:availability.json",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -30,7 +30,7 @@
     },
     {
       "team": "Atalanta",
-      "attack": 0.97,
+      "attack": 0.94,
       "defence": 1.04,
       "note": "伤停：G. Raspadori 伤缺；M. Carnesecchi 伤缺"
     },

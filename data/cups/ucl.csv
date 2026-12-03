@@ -1,0 +1,503 @@
+Div,Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HomeXG,AwayXG,Stage,Leg,Neutral
+UCL,2023-09-19,AC Milan,Newcastle United,0,0,D,,,group stage,,0
+UCL,2023-09-19,Barcelona,Antwerp,5,0,H,,,group stage,,0
+UCL,2023-09-19,Feyenoord Rotterdam,Celtic,2,0,H,,,group stage,,0
+UCL,2023-09-19,Lazio,Atlético Madrid,1,1,D,,,group stage,,0
+UCL,2023-09-19,Manchester City,Red Star Belgrade,3,1,H,,,group stage,,0
+UCL,2023-09-19,Paris Saint-Germain,Borussia Dortmund,2,0,H,,,group stage,,0
+UCL,2023-09-19,Shakhtar Donetsk,FC Porto,1,3,A,,,group stage,,0
+UCL,2023-09-19,Young Boys,RB Leipzig,1,3,A,,,group stage,,0
+UCL,2023-09-20,Arsenal,PSV Eindhoven,4,0,H,,,group stage,,0
+UCL,2023-09-20,Bayern Munich,Manchester United,4,3,H,,,group stage,,0
+UCL,2023-09-20,Benfica,RB Salzburg,0,2,A,,,group stage,,0
+UCL,2023-09-20,Braga,Napoli,1,2,A,,,group stage,,0
+UCL,2023-09-20,Galatasaray,F.C. København,2,2,D,,,group stage,,0
+UCL,2023-09-20,Real Madrid,1. FC Union Berlin,1,0,H,,,group stage,,0
+UCL,2023-09-20,Real Sociedad,Internazionale,1,1,D,,,group stage,,0
+UCL,2023-09-20,Sevilla,Lens,1,1,D,,,group stage,,0
+UCL,2023-10-03,1. FC Union Berlin,Braga,2,3,A,,,group stage,,0
+UCL,2023-10-03,F.C. København,Bayern Munich,1,2,A,,,group stage,,0
+UCL,2023-10-03,Internazionale,Benfica,1,0,H,,,group stage,,0
+UCL,2023-10-03,Lens,Arsenal,2,1,H,,,group stage,,0
+UCL,2023-10-03,Manchester United,Galatasaray,2,3,A,,,group stage,,0
+UCL,2023-10-03,Napoli,Real Madrid,2,3,A,,,group stage,,0
+UCL,2023-10-03,PSV Eindhoven,Sevilla,2,2,D,,,group stage,,0
+UCL,2023-10-03,RB Salzburg,Real Sociedad,0,2,A,,,group stage,,0
+UCL,2023-10-04,Antwerp,Shakhtar Donetsk,2,3,A,,,group stage,,0
+UCL,2023-10-04,Atlético Madrid,Feyenoord Rotterdam,3,2,H,,,group stage,,0
+UCL,2023-10-04,Borussia Dortmund,AC Milan,0,0,D,,,group stage,,0
+UCL,2023-10-04,Celtic,Lazio,1,2,A,,,group stage,,0
+UCL,2023-10-04,FC Porto,Barcelona,0,1,A,,,group stage,,0
+UCL,2023-10-04,Newcastle United,Paris Saint-Germain,4,1,H,,,group stage,,0
+UCL,2023-10-04,RB Leipzig,Manchester City,1,3,A,,,group stage,,0
+UCL,2023-10-04,Red Star Belgrade,Young Boys,2,2,D,,,group stage,,0
+UCL,2023-10-24,1. FC Union Berlin,Napoli,0,1,A,,,group stage,,0
+UCL,2023-10-24,Benfica,Real Sociedad,0,1,A,,,group stage,,0
+UCL,2023-10-24,Braga,Real Madrid,1,2,A,,,group stage,,0
+UCL,2023-10-24,Galatasaray,Bayern Munich,1,3,A,,,group stage,,0
+UCL,2023-10-24,Internazionale,RB Salzburg,2,1,H,,,group stage,,0
+UCL,2023-10-24,Lens,PSV Eindhoven,1,1,D,,,group stage,,0
+UCL,2023-10-24,Manchester United,F.C. København,1,0,H,,,group stage,,0
+UCL,2023-10-24,Sevilla,Arsenal,1,2,A,,,group stage,,0
+UCL,2023-10-25,Antwerp,FC Porto,1,4,A,,,group stage,,0
+UCL,2023-10-25,Barcelona,Shakhtar Donetsk,2,1,H,,,group stage,,0
+UCL,2023-10-25,Celtic,Atlético Madrid,2,2,D,,,group stage,,0
+UCL,2023-10-25,Feyenoord Rotterdam,Lazio,3,1,H,,,group stage,,0
+UCL,2023-10-25,Newcastle United,Borussia Dortmund,0,1,A,,,group stage,,0
+UCL,2023-10-25,Paris Saint-Germain,AC Milan,3,0,H,,,group stage,,0
+UCL,2023-10-25,RB Leipzig,Red Star Belgrade,3,1,H,,,group stage,,0
+UCL,2023-10-25,Young Boys,Manchester City,1,3,A,,,group stage,,0
+UCL,2023-11-07,AC Milan,Paris Saint-Germain,2,1,H,,,group stage,,0
+UCL,2023-11-07,Atlético Madrid,Celtic,6,0,H,,,group stage,,0
+UCL,2023-11-07,Borussia Dortmund,Newcastle United,2,0,H,,,group stage,,0
+UCL,2023-11-07,FC Porto,Antwerp,2,0,H,,,group stage,,0
+UCL,2023-11-07,Lazio,Feyenoord Rotterdam,1,0,H,,,group stage,,0
+UCL,2023-11-07,Manchester City,Young Boys,3,0,H,,,group stage,,0
+UCL,2023-11-07,Red Star Belgrade,RB Leipzig,1,2,A,,,group stage,,0
+UCL,2023-11-07,Shakhtar Donetsk,Barcelona,1,0,H,,,group stage,,0
+UCL,2023-11-08,Arsenal,Sevilla,2,0,H,,,group stage,,0
+UCL,2023-11-08,Bayern Munich,Galatasaray,2,1,H,,,group stage,,0
+UCL,2023-11-08,F.C. København,Manchester United,4,3,H,,,group stage,,0
+UCL,2023-11-08,Napoli,1. FC Union Berlin,1,1,D,,,group stage,,0
+UCL,2023-11-08,PSV Eindhoven,Lens,1,0,H,,,group stage,,0
+UCL,2023-11-08,RB Salzburg,Internazionale,0,1,A,,,group stage,,0
+UCL,2023-11-08,Real Madrid,Braga,3,0,H,,,group stage,,0
+UCL,2023-11-08,Real Sociedad,Benfica,3,1,H,,,group stage,,0
+UCL,2023-11-28,AC Milan,Borussia Dortmund,1,3,A,,,group stage,,0
+UCL,2023-11-28,Barcelona,FC Porto,2,1,H,,,group stage,,0
+UCL,2023-11-28,Feyenoord Rotterdam,Atlético Madrid,1,3,A,,,group stage,,0
+UCL,2023-11-28,Lazio,Celtic,2,0,H,,,group stage,,0
+UCL,2023-11-28,Manchester City,RB Leipzig,3,2,H,,,group stage,,0
+UCL,2023-11-28,Paris Saint-Germain,Newcastle United,1,1,D,,,group stage,,0
+UCL,2023-11-28,Shakhtar Donetsk,Antwerp,1,0,H,,,group stage,,0
+UCL,2023-11-28,Young Boys,Red Star Belgrade,2,0,H,,,group stage,,0
+UCL,2023-11-29,Arsenal,Lens,6,0,H,,,group stage,,0
+UCL,2023-11-29,Bayern Munich,F.C. København,0,0,D,,,group stage,,0
+UCL,2023-11-29,Benfica,Internazionale,3,3,D,,,group stage,,0
+UCL,2023-11-29,Braga,1. FC Union Berlin,1,1,D,,,group stage,,0
+UCL,2023-11-29,Galatasaray,Manchester United,3,3,D,,,group stage,,0
+UCL,2023-11-29,Real Madrid,Napoli,4,2,H,,,group stage,,0
+UCL,2023-11-29,Real Sociedad,RB Salzburg,0,0,D,,,group stage,,0
+UCL,2023-11-29,Sevilla,PSV Eindhoven,2,3,A,,,group stage,,0
+UCL,2023-12-12,1. FC Union Berlin,Real Madrid,2,3,A,,,group stage,,0
+UCL,2023-12-12,F.C. København,Galatasaray,1,0,H,,,group stage,,0
+UCL,2023-12-12,Internazionale,Real Sociedad,0,0,D,,,group stage,,0
+UCL,2023-12-12,Lens,Sevilla,2,1,H,,,group stage,,0
+UCL,2023-12-12,Manchester United,Bayern Munich,0,1,A,,,group stage,,0
+UCL,2023-12-12,Napoli,Braga,2,0,H,,,group stage,,0
+UCL,2023-12-12,PSV Eindhoven,Arsenal,1,1,D,,,group stage,,0
+UCL,2023-12-12,RB Salzburg,Benfica,1,3,A,,,group stage,,0
+UCL,2023-12-13,Antwerp,Barcelona,3,2,H,,,group stage,,0
+UCL,2023-12-13,Atlético Madrid,Lazio,2,0,H,,,group stage,,0
+UCL,2023-12-13,Borussia Dortmund,Paris Saint-Germain,1,1,D,,,group stage,,0
+UCL,2023-12-13,Celtic,Feyenoord Rotterdam,2,1,H,,,group stage,,0
+UCL,2023-12-13,FC Porto,Shakhtar Donetsk,5,3,H,,,group stage,,0
+UCL,2023-12-13,Newcastle United,AC Milan,1,2,A,,,group stage,,0
+UCL,2023-12-13,RB Leipzig,Young Boys,2,1,H,,,group stage,,0
+UCL,2023-12-13,Red Star Belgrade,Manchester City,2,3,A,,,group stage,,0
+UCL,2024-02-13,F.C. København,Manchester City,1,3,A,,,round of 16,,0
+UCL,2024-02-13,RB Leipzig,Real Madrid,0,1,A,,,round of 16,,0
+UCL,2024-02-14,Lazio,Bayern Munich,1,0,H,,,round of 16,,0
+UCL,2024-02-14,Paris Saint-Germain,Real Sociedad,2,0,H,,,round of 16,,0
+UCL,2024-02-20,Internazionale,Atlético Madrid,1,0,H,,,round of 16,,0
+UCL,2024-02-20,PSV Eindhoven,Borussia Dortmund,1,1,D,,,round of 16,,0
+UCL,2024-02-21,FC Porto,Arsenal,1,0,H,,,round of 16,,0
+UCL,2024-02-21,Napoli,Barcelona,1,1,D,,,round of 16,,0
+UCL,2024-03-05,Bayern Munich,Lazio,3,0,H,,,round of 16,,0
+UCL,2024-03-05,Real Sociedad,Paris Saint-Germain,1,2,A,,,round of 16,,0
+UCL,2024-03-06,Manchester City,F.C. København,3,1,H,,,round of 16,,0
+UCL,2024-03-06,Real Madrid,RB Leipzig,1,1,D,,,round of 16,,0
+UCL,2024-03-12,Arsenal,FC Porto,1,0,H,,,round of 16,,0
+UCL,2024-03-12,Barcelona,Napoli,3,1,H,,,round of 16,,0
+UCL,2024-03-13,Atlético Madrid,Internazionale,2,1,H,,,round of 16,,0
+UCL,2024-03-13,Borussia Dortmund,PSV Eindhoven,2,0,H,,,round of 16,,0
+UCL,2024-04-09,Arsenal,Bayern Munich,2,2,D,,,quarterfinals,,1
+UCL,2024-04-09,Real Madrid,Manchester City,3,3,D,,,quarterfinals,,1
+UCL,2024-04-10,Atlético Madrid,Borussia Dortmund,2,1,H,,,quarterfinals,,1
+UCL,2024-04-10,Paris Saint-Germain,Barcelona,2,3,A,,,quarterfinals,,1
+UCL,2024-04-16,Barcelona,Paris Saint-Germain,1,4,A,,,quarterfinals,,1
+UCL,2024-04-16,Borussia Dortmund,Atlético Madrid,4,2,H,,,quarterfinals,,1
+UCL,2024-04-17,Bayern Munich,Arsenal,1,0,H,,,quarterfinals,,1
+UCL,2024-04-17,Manchester City,Real Madrid,1,1,D,,,quarterfinals,,1
+UCL,2024-04-30,Bayern Munich,Real Madrid,2,2,D,,,semifinals,,1
+UCL,2024-05-01,Borussia Dortmund,Paris Saint-Germain,1,0,H,,,semifinals,,1
+UCL,2024-05-07,Paris Saint-Germain,Borussia Dortmund,0,1,A,,,semifinals,,1
+UCL,2024-05-08,Real Madrid,Bayern Munich,2,1,H,,,semifinals,,1
+UCL,2024-09-17,AC Milan,Liverpool,1,3,A,,,league phase,,0
+UCL,2024-09-17,Bayern Munich,Dinamo Zagreb,9,2,H,,,league phase,,0
+UCL,2024-09-17,Juventus,PSV Eindhoven,3,1,H,,,league phase,,0
+UCL,2024-09-17,Real Madrid,VfB Stuttgart,3,1,H,,,league phase,,0
+UCL,2024-09-17,Sporting CP,Lille,2,0,H,,,league phase,,0
+UCL,2024-09-17,Young Boys,Aston Villa,0,3,A,,,league phase,,0
+UCL,2024-09-18,Bologna,Shakhtar Donetsk,0,0,D,,,league phase,,0
+UCL,2024-09-18,Celtic,Slovan Bratislava,5,1,H,,,league phase,,0
+UCL,2024-09-18,Club Brugge,Borussia Dortmund,0,3,A,,,league phase,,0
+UCL,2024-09-18,Manchester City,Internazionale,0,0,D,,,league phase,,0
+UCL,2024-09-18,Paris Saint-Germain,Girona,1,0,H,,,league phase,,0
+UCL,2024-09-18,Sparta Prague,RB Salzburg,3,0,H,,,league phase,,0
+UCL,2024-09-19,AS Monaco,Barcelona,2,1,H,,,league phase,,0
+UCL,2024-09-19,Atalanta,Arsenal,0,0,D,,,league phase,,0
+UCL,2024-09-19,Atlético Madrid,RB Leipzig,2,1,H,,,league phase,,0
+UCL,2024-09-19,Brest,SK Sturm Graz,2,1,H,,,league phase,,0
+UCL,2024-09-19,Feyenoord Rotterdam,Bayer Leverkusen,0,4,A,,,league phase,,0
+UCL,2024-09-19,Red Star Belgrade,Benfica,1,2,A,,,league phase,,0
+UCL,2024-10-01,Arsenal,Paris Saint-Germain,2,0,H,,,league phase,,0
+UCL,2024-10-01,Barcelona,Young Boys,5,0,H,,,league phase,,0
+UCL,2024-10-01,Bayer Leverkusen,AC Milan,1,0,H,,,league phase,,0
+UCL,2024-10-01,Borussia Dortmund,Celtic,7,1,H,,,league phase,,0
+UCL,2024-10-01,Internazionale,Red Star Belgrade,4,0,H,,,league phase,,0
+UCL,2024-10-01,PSV Eindhoven,Sporting CP,1,1,D,,,league phase,,0
+UCL,2024-10-01,RB Salzburg,Brest,0,4,A,,,league phase,,0
+UCL,2024-10-01,Slovan Bratislava,Manchester City,0,4,A,,,league phase,,0
+UCL,2024-10-01,VfB Stuttgart,Sparta Prague,1,1,D,,,league phase,,0
+UCL,2024-10-02,Aston Villa,Bayern Munich,1,0,H,,,league phase,,0
+UCL,2024-10-02,Benfica,Atlético Madrid,4,0,H,,,league phase,,0
+UCL,2024-10-02,Dinamo Zagreb,AS Monaco,2,2,D,,,league phase,,0
+UCL,2024-10-02,Girona,Feyenoord Rotterdam,2,3,A,,,league phase,,0
+UCL,2024-10-02,Lille,Real Madrid,1,0,H,,,league phase,,0
+UCL,2024-10-02,Liverpool,Bologna,2,0,H,,,league phase,,0
+UCL,2024-10-02,RB Leipzig,Juventus,2,3,A,,,league phase,,0
+UCL,2024-10-02,SK Sturm Graz,Club Brugge,0,1,A,,,league phase,,0
+UCL,2024-10-02,Shakhtar Donetsk,Atalanta,0,3,A,,,league phase,,0
+UCL,2024-10-22,AC Milan,Club Brugge,3,1,H,,,league phase,,0
+UCL,2024-10-22,AS Monaco,Red Star Belgrade,5,1,H,,,league phase,,0
+UCL,2024-10-22,Arsenal,Shakhtar Donetsk,1,0,H,,,league phase,,0
+UCL,2024-10-22,Aston Villa,Bologna,2,0,H,,,league phase,,0
+UCL,2024-10-22,Girona,Slovan Bratislava,2,0,H,,,league phase,,0
+UCL,2024-10-22,Juventus,VfB Stuttgart,0,1,A,,,league phase,,0
+UCL,2024-10-22,Paris Saint-Germain,PSV Eindhoven,1,1,D,,,league phase,,0
+UCL,2024-10-22,Real Madrid,Borussia Dortmund,5,2,H,,,league phase,,0
+UCL,2024-10-22,SK Sturm Graz,Sporting CP,0,2,A,,,league phase,,0
+UCL,2024-10-23,Atalanta,Celtic,0,0,D,,,league phase,,0
+UCL,2024-10-23,Atlético Madrid,Lille,1,3,A,,,league phase,,0
+UCL,2024-10-23,Barcelona,Bayern Munich,4,1,H,,,league phase,,0
+UCL,2024-10-23,Benfica,Feyenoord Rotterdam,1,3,A,,,league phase,,0
+UCL,2024-10-23,Brest,Bayer Leverkusen,1,1,D,,,league phase,,0
+UCL,2024-10-23,Manchester City,Sparta Prague,5,0,H,,,league phase,,0
+UCL,2024-10-23,RB Leipzig,Liverpool,0,1,A,,,league phase,,0
+UCL,2024-10-23,RB Salzburg,Dinamo Zagreb,0,2,A,,,league phase,,0
+UCL,2024-10-23,Young Boys,Internazionale,0,1,A,,,league phase,,0
+UCL,2024-11-05,Bologna,AS Monaco,0,1,A,,,league phase,,0
+UCL,2024-11-05,Borussia Dortmund,SK Sturm Graz,1,0,H,,,league phase,,0
+UCL,2024-11-05,Celtic,RB Leipzig,3,1,H,,,league phase,,0
+UCL,2024-11-05,Lille,Juventus,1,1,D,,,league phase,,0
+UCL,2024-11-05,Liverpool,Bayer Leverkusen,4,0,H,,,league phase,,0
+UCL,2024-11-05,PSV Eindhoven,Girona,4,0,H,,,league phase,,0
+UCL,2024-11-05,Real Madrid,AC Milan,1,3,A,,,league phase,,0
+UCL,2024-11-05,Slovan Bratislava,Dinamo Zagreb,1,4,A,,,league phase,,0
+UCL,2024-11-05,Sporting CP,Manchester City,4,1,H,,,league phase,,0
+UCL,2024-11-06,Bayern Munich,Benfica,1,0,H,,,league phase,,0
+UCL,2024-11-06,Club Brugge,Aston Villa,1,0,H,,,league phase,,0
+UCL,2024-11-06,Feyenoord Rotterdam,RB Salzburg,1,3,A,,,league phase,,0
+UCL,2024-11-06,Internazionale,Arsenal,1,0,H,,,league phase,,0
+UCL,2024-11-06,Paris Saint-Germain,Atlético Madrid,1,2,A,,,league phase,,0
+UCL,2024-11-06,Red Star Belgrade,Barcelona,2,5,A,,,league phase,,0
+UCL,2024-11-06,Shakhtar Donetsk,Young Boys,2,1,H,,,league phase,,0
+UCL,2024-11-06,Sparta Prague,Brest,1,2,A,,,league phase,,0
+UCL,2024-11-06,VfB Stuttgart,Atalanta,0,2,A,,,league phase,,0
+UCL,2024-11-26,Barcelona,Brest,3,0,H,,,league phase,,0
+UCL,2024-11-26,Bayer Leverkusen,RB Salzburg,5,0,H,,,league phase,,0
+UCL,2024-11-26,Bayern Munich,Paris Saint-Germain,1,0,H,,,league phase,,0
+UCL,2024-11-26,Internazionale,RB Leipzig,1,0,H,,,league phase,,0
+UCL,2024-11-26,Manchester City,Feyenoord Rotterdam,3,3,D,,,league phase,,0
+UCL,2024-11-26,Slovan Bratislava,AC Milan,2,3,A,,,league phase,,0
+UCL,2024-11-26,Sparta Prague,Atlético Madrid,0,6,A,,,league phase,,0
+UCL,2024-11-26,Sporting CP,Arsenal,1,5,A,,,league phase,,0
+UCL,2024-11-26,Young Boys,Atalanta,1,6,A,,,league phase,,0
+UCL,2024-11-27,AS Monaco,Benfica,2,3,A,,,league phase,,0
+UCL,2024-11-27,Aston Villa,Juventus,0,0,D,,,league phase,,0
+UCL,2024-11-27,Bologna,Lille,1,2,A,,,league phase,,0
+UCL,2024-11-27,Celtic,Club Brugge,1,1,D,,,league phase,,0
+UCL,2024-11-27,Dinamo Zagreb,Borussia Dortmund,0,3,A,,,league phase,,0
+UCL,2024-11-27,Liverpool,Real Madrid,2,0,H,,,league phase,,0
+UCL,2024-11-27,PSV Eindhoven,Shakhtar Donetsk,3,2,H,,,league phase,,0
+UCL,2024-11-27,Red Star Belgrade,VfB Stuttgart,5,1,H,,,league phase,,0
+UCL,2024-11-27,SK Sturm Graz,Girona,1,0,H,,,league phase,,0
+UCL,2024-12-10,Atalanta,Real Madrid,2,3,A,,,league phase,,0
+UCL,2024-12-10,Bayer Leverkusen,Internazionale,1,0,H,,,league phase,,0
+UCL,2024-12-10,Brest,PSV Eindhoven,1,0,H,,,league phase,,0
+UCL,2024-12-10,Club Brugge,Sporting CP,2,1,H,,,league phase,,0
+UCL,2024-12-10,Dinamo Zagreb,Celtic,0,0,D,,,league phase,,0
+UCL,2024-12-10,Girona,Liverpool,0,1,A,,,league phase,,0
+UCL,2024-12-10,RB Leipzig,Aston Villa,2,3,A,,,league phase,,0
+UCL,2024-12-10,RB Salzburg,Paris Saint-Germain,0,3,A,,,league phase,,0
+UCL,2024-12-10,Shakhtar Donetsk,Bayern Munich,1,5,A,,,league phase,,0
+UCL,2024-12-11,AC Milan,Red Star Belgrade,2,1,H,,,league phase,,0
+UCL,2024-12-11,Arsenal,AS Monaco,3,0,H,,,league phase,,0
+UCL,2024-12-11,Atlético Madrid,Slovan Bratislava,3,1,H,,,league phase,,0
+UCL,2024-12-11,Benfica,Bologna,0,0,D,,,league phase,,0
+UCL,2024-12-11,Borussia Dortmund,Barcelona,2,3,A,,,league phase,,0
+UCL,2024-12-11,Feyenoord Rotterdam,Sparta Prague,4,2,H,,,league phase,,0
+UCL,2024-12-11,Juventus,Manchester City,2,0,H,,,league phase,,0
+UCL,2024-12-11,Lille,SK Sturm Graz,3,2,H,,,league phase,,0
+UCL,2024-12-11,VfB Stuttgart,Young Boys,5,1,H,,,league phase,,0
+UCL,2025-01-21,AS Monaco,Aston Villa,1,0,H,,,league phase,,0
+UCL,2025-01-21,Atalanta,SK Sturm Graz,5,0,H,,,league phase,,0
+UCL,2025-01-21,Atlético Madrid,Bayer Leverkusen,2,1,H,,,league phase,,0
+UCL,2025-01-21,Benfica,Barcelona,4,5,A,,,league phase,,0
+UCL,2025-01-21,Bologna,Borussia Dortmund,2,1,H,,,league phase,,0
+UCL,2025-01-21,Club Brugge,Juventus,0,0,D,,,league phase,,0
+UCL,2025-01-21,Liverpool,Lille,2,1,H,,,league phase,,0
+UCL,2025-01-21,Red Star Belgrade,PSV Eindhoven,2,3,A,,,league phase,,0
+UCL,2025-01-21,Slovan Bratislava,VfB Stuttgart,1,3,A,,,league phase,,0
+UCL,2025-01-22,AC Milan,Girona,1,0,H,,,league phase,,0
+UCL,2025-01-22,Arsenal,Dinamo Zagreb,3,0,H,,,league phase,,0
+UCL,2025-01-22,Celtic,Young Boys,1,0,H,,,league phase,,0
+UCL,2025-01-22,Feyenoord Rotterdam,Bayern Munich,3,0,H,,,league phase,,0
+UCL,2025-01-22,Paris Saint-Germain,Manchester City,4,2,H,,,league phase,,0
+UCL,2025-01-22,RB Leipzig,Sporting CP,2,1,H,,,league phase,,0
+UCL,2025-01-22,Real Madrid,RB Salzburg,5,1,H,,,league phase,,0
+UCL,2025-01-22,Shakhtar Donetsk,Brest,2,0,H,,,league phase,,0
+UCL,2025-01-22,Sparta Prague,Internazionale,0,1,A,,,league phase,,0
+UCL,2025-01-29,Aston Villa,Celtic,4,2,H,,,league phase,,0
+UCL,2025-01-29,Barcelona,Atalanta,2,2,D,,,league phase,,0
+UCL,2025-01-29,Bayer Leverkusen,Sparta Prague,2,0,H,,,league phase,,0
+UCL,2025-01-29,Bayern Munich,Slovan Bratislava,3,1,H,,,league phase,,0
+UCL,2025-01-29,Borussia Dortmund,Shakhtar Donetsk,3,1,H,,,league phase,,0
+UCL,2025-01-29,Brest,Real Madrid,0,3,A,,,league phase,,0
+UCL,2025-01-29,Dinamo Zagreb,AC Milan,2,1,H,,,league phase,,0
+UCL,2025-01-29,Girona,Arsenal,1,2,A,,,league phase,,0
+UCL,2025-01-29,Internazionale,AS Monaco,3,0,H,,,league phase,,0
+UCL,2025-01-29,Juventus,Benfica,0,2,A,,,league phase,,0
+UCL,2025-01-29,Lille,Feyenoord Rotterdam,6,1,H,,,league phase,,0
+UCL,2025-01-29,Manchester City,Club Brugge,3,1,H,,,league phase,,0
+UCL,2025-01-29,PSV Eindhoven,Liverpool,3,2,H,,,league phase,,0
+UCL,2025-01-29,RB Salzburg,Atlético Madrid,1,4,A,,,league phase,,0
+UCL,2025-01-29,SK Sturm Graz,RB Leipzig,1,0,H,,,league phase,,0
+UCL,2025-01-29,Sporting CP,Bologna,1,1,D,,,league phase,,0
+UCL,2025-01-29,VfB Stuttgart,Paris Saint-Germain,1,4,A,,,league phase,,0
+UCL,2025-01-29,Young Boys,Red Star Belgrade,0,1,A,,,league phase,,0
+UCL,2025-02-11,Brest,Paris Saint-Germain,0,3,A,,,knockout round playoffs,,0
+UCL,2025-02-11,Juventus,PSV Eindhoven,2,1,H,,,knockout round playoffs,,0
+UCL,2025-02-11,Manchester City,Real Madrid,2,3,A,,,knockout round playoffs,,0
+UCL,2025-02-11,Sporting CP,Borussia Dortmund,0,3,A,,,knockout round playoffs,,0
+UCL,2025-02-12,AS Monaco,Benfica,0,1,A,,,knockout round playoffs,,0
+UCL,2025-02-12,Celtic,Bayern Munich,1,2,A,,,knockout round playoffs,,0
+UCL,2025-02-12,Club Brugge,Atalanta,2,1,H,,,knockout round playoffs,,0
+UCL,2025-02-12,Feyenoord Rotterdam,AC Milan,1,0,H,,,knockout round playoffs,,0
+UCL,2025-02-18,AC Milan,Feyenoord Rotterdam,1,1,D,,,knockout round playoffs,,0
+UCL,2025-02-18,Atalanta,Club Brugge,1,3,A,,,knockout round playoffs,,0
+UCL,2025-02-18,Bayern Munich,Celtic,1,1,D,,,knockout round playoffs,,0
+UCL,2025-02-18,Benfica,AS Monaco,3,3,D,,,knockout round playoffs,,0
+UCL,2025-02-19,Borussia Dortmund,Sporting CP,0,0,D,,,knockout round playoffs,,0
+UCL,2025-02-19,PSV Eindhoven,Juventus,3,1,H,,,knockout round playoffs,,0
+UCL,2025-02-19,Paris Saint-Germain,Brest,7,0,H,,,knockout round playoffs,,0
+UCL,2025-02-19,Real Madrid,Manchester City,3,1,H,,,knockout round playoffs,,0
+UCL,2025-03-04,Borussia Dortmund,Lille,1,1,D,,,round of 16,,0
+UCL,2025-03-04,Club Brugge,Aston Villa,1,3,A,,,round of 16,,0
+UCL,2025-03-04,PSV Eindhoven,Arsenal,1,7,A,,,round of 16,,0
+UCL,2025-03-04,Real Madrid,Atlético Madrid,2,1,H,,,round of 16,,0
+UCL,2025-03-05,Bayern Munich,Bayer Leverkusen,3,0,H,,,round of 16,,0
+UCL,2025-03-05,Benfica,Barcelona,0,1,A,,,round of 16,,0
+UCL,2025-03-05,Feyenoord Rotterdam,Internazionale,0,2,A,,,round of 16,,0
+UCL,2025-03-05,Paris Saint-Germain,Liverpool,0,1,A,,,round of 16,,0
+UCL,2025-03-11,Barcelona,Benfica,3,1,H,,,round of 16,,0
+UCL,2025-03-11,Bayer Leverkusen,Bayern Munich,0,2,A,,,round of 16,,0
+UCL,2025-03-11,Internazionale,Feyenoord Rotterdam,2,1,H,,,round of 16,,0
+UCL,2025-03-11,Liverpool,Paris Saint-Germain,0,1,A,,,round of 16,,0
+UCL,2025-03-12,Arsenal,PSV Eindhoven,2,2,D,,,round of 16,,0
+UCL,2025-03-12,Aston Villa,Club Brugge,3,0,H,,,round of 16,,0
+UCL,2025-03-12,Atlético Madrid,Real Madrid,1,0,H,,,round of 16,,0
+UCL,2025-03-12,Lille,Borussia Dortmund,1,2,A,,,round of 16,,0
+UCL,2025-04-08,Arsenal,Real Madrid,3,0,H,,,quarterfinals,,1
+UCL,2025-04-08,Bayern Munich,Internazionale,1,2,A,,,quarterfinals,,1
+UCL,2025-04-09,Barcelona,Borussia Dortmund,4,0,H,,,quarterfinals,,1
+UCL,2025-04-09,Paris Saint-Germain,Aston Villa,3,1,H,,,quarterfinals,,1
+UCL,2025-04-15,Aston Villa,Paris Saint-Germain,3,2,H,,,quarterfinals,,1
+UCL,2025-04-15,Borussia Dortmund,Barcelona,3,1,H,,,quarterfinals,,1
+UCL,2025-04-16,Internazionale,Bayern Munich,2,2,D,,,quarterfinals,,1
+UCL,2025-04-16,Real Madrid,Arsenal,1,2,A,,,quarterfinals,,1
+UCL,2025-04-29,Arsenal,Paris Saint-Germain,0,1,A,,,semifinals,,1
+UCL,2025-04-30,Barcelona,Internazionale,3,3,D,,,semifinals,,1
+UCL,2025-05-06,Internazionale,Barcelona,4,3,H,,,semifinals,,1
+UCL,2025-05-07,Paris Saint-Germain,Arsenal,2,1,H,,,semifinals,,1
+UCL,2025-05-31,Paris Saint-Germain,Internazionale,5,0,H,,,final,,1
+UCL,2025-09-16,Athletic Club,Arsenal,0,2,A,,,league phase,,0
+UCL,2025-09-16,Benfica,FK Qarabag,2,3,A,,,league phase,,0
+UCL,2025-09-16,Juventus,Borussia Dortmund,4,4,D,,,league phase,,0
+UCL,2025-09-16,PSV Eindhoven,Union St.-Gilloise,1,3,A,,,league phase,,0
+UCL,2025-09-16,Real Madrid,Marseille,2,1,H,,,league phase,,0
+UCL,2025-09-16,Tottenham Hotspur,Villarreal,1,0,H,,,league phase,,0
+UCL,2025-09-17,Ajax Amsterdam,Internazionale,0,2,A,,,league phase,,0
+UCL,2025-09-17,Bayern Munich,Chelsea,3,1,H,,,league phase,,0
+UCL,2025-09-17,Liverpool,Atlético Madrid,3,2,H,,,league phase,,0
+UCL,2025-09-17,Olympiacos,Pafos,0,0,D,,,league phase,,0
+UCL,2025-09-17,Paris Saint-Germain,Atalanta,4,0,H,,,league phase,,0
+UCL,2025-09-17,Slavia Prague,Bodo/Glimt,2,2,D,,,league phase,,0
+UCL,2025-09-18,Club Brugge,AS Monaco,4,1,H,,,league phase,,0
+UCL,2025-09-18,Eintracht Frankfurt,Galatasaray,5,1,H,,,league phase,,0
+UCL,2025-09-18,F.C. København,Bayer Leverkusen,2,2,D,,,league phase,,0
+UCL,2025-09-18,Manchester City,Napoli,2,0,H,,,league phase,,0
+UCL,2025-09-18,Newcastle United,Barcelona,1,2,A,,,league phase,,0
+UCL,2025-09-18,Sporting CP,Kairat Almaty,4,1,H,,,league phase,,0
+UCL,2025-09-30,Atalanta,Club Brugge,2,1,H,,,league phase,,0
+UCL,2025-09-30,Atlético Madrid,Eintracht Frankfurt,5,1,H,,,league phase,,0
+UCL,2025-09-30,Bodo/Glimt,Tottenham Hotspur,2,2,D,,,league phase,,0
+UCL,2025-09-30,Chelsea,Benfica,1,0,H,,,league phase,,0
+UCL,2025-09-30,Galatasaray,Liverpool,1,0,H,,,league phase,,0
+UCL,2025-09-30,Internazionale,Slavia Prague,3,0,H,,,league phase,,0
+UCL,2025-09-30,Kairat Almaty,Real Madrid,0,5,A,,,league phase,,0
+UCL,2025-09-30,Marseille,Ajax Amsterdam,4,0,H,,,league phase,,0
+UCL,2025-09-30,Pafos,Bayern Munich,1,5,A,,,league phase,,0
+UCL,2025-10-01,AS Monaco,Manchester City,2,2,D,,,league phase,,0
+UCL,2025-10-01,Arsenal,Olympiacos,2,0,H,,,league phase,,0
+UCL,2025-10-01,Barcelona,Paris Saint-Germain,1,2,A,,,league phase,,0
+UCL,2025-10-01,Bayer Leverkusen,PSV Eindhoven,1,1,D,,,league phase,,0
+UCL,2025-10-01,Borussia Dortmund,Athletic Club,4,1,H,,,league phase,,0
+UCL,2025-10-01,FK Qarabag,F.C. København,2,0,H,,,league phase,,0
+UCL,2025-10-01,Napoli,Sporting CP,2,1,H,,,league phase,,0
+UCL,2025-10-01,Union St.-Gilloise,Newcastle United,0,4,A,,,league phase,,0
+UCL,2025-10-01,Villarreal,Juventus,2,2,D,,,league phase,,0
+UCL,2025-10-21,Arsenal,Atlético Madrid,4,0,H,,,league phase,,0
+UCL,2025-10-21,Barcelona,Olympiacos,6,1,H,,,league phase,,0
+UCL,2025-10-21,Bayer Leverkusen,Paris Saint-Germain,2,7,A,,,league phase,,0
+UCL,2025-10-21,F.C. København,Borussia Dortmund,2,4,A,,,league phase,,0
+UCL,2025-10-21,Kairat Almaty,Pafos,0,0,D,,,league phase,,0
+UCL,2025-10-21,Newcastle United,Benfica,3,0,H,,,league phase,,0
+UCL,2025-10-21,PSV Eindhoven,Napoli,6,2,H,,,league phase,,0
+UCL,2025-10-21,Union St.-Gilloise,Internazionale,0,4,A,,,league phase,,0
+UCL,2025-10-21,Villarreal,Manchester City,0,2,A,,,league phase,,0
+UCL,2025-10-22,AS Monaco,Tottenham Hotspur,0,0,D,,,league phase,,0
+UCL,2025-10-22,Atalanta,Slavia Prague,0,0,D,,,league phase,,0
+UCL,2025-10-22,Athletic Club,FK Qarabag,3,1,H,,,league phase,,0
+UCL,2025-10-22,Bayern Munich,Club Brugge,4,0,H,,,league phase,,0
+UCL,2025-10-22,Chelsea,Ajax Amsterdam,5,1,H,,,league phase,,0
+UCL,2025-10-22,Eintracht Frankfurt,Liverpool,1,5,A,,,league phase,,0
+UCL,2025-10-22,Galatasaray,Bodo/Glimt,3,1,H,,,league phase,,0
+UCL,2025-10-22,Real Madrid,Juventus,1,0,H,,,league phase,,0
+UCL,2025-10-22,Sporting CP,Marseille,2,1,H,,,league phase,,0
+UCL,2025-11-04,Atlético Madrid,Union St.-Gilloise,3,1,H,,,league phase,,0
+UCL,2025-11-04,Bodo/Glimt,AS Monaco,0,1,A,,,league phase,,0
+UCL,2025-11-04,Juventus,Sporting CP,1,1,D,,,league phase,,0
+UCL,2025-11-04,Liverpool,Real Madrid,1,0,H,,,league phase,,0
+UCL,2025-11-04,Napoli,Eintracht Frankfurt,0,0,D,,,league phase,,0
+UCL,2025-11-04,Olympiacos,PSV Eindhoven,1,1,D,,,league phase,,0
+UCL,2025-11-04,Paris Saint-Germain,Bayern Munich,1,2,A,,,league phase,,0
+UCL,2025-11-04,Slavia Prague,Arsenal,0,3,A,,,league phase,,0
+UCL,2025-11-04,Tottenham Hotspur,F.C. København,4,0,H,,,league phase,,0
+UCL,2025-11-05,Ajax Amsterdam,Galatasaray,0,3,A,,,league phase,,0
+UCL,2025-11-05,Benfica,Bayer Leverkusen,0,1,A,,,league phase,,0
+UCL,2025-11-05,Club Brugge,Barcelona,3,3,D,,,league phase,,0
+UCL,2025-11-05,FK Qarabag,Chelsea,2,2,D,,,league phase,,0
+UCL,2025-11-05,Internazionale,Kairat Almaty,2,1,H,,,league phase,,0
+UCL,2025-11-05,Manchester City,Borussia Dortmund,4,1,H,,,league phase,,0
+UCL,2025-11-05,Marseille,Atalanta,0,1,A,,,league phase,,0
+UCL,2025-11-05,Newcastle United,Athletic Club,2,0,H,,,league phase,,0
+UCL,2025-11-05,Pafos,Villarreal,1,0,H,,,league phase,,0
+UCL,2025-11-25,Ajax Amsterdam,Benfica,0,2,A,,,league phase,,0
+UCL,2025-11-25,Bodo/Glimt,Juventus,2,3,A,,,league phase,,0
+UCL,2025-11-25,Borussia Dortmund,Villarreal,4,0,H,,,league phase,,0
+UCL,2025-11-25,Chelsea,Barcelona,3,0,H,,,league phase,,0
+UCL,2025-11-25,Galatasaray,Union St.-Gilloise,0,1,A,,,league phase,,0
+UCL,2025-11-25,Manchester City,Bayer Leverkusen,0,2,A,,,league phase,,0
+UCL,2025-11-25,Marseille,Newcastle United,2,1,H,,,league phase,,0
+UCL,2025-11-25,Napoli,FK Qarabag,2,0,H,,,league phase,,0
+UCL,2025-11-25,Slavia Prague,Athletic Club,0,0,D,,,league phase,,0
+UCL,2025-11-26,Arsenal,Bayern Munich,3,1,H,,,league phase,,0
+UCL,2025-11-26,Atlético Madrid,Internazionale,2,1,H,,,league phase,,0
+UCL,2025-11-26,Eintracht Frankfurt,Atalanta,0,3,A,,,league phase,,0
+UCL,2025-11-26,F.C. København,Kairat Almaty,3,2,H,,,league phase,,0
+UCL,2025-11-26,Liverpool,PSV Eindhoven,1,4,A,,,league phase,,0
+UCL,2025-11-26,Olympiacos,Real Madrid,3,4,A,,,league phase,,0
+UCL,2025-11-26,Pafos,AS Monaco,2,2,D,,,league phase,,0
+UCL,2025-11-26,Paris Saint-Germain,Tottenham Hotspur,5,3,H,,,league phase,,0
+UCL,2025-11-26,Sporting CP,Club Brugge,3,0,H,,,league phase,,0
+UCL,2025-12-09,AS Monaco,Galatasaray,1,0,H,,,league phase,,0
+UCL,2025-12-09,Atalanta,Chelsea,2,1,H,,,league phase,,0
+UCL,2025-12-09,Barcelona,Eintracht Frankfurt,2,1,H,,,league phase,,0
+UCL,2025-12-09,Bayern Munich,Sporting CP,3,1,H,,,league phase,,0
+UCL,2025-12-09,Internazionale,Liverpool,0,1,A,,,league phase,,0
+UCL,2025-12-09,Kairat Almaty,Olympiacos,0,1,A,,,league phase,,0
+UCL,2025-12-09,PSV Eindhoven,Atlético Madrid,2,3,A,,,league phase,,0
+UCL,2025-12-09,Tottenham Hotspur,Slavia Prague,3,0,H,,,league phase,,0
+UCL,2025-12-09,Union St.-Gilloise,Marseille,2,3,A,,,league phase,,0
+UCL,2025-12-10,Athletic Club,Paris Saint-Germain,0,0,D,,,league phase,,0
+UCL,2025-12-10,Bayer Leverkusen,Newcastle United,2,2,D,,,league phase,,0
+UCL,2025-12-10,Benfica,Napoli,2,0,H,,,league phase,,0
+UCL,2025-12-10,Borussia Dortmund,Bodo/Glimt,2,2,D,,,league phase,,0
+UCL,2025-12-10,Club Brugge,Arsenal,0,3,A,,,league phase,,0
+UCL,2025-12-10,FK Qarabag,Ajax Amsterdam,2,4,A,,,league phase,,0
+UCL,2025-12-10,Juventus,Pafos,2,0,H,,,league phase,,0
+UCL,2025-12-10,Real Madrid,Manchester City,1,2,A,,,league phase,,0
+UCL,2025-12-10,Villarreal,F.C. København,2,3,A,,,league phase,,0
+UCL,2026-01-20,Bodo/Glimt,Manchester City,3,1,H,,,league phase,,0
+UCL,2026-01-20,F.C. København,Napoli,1,1,D,,,league phase,,0
+UCL,2026-01-20,Internazionale,Arsenal,1,3,A,,,league phase,,0
+UCL,2026-01-20,Kairat Almaty,Club Brugge,1,4,A,,,league phase,,0
+UCL,2026-01-20,Olympiacos,Bayer Leverkusen,2,0,H,,,league phase,,0
+UCL,2026-01-20,Real Madrid,AS Monaco,6,1,H,,,league phase,,0
+UCL,2026-01-20,Sporting CP,Paris Saint-Germain,2,1,H,,,league phase,,0
+UCL,2026-01-20,Tottenham Hotspur,Borussia Dortmund,2,0,H,,,league phase,,0
+UCL,2026-01-20,Villarreal,Ajax Amsterdam,1,2,A,,,league phase,,0
+UCL,2026-01-21,Atalanta,Athletic Club,2,3,A,,,league phase,,0
+UCL,2026-01-21,Bayern Munich,Union St.-Gilloise,2,0,H,,,league phase,,0
+UCL,2026-01-21,Chelsea,Pafos,1,0,H,,,league phase,,0
+UCL,2026-01-21,FK Qarabag,Eintracht Frankfurt,3,2,H,,,league phase,,0
+UCL,2026-01-21,Galatasaray,Atlético Madrid,1,1,D,,,league phase,,0
+UCL,2026-01-21,Juventus,Benfica,2,0,H,,,league phase,,0
+UCL,2026-01-21,Marseille,Liverpool,0,3,A,,,league phase,,0
+UCL,2026-01-21,Newcastle United,PSV Eindhoven,3,0,H,,,league phase,,0
+UCL,2026-01-21,Slavia Prague,Barcelona,2,4,A,,,league phase,,0
+UCL,2026-01-28,AS Monaco,Juventus,0,0,D,,,league phase,,0
+UCL,2026-01-28,Ajax Amsterdam,Olympiacos,1,2,A,,,league phase,,0
+UCL,2026-01-28,Arsenal,Kairat Almaty,3,2,H,,,league phase,,0
+UCL,2026-01-28,Athletic Club,Sporting CP,2,3,A,,,league phase,,0
+UCL,2026-01-28,Atlético Madrid,Bodo/Glimt,1,2,A,,,league phase,,0
+UCL,2026-01-28,Barcelona,F.C. København,4,1,H,,,league phase,,0
+UCL,2026-01-28,Bayer Leverkusen,Villarreal,3,0,H,,,league phase,,0
+UCL,2026-01-28,Benfica,Real Madrid,4,2,H,,,league phase,,0
+UCL,2026-01-28,Borussia Dortmund,Internazionale,0,2,A,,,league phase,,0
+UCL,2026-01-28,Club Brugge,Marseille,3,0,H,,,league phase,,0
+UCL,2026-01-28,Eintracht Frankfurt,Tottenham Hotspur,0,2,A,,,league phase,,0
+UCL,2026-01-28,Liverpool,FK Qarabag,6,0,H,,,league phase,,0
+UCL,2026-01-28,Manchester City,Galatasaray,2,0,H,,,league phase,,0
+UCL,2026-01-28,Napoli,Chelsea,2,3,A,,,league phase,,0
+UCL,2026-01-28,PSV Eindhoven,Bayern Munich,1,2,A,,,league phase,,0
+UCL,2026-01-28,Pafos,Slavia Prague,4,1,H,,,league phase,,0
+UCL,2026-01-28,Paris Saint-Germain,Newcastle United,1,1,D,,,league phase,,0
+UCL,2026-01-28,Union St.-Gilloise,Atalanta,1,0,H,,,league phase,,0
+UCL,2026-02-17,AS Monaco,Paris Saint-Germain,2,3,A,,,knockout round playoffs,,0
+UCL,2026-02-17,Benfica,Real Madrid,0,1,A,,,knockout round playoffs,,0
+UCL,2026-02-17,Borussia Dortmund,Atalanta,2,0,H,,,knockout round playoffs,,0
+UCL,2026-02-17,Galatasaray,Juventus,5,2,H,,,knockout round playoffs,,0
+UCL,2026-02-18,Bodo/Glimt,Internazionale,3,1,H,,,knockout round playoffs,,0
+UCL,2026-02-18,Club Brugge,Atlético Madrid,3,3,D,,,knockout round playoffs,,0
+UCL,2026-02-18,FK Qarabag,Newcastle United,1,6,A,,,knockout round playoffs,,0
+UCL,2026-02-18,Olympiacos,Bayer Leverkusen,0,2,A,,,knockout round playoffs,,0
+UCL,2026-02-24,Atlético Madrid,Club Brugge,4,1,H,,,knockout round playoffs,,0
+UCL,2026-02-24,Bayer Leverkusen,Olympiacos,0,0,D,,,knockout round playoffs,,0
+UCL,2026-02-24,Internazionale,Bodo/Glimt,1,2,A,,,knockout round playoffs,,0
+UCL,2026-02-24,Newcastle United,FK Qarabag,3,2,H,,,knockout round playoffs,,0
+UCL,2026-02-25,Atalanta,Borussia Dortmund,4,1,H,,,knockout round playoffs,,0
+UCL,2026-02-25,Juventus,Galatasaray,3,2,H,,,knockout round playoffs,,0
+UCL,2026-02-25,Paris Saint-Germain,AS Monaco,2,2,D,,,knockout round playoffs,,0
+UCL,2026-02-25,Real Madrid,Benfica,2,1,H,,,knockout round playoffs,,0
+UCL,2026-03-10,Atalanta,Bayern Munich,1,6,A,,,round of 16,,0
+UCL,2026-03-10,Atlético Madrid,Tottenham Hotspur,5,2,H,,,round of 16,,0
+UCL,2026-03-10,Galatasaray,Liverpool,1,0,H,,,round of 16,,0
+UCL,2026-03-10,Newcastle United,Barcelona,1,1,D,,,round of 16,,0
+UCL,2026-03-11,Bayer Leverkusen,Arsenal,1,1,D,,,round of 16,,0
+UCL,2026-03-11,Bodo/Glimt,Sporting CP,3,0,H,,,round of 16,,0
+UCL,2026-03-11,Paris Saint-Germain,Chelsea,5,2,H,,,round of 16,,0
+UCL,2026-03-11,Real Madrid,Manchester City,3,0,H,,,round of 16,,0
+UCL,2026-03-17,Arsenal,Bayer Leverkusen,2,0,H,,,round of 16,,0
+UCL,2026-03-17,Chelsea,Paris Saint-Germain,0,3,A,,,round of 16,,0
+UCL,2026-03-17,Manchester City,Real Madrid,1,2,A,,,round of 16,,0
+UCL,2026-03-17,Sporting CP,Bodo/Glimt,5,0,H,,,round of 16,,0
+UCL,2026-03-18,Barcelona,Newcastle United,7,2,H,,,round of 16,,0
+UCL,2026-03-18,Bayern Munich,Atalanta,4,1,H,,,round of 16,,0
+UCL,2026-03-18,Liverpool,Galatasaray,4,0,H,,,round of 16,,0
+UCL,2026-03-18,Tottenham Hotspur,Atlético Madrid,3,2,H,,,round of 16,,0
+UCL,2026-04-07,Real Madrid,Bayern Munich,1,2,A,,,quarterfinals,,1
+UCL,2026-04-07,Sporting CP,Arsenal,0,1,A,,,quarterfinals,,1
+UCL,2026-04-08,Barcelona,Atlético Madrid,0,2,A,,,quarterfinals,,1
+UCL,2026-04-08,Paris Saint-Germain,Liverpool,2,0,H,,,quarterfinals,,1
+UCL,2026-04-14,Atlético Madrid,Barcelona,1,2,A,,,quarterfinals,,1
+UCL,2026-04-14,Liverpool,Paris Saint-Germain,0,2,A,,,quarterfinals,,1
+UCL,2026-04-15,Arsenal,Sporting CP,0,0,D,,,quarterfinals,,1
+UCL,2026-04-15,Bayern Munich,Real Madrid,4,3,H,,,quarterfinals,,1
+UCL,2026-04-28,Paris Saint-Germain,Bayern Munich,5,4,H,,,semifinals,,1
+UCL,2026-04-29,Atlético Madrid,Arsenal,1,1,D,,,semifinals,,1
+UCL,2026-05-05,Arsenal,Atlético Madrid,1,0,H,,,semifinals,,1
+UCL,2026-05-06,Bayern Munich,Paris Saint-Germain,1,1,D,,,semifinals,,1
+UCL,2026-05-30,Paris Saint-Germain,Arsenal,1,1,D,,,final,,1

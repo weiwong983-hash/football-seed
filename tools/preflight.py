@@ -32,6 +32,7 @@ import shutil
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -44,7 +45,7 @@ SEED_MIN_BYTES = 10 * 1024
 # 版本差值不再写死：实际由台账基准动态推算（base_code - base_patch），
 # 这样尾号从 .999 进位到下一段 .0 时依然成立。下面只是 5.13.167/261 的参考值。
 VERSION_OFFSET_REF = 94
-TOOL_VERSION = "preflight 1.1 (2026-12-03)"
+TOOL_VERSION = "preflight 1.2 (2026-12-03)"
 # 数据文件连同体积下限，防止导出器写出空壳（只判非零挡不住 1KB 的残缺文件）
 DATA_FILES = [
     ("matches_export.csv", 1 * 1024 * 1024),
@@ -109,23 +110,36 @@ def sem_sha(seed):
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()
 
 
+def _token():
+    return (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or "").strip()
+
+
 def _fetch_api():
     """GitHub contents API：不经过 raw 的 CDN 缓存层，刚推完也能立刻读到新版本。
 
     raw.githubusercontent.com 的 X-Cache 会命中旧对象，且带随机 query 也照样 HIT，
     所以拿它当首选会在"刚推种子马上打包"时误判。API 返回的是当次 blob 正文。
+
+    匿名调 API 只有 60 次/小时，共享出口 IP 早就打满（实测直接 403），
+    所以没 token 时不浪费这一跳，直接交给后面的通道。
     """
-    headers = {"User-Agent": "football-preflight/1.0", "Accept": "application/vnd.github.v3+json"}
-    token = os.environ.get("GITHUB_TOKEN", "").strip()
-    if token:
-        headers["Authorization"] = "token " + token
+    token = _token()
+    if not token:
+        raise RuntimeError("未注入 GITHUB_TOKEN/GH_TOKEN，API 匿名限额 60 次/时不可靠，跳过")
+    headers = {"User-Agent": "football-preflight/1.0",
+               "Accept": "application/vnd.github.v3+json",
+               "Authorization": "token " + token}
     req = urllib.request.Request(REMOTE_API, headers=headers)
-    with urllib.request.urlopen(req, timeout=25) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        hint = "（token 无效/过期）" if exc.code in (401, 403) else ""
+        raise RuntimeError("contents API HTTP %d%s" % (exc.code, hint))
     if data.get("encoding") != "base64" or not data.get("content"):
         raise RuntimeError("contents API 返回格式异常")
     seed = json.loads(base64.b64decode(data["content"]).decode("utf-8"))
-    seed["_api_sha"] = data.get("sha")
+    seed["_api_sha"] = (data.get("sha") or "")[:7]
     return seed
 
 
@@ -346,22 +360,24 @@ def c2_seed_match(seed_path, seed, res):
         return None
     lv, rv = seed.get("version"), remote.get("version")
     src = remote.get("_source", "?")
+    blob = remote.get("_api_sha")
+    src_note = "来源 %s%s" % (src, "，blob " + blob if blob else "")
     if lv != rv:
         if isinstance(lv, int) and isinstance(rv, int) and lv > rv:
             res.fail("C2", "随包种子=远端",
-                     "随包 %s 比远端读到的 %s 新（来源 %s，已重试 3 次）：若刚推送过种子，"
-                     "多为远端缓存未刷新；稍后重跑，或注入 GITHUB_TOKEN 让它走 API" % (lv, rv, src),
+                     "随包 %s 比远端读到的 %s 新（%s，已重试 3 次）：刚推过种子多为缓存未刷新，"
+                     "稍后重跑；长期如此说明远端确实没这版" % (lv, rv, src_note),
                      str(rv), str(lv))
         else:
-            res.fail("C2", "随包种子=远端", "随包版本落后于远端（来源 %s）" % src,
+            res.fail("C2", "随包种子=远端", "随包版本落后于远端（%s）" % src_note,
                      str(rv), str(lv))
         return remote
     if sem_sha(seed) != sem_sha(remote):
         res.fail("C2", "随包种子=远端", "版本号相同但内容指纹不同（疑似手改或旧样例改名）",
                  "同版本内容一致", "指纹不一致")
         return remote
-    res.ok("C2", "随包种子=远端", "version %s，内容指纹一致，远端 %d 队（来源 %s）" %
-           (lv, len(remote.get("items") or []), remote.get("_source", "?")),
+    res.ok("C2", "随包种子=远端", "version %s，内容指纹一致，远端 %d 队（%s）" %
+           (lv, len(remote.get("items") or []), src_note),
            str(rv), str(lv))
     return remote
 
@@ -468,6 +484,13 @@ def c5_sha256(apk, res, stage):
            "64 位十六进制", h.hexdigest().upper())
 
 
+def human_size(n):
+    """体积按量级选单位，避免残缺文件被打成 0.00MB 看不出差多少。"""
+    if n < 1024 * 1024:
+        return "%.0fKB" % (n / 1024.0)
+    return "%.2fMB" % (n / 1048576.0)
+
+
 def c6_data_files(project, res):
     assets = os.path.join(project, "app", "src", "main", "assets")
     detail, bad = [], []
@@ -478,11 +501,11 @@ def c6_data_files(project, res):
             detail.append("%s=缺失" % name)
             continue
         size = os.path.getsize(path)
-        detail.append("%s=%.2fMB" % (name, size / 1048576.0))
+        detail.append("%s=%s" % (name, human_size(size)))
         if size <= 0:
             bad.append("%s 体积为 0" % name)
         elif size < floor:
-            bad.append("%s %.2fMB 低于下限 %.0fKB（疑似导出残缺）" % (name, size / 1048576.0, floor / 1024.0))
+            bad.append("%s %s 低于下限 %s（疑似导出残缺）" % (name, human_size(size), human_size(floor)))
     if bad:
         res.fail("C6", "数据文件", "；".join(bad), "三项均存在且达到体积下限", "；".join(detail))
         return

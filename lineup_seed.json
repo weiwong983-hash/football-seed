@@ -1,6 +1,6 @@
 {
-  "version": 2026120306,
-  "updatedAt": "2026-12-03T09:03:03.000Z",
+  "version": 2026120307,
+  "updatedAt": "2026-12-03T09:07:06.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -336,7 +336,7 @@
     },
     {
       "team": "Rayo Vallecano",
-      "attack": 0.96,
+      "attack": 0.93,
       "defence": 1.08,
       "note": "伤停：A. Batalla 伤缺；Luiz Felipe 伤缺；Raúl de Tomás 伤缺"
     },

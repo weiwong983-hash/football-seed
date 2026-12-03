@@ -17,6 +17,19 @@
 
 ## 2026-12-03
 
+### 18:45 主导（审核回推 + 数据推送）
+
+- 审核 preflight 1.1：C1 七种情形（正常/未bump/只改code/只改尾号/尾号+2/`.999→.0`进位/进位但code错）、C2 三种、C3、C6 四种全部复跑，判定与预期一致，上一轮的三处修正确实生效
+- 又修两处，出 1.2（本次推送）：
+  1. **API 通道没 token 会白跑一跳**：匿名调 contents API 只 60 次/时，实测直接 403，然后静默退回 raw——正是它想避开的那条通道。现在无 `GITHUB_TOKEN`/`GH_TOKEN` 时直接跳过 API 并写明原因，403/401 也标注「token 无效或过期」
+  2. **C6 低于 1MB 会打成 `0.00MB`**，看不出差多少；改按量级选单位（`1KB`、`696KB`、`1.85MB`）
+- C2 结果现在带远端 blob sha7（走 API 时），对拍可直接核对线上对象：本轮线上 `2026120307` / blob `0cf2b96`
+- 数据推送：`refresh.py` 17:07 产出的 seed `2026120307` 已入库（73 队 / 13,193 B）
+  - 与 306 的差异只有一队：巴列卡诺 攻 0.96→0.93（雷·德托马斯 由存疑转伤缺），守 1.08 不变；队名单、备注文案与 `availability.json` 三方一致
+  - 质检 `qc_seed.py`：0 条硬问题 / 6 条 R3 存疑（Bayern、多特、Bournemouth、HSV、Hoffenheim、Le Havre 共 11 人备注不全，仍是 `notes[:6]` 截断的老问题），`trust=flagged`，无硬问题即放行
+  - 简报不受影响：`briefs/latest.md` 四场不含巴列卡诺
+- 出包侧请照这三步做：① 拉最新 `tools/preflight.py`（1.2）；② 把 `assets/lineup_seed.json` 换成 307（现在还是 305，不换 C2 必红）；③ 打包时把 `GITHUB_TOKEN` 一并注入环境变量，让 C2 走 API 而不是 raw
+
 ### 18:20 主导（审核回推）
 
 - 对拍结论：`tools/preflight.py` 与 18:00 记录的预期一致——真实工程 `261/5.13.167` + 随包 seed `2026120305` → C1、C2 双红、exit 1；把 seed 换成远端 `2026120306` → C2 转绿；`--stage post` 跑 `dist/football-predictor-v5.13.167.apk` → 验签 `CN=Football Predictor`、SHA256 `A43501641988226FAF674C1C75A936BF8A5C77DDC8BCEAAF6AE506F348D0FFF2`、6,130,023 B，与 17:05 那条逐位相同

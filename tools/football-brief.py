@@ -88,6 +88,7 @@ ALIAS = {
     "atleticomadrid": "athmadrid",
     "espanyol": "espanol",
     "parissaintgermain": "parissg",
+    "rayovallecano": "vallecano",
 }
 
 SYS_PROMPT = """你是足球赛前简报编辑。输入是若干场比赛的结构化数据。
@@ -95,12 +96,14 @@ SYS_PROMPT = """你是足球赛前简报编辑。输入是若干场比赛的结�
 请写一篇中文赛前简报，规则：
 1. 每场比赛一段，80~120 字，包含：模型结论（胜平负概率）、支撑因素、风险提示。
 2. 所有数字必须与输入完全一致，不得四舍五入到不同精度、不得自行计算、不得新增任何输入里没有的数字。
-3. 只做表达转换，不做额外推断；不得预测输入之外的内容（如伤病后续、转会、天气）。
+3. 只做表达转换，不做额外推断；不得预测输入之外的内容（如伤病后续、转会、天气），也不得写输入里没有的定性判断（如「样本偏少」「状态波动大」「主场优势」「历史交锋占优」「实力差距明显」）。
 4. 不得出现任何投注、下注、资金、仓位、盈利相关的表述或建议。
 5. 语气像体育媒体赛前前瞻，客观、克制，不夸张。
 6. 输出 Markdown，不要额外解释。
 7. 若某队“伤停修正”的进攻或防守调整绝对值 ≥10%，必须用一句话点出，数字照抄输入。
-8. 每场用二级标题「## 主队 vs 客队（联赛，北京时间 时间）」，正文一段。"""
+8. 每场用二级标题「## 主队 vs 客队（联赛，北京时间 时间）」，正文一段。
+9. 若输入里有「市场对比」，用一句话并列写出「纯模型」与「市场去水」的胜平负百分比，并说明最终概率是按给定「市场权重」融合后的结果；不要自行计算差值、不要做任何加减。若输入写「未提供市场赔率」，正文不要出现市场、赔率、盘口等字样。
+10. 标了「杯赛」的场次，正文只写模型概率和两队攻防强弱，禁止把杯赛概率和联赛概率横向比较，禁止说「数据样本充足」这类结论；样本年份与场次只能照抄输入的「口径」字段。"""
 
 
 def log(msg):
@@ -205,8 +208,16 @@ def model_name(league_id, team):
     return table[cand] if cand else None
 
 
-def fixtures(conf, days=2):
-    now = datetime.now(timezone.utc)
+def _now():
+    """当前时间；测试时可用 BRIEF_NOW 覆盖（ISO 格式，带时区）。"""
+    override = os.environ.get("BRIEF_NOW")
+    if override:
+        return datetime.fromisoformat(override)
+    return datetime.now(timezone.utc)
+
+
+def fixtures(conf, days=2, now=None):
+    now = now or _now()
     horizon = now + timedelta(hours=36)
     out = []
     for league_id, cn, slug, teams in LEAGUES:
@@ -251,15 +262,231 @@ def fixtures(conf, days=2):
     return out
 
 
+CUP_SOURCES = [
+    ("欧冠", "uefa.champions", "ucl"),
+]
+_CUP_TEAMS = {}
+_CUP_MODELS = {}
+_LEAGUE_TEAMS = None
+_LEAGUE_FILES = {
+    "epl": "models/leagues/epl.json",
+    "laliga": "models/leagues/laliga.json",
+    "seriea": "models/leagues/seriea.json",
+    "bundesliga": "models/leagues/bundesliga.json",
+    "ligue1": "models/leagues/ligue1.json",
+}
+
+
+def cup_model(cup_id):
+    if cup_id not in _CUP_MODELS:
+        path = os.path.join(ROOT, "models", "cups", "%s.json" % cup_id)
+        with open(path, encoding="utf-8") as fh:
+            _CUP_MODELS[cup_id] = json.load(fh)
+        _CUP_TEAMS[cup_id] = set(_CUP_MODELS[cup_id].get("teams", {}).keys())
+    return _CUP_MODELS[cup_id]
+
+
+def cup_model_teams(cup_id):
+    if cup_id not in _CUP_TEAMS:
+        try:
+            cup_model(cup_id)
+        except Exception as exc:  # noqa: BLE001
+            log("[杯赛] 读取模型失败：%s" % exc)
+            _CUP_TEAMS[cup_id] = set()
+    return _CUP_TEAMS.get(cup_id) or set()
+
+
+def league_teams():
+    global _LEAGUE_TEAMS
+    if _LEAGUE_TEAMS is None:
+        _LEAGUE_TEAMS = {}
+        for lid, rel in _LEAGUE_FILES.items():
+            path = os.path.join(ROOT, rel)
+            if not os.path.exists(path):
+                continue
+            try:
+                with open(path, encoding="utf-8") as fh:
+                    data = json.load(fh)
+            except Exception as exc:  # noqa: BLE001
+                log("[杯赛] 读联赛模型 %s 失败：%s" % (rel, exc))
+                continue
+            for name, params in (data.get("teams") or {}).items():
+                _LEAGUE_TEAMS[norm(name)] = {
+                    "league": lid, "ref": name,
+                    "attack": params.get("attack", 0), "defense": params.get("defense", 0),
+                }
+    return _LEAGUE_TEAMS
+
+
+def prior_for(raw, cup_id):
+    """找某队的联赛先验，换算到杯赛尺度（加联赛偏移）。找不到返回 None。"""
+    model = cup_model(cup_id)
+    offsets = ((model.get("meta") or {}).get("prior") or {}).get("offsets") or {}
+    key = norm(raw)
+    key = ALIAS.get(key, key)
+    hit = league_teams().get(key)
+    if not hit:
+        for cand, val in league_teams().items():
+            if len(cand) >= 5 and (cand in key or key in cand):
+                hit = val
+                break
+    if not hit or hit["league"] not in offsets:
+        return None
+    offset = offsets[hit["league"]]
+    return {
+        "attack": hit["attack"] + offset.get("attack", 0),
+        "defense": hit["defense"] + offset.get("defense", 0),
+        "league": hit["league"], "ref": hit["ref"],
+    }
+
+
+def cup_predict_model(cup_id, extra):
+    """把缺队用联赛先验补进杯赛模型副本，返回 (临时模型路径, 补进来的队)。"""
+    model = json.loads(json.dumps(cup_model(cup_id)))
+    added = {}
+    for name in extra:
+        prior = prior_for(name, cup_id)
+        if not prior:
+            continue
+        model["teams"][name] = {"attack": prior["attack"], "defense": prior["defense"]}
+        added[name] = prior
+    if not added:
+        return None, {}
+    fingerprint = str(abs(hash(tuple(sorted(extra)))) % 1000000)
+    path = os.path.join("/tmp", "cupmodel_%s_%s.json" % (cup_id, fingerprint))
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(model, fh)
+    return path, added
+
+
+def cup_fixtures(days=2, now=None):
+    """抓杯赛赛程；缺样本的队先尝试联赛先验补，连先验也没有就不出概率。"""
+    now = now or _now()
+    horizon = now + timedelta(hours=36)
+    events = []
+    for cn, slug, cup_id in CUP_SOURCES:
+        for offset in range(days):
+            ds = (now + timedelta(days=offset)).strftime("%Y%m%d")
+            url = ("https://site.api.espn.com/apis/site/v2/sports/soccer/%s/"
+                   "scoreboard?dates=%s" % (slug, ds))
+            try:
+                data = get_json(url)
+            except Exception as exc:  # noqa: BLE001
+                log("[杯赛] %s %s 拉取失败: %s" % (cn, ds, exc))
+                continue
+            for event in data.get("events", []):
+                state = (((event.get("status") or {}).get("type") or {}).get("state") or "")
+                if state == "post":
+                    continue
+                start = datetime.fromisoformat(event["date"].replace("Z", "+00:00"))
+                if not (now - timedelta(minutes=30) <= start <= horizon):
+                    continue
+                comp = (event.get("competitions") or [{}])[0]
+                sides = {}
+                for competitor in comp.get("competitors", []):
+                    sides[competitor.get("homeAway")] = (competitor.get("team") or {}).get("displayName", "")
+                home, away = sides.get("home", ""), sides.get("away", "")
+                if home and away:
+                    events.append({"cn": cn, "cupId": cup_id, "home": home, "away": away, "start": start})
+
+    missing_by_cup = {}
+    for item in events:
+        known = cup_model_teams(item["cupId"])
+        for name in (item["home"], item["away"]):
+            if name not in known:
+                missing_by_cup.setdefault(item["cupId"], set()).add(name)
+
+    paths = {}
+    added_all = {}
+    for cup_id, names in missing_by_cup.items():
+        path, added = cup_predict_model(cup_id, sorted(names))
+        paths[cup_id] = path
+        added_all.update(added)
+    if added_all:
+        log("[杯赛] 用联赛先验补入 %d 队：%s" % (
+            len(added_all), "、".join("%s(%s)" % (n, v["league"]) for n, v in added_all.items())))
+
+    out, skipped = [], []
+    for item in events:
+        cup_id = item["cupId"]
+        known = cup_model_teams(cup_id)
+        effective = set(known) | set(added_all)
+        if item["home"] not in effective or item["away"] not in effective:
+            lack = "、".join(x for x in (item["home"], item["away"]) if x not in effective)
+            skipped.append("%s %s vs %s（模型无 %s 的样本）" % (item["cn"], item["home"], item["away"], lack))
+            continue
+        prior_teams = [x for x in (item["home"], item["away"]) if x not in known]
+        out.append({
+            "league": item["cn"], "leagueId": cup_id, "cupId": cup_id, "isCup": True,
+            "home": item["home"], "away": item["away"],
+            "homeModel": item["home"], "awayModel": item["away"],
+            "modelPath": paths.get(cup_id) or ("models/cups/%s.json" % cup_id),
+            "priorTeams": prior_teams,
+            "start": item["start"], "startCst": item["start"].astimezone(CST).strftime("%m-%d %H:%M"),
+        })
+    out.sort(key=lambda item: item["start"])
+    return out, skipped
+
+
+FIXTURES_URL = "https://football-data.co.uk/fixtures.csv"
+ODDS_DIVS = {"E0": "epl", "SP1": "laliga", "D1": "bundesliga", "I1": "seriea", "F1": "ligue1"}
+_ODDS_CACHE = {}
+
+
+def _okey(name):
+    return re.sub(r"[^a-z0-9]", "", (name or "").lower())
+
+
+def fetch_odds():
+    """抓 football-data.co.uk 当期赛程赔率，返回 {(主队key, 客队key): (h, d, a)}。抓不到返回空。"""
+    if _ODDS_CACHE:
+        return _ODDS_CACHE
+    try:
+        req = Request(FIXTURES_URL, headers={"User-Agent": UA})
+        raw = urlopen(req, timeout=25).read().decode("utf-8-sig", errors="replace")
+    except Exception as exc:
+        log("[赔率] 抓取失败：%s" % exc)
+        return {}
+    import csv as _csv
+    import io as _io
+    try:
+        rows = list(_csv.DictReader(_io.StringIO(raw)))
+    except Exception as exc:
+        log("[赔率] 解析失败：%s" % exc)
+        return {}
+    for row in rows:
+        if (row.get("Div") or "").strip() not in ODDS_DIVS:
+            continue
+        h, d, a = row.get("AvgH"), row.get("AvgD"), row.get("AvgA")
+        if not (h and d and a):
+            h, d, a = row.get("B365H"), row.get("B365D"), row.get("B365A")
+        try:
+            vals = (float(h), float(d), float(a))
+        except (TypeError, ValueError):
+            continue
+        if min(vals) <= 1.0:
+            continue
+        _ODDS_CACHE[(_okey(row.get("HomeTeam")), _okey(row.get("AwayTeam")))] = vals
+    log("[赔率] 抓到 %d 场五大联赛当期赔率" % len(_ODDS_CACHE))
+    return _ODDS_CACHE
+
+
 def predict_one(game):
+    model_path = game.get("modelPath") or (
+        ("models/cups/%s.json" % game["cupId"]) if game.get("isCup")
+        else ("models/leagues/%s.json" % game["leagueId"]))
     cmd = [
         "node", "src/cli.js", "predict",
-        "--model", "models/leagues/%s.json" % game["leagueId"],
+        "--model", model_path,
         "--home", game["homeModel"], "--away", game["awayModel"],
         "--match-date", game["start"].strftime("%Y-%m-%d"),
-        "--availability", "data/availability.json",
-        "--json",
     ]
+    if not game.get("isCup"):
+        cmd += ["--availability", "data/availability.json"]
+    odds = game.get("odds")
+    if odds:
+        cmd += ["--odds", "%.2f,%.2f,%.2f" % odds]
+    cmd.append("--json")
     proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, timeout=120)
     if proc.returncode != 0:
         raise RuntimeError((proc.stderr or proc.stdout or "").strip()[:300])
@@ -269,10 +496,29 @@ def predict_one(game):
 def brief_input(game, prediction):
     analysis = prediction.get("analysis") or {}
     probs = prediction.get("probabilities") or {}
+    pure = prediction.get("pureProbabilities") or {}
+    blend = prediction.get("marketBlend") or {}
+    market = blend.get("marketProbabilities") or {}
     availability = prediction.get("availability") or {}
+    probability = {
+        "主胜": pct(probs.get("home")), "平局": pct(probs.get("draw")), "客胜": pct(probs.get("away")),
+    }
+    market_block = None
+    if blend.get("applied") and market:
+        market_block = {
+            "纯模型": {"主胜": pct(pure.get("home")), "平局": pct(pure.get("draw")), "客胜": pct(pure.get("away"))},
+            "市场去水": {"主胜": pct(market.get("home")), "平局": pct(market.get("draw")), "客胜": pct(market.get("away"))},
+            "市场权重": pct(blend.get("weight")),
+        }
+    caliber = ("杯赛｜近三季欧冠 502 场真实比分训练，无市场赔率源" if game.get("isCup")
+               else "联赛｜联赛历史数据训练，含市场赔率校正")
+    if game.get("priorTeams"):
+        caliber += "；%s 无欧冠样本，按其国内联赛攻防参数估计" % "、".join(game["priorTeams"])
     return {
         "对阵": "%s vs %s（%s，北京时间 %s）" % (game["home"], game["away"], game["league"], game["startCst"]),
-        "模型概率": {"主胜": pct(probs.get("home")), "平局": pct(probs.get("draw")), "客胜": pct(probs.get("away"))},
+        "口径": caliber,
+        "模型概率": probability,
+        "市场对比": market_block if market_block else "未提供市场赔率",
         "预期比分": "%.2f - %.2f" % (prediction.get("expectedGoals", {}).get("home", 0),
                                    prediction.get("expectedGoals", {}).get("away", 0)),
         "双方进球": pct(prediction.get("bothTeamsScore")),
@@ -340,11 +586,27 @@ def main():
     conf = load_env()
     log("=== 简报开始 ===")
 
-    games = fixtures(conf)
+    now = _now()
+    league_games = fixtures(conf, now=now)
+    cup_games, cup_skipped = cup_fixtures(now=now)
+    games = sorted(league_games + cup_games, key=lambda item: item["start"])
     if not games:
-        log("未来 36 小时内无五大联赛比赛，本次不生成简报")
+        log("未来 36 小时内无比赛（含杯赛），本次不生成简报")
+        for item in cup_skipped:
+            log("[杯赛] 跳过 %s" % item)
         return 0
-    log("找到 %d 场比赛" % len(games))
+    log("找到 %d 场比赛（联赛 %d、杯赛 %d）" % (len(games), len(league_games), len(cup_games)))
+    for item in cup_skipped:
+        log("[杯赛] 跳过 %s" % item)
+
+    odds_map = fetch_odds()
+    matched = 0
+    for game in games:
+        odds = odds_map.get((_okey(game["homeModel"]), _okey(game["awayModel"])))
+        if odds:
+            game["odds"] = odds
+            matched += 1
+    log("赔率匹配 %d/%d 场" % (matched, len(games)))
 
     payloads, failed = [], []
     for game in games:
@@ -365,18 +627,36 @@ def main():
         log("LLM 生成失败: %s" % exc)
         return 1
 
-    day = datetime.now(CST).strftime("%Y-%m-%d")
+    day = now.astimezone(CST).strftime("%Y-%m-%d")
     first_cst = payloads[0][0]["start"].astimezone(CST).strftime("%m-%d")
     last_cst = payloads[-1][0]["start"].astimezone(CST).strftime("%m-%d")
     label = first_cst if first_cst == last_cst else "%s~%s" % (first_cst, last_cst)
-    header = ("# %s 五大联赛赛前简报（%s）\n\n"
+    header = ("# %s 赛前简报（%s）\n\n"
               "> 数据来源：赛程来自公开接口，概率与伤停修正由本地模型计算；本简报仅做表达整理，不含投注建议。\n\n"
               % (day, label))
     md = header + body.strip() + "\n\n---\n\n**本场次清单**\n\n"
     for game, _item in payloads:
-        md += "- %s %s vs %s（北京时间 %s）\n" % (game["league"], game["home"], game["away"], game["startCst"])
-    if failed:
-        md += "\n**未生成**\n\n" + "\n".join("- %s" % item for item in failed) + "\n"
+        tag = ("｜杯赛，无市场价" if game.get("isCup")
+               else ("｜含市场价" if game.get("odds") else "｜无市场价"))
+        md += "- %s %s vs %s（北京时间 %s）%s\n" % (
+            game["league"], game["home"], game["away"], game["startCst"], tag)
+    league_payloads = [(g, i) for g, i in payloads if not g.get("isCup")]
+    if league_payloads:
+        covered = sum(1 for g, _i in league_payloads if g.get("odds"))
+        by_league = {}
+        for g, _i in league_payloads:
+            stat = by_league.setdefault(g["league"], [0, 0])
+            stat[1] += 1
+            if g.get("odds"):
+                stat[0] += 1
+        md += ("\n**市场赔率覆盖**：%d/%d 场（%s），无市场价的场次只给纯模型概率。\n"
+               % (covered, len(league_payloads),
+                  "、".join("%s %d/%d" % (k, v[0], v[1]) for k, v in by_league.items())))
+    if any(g.get("isCup") for g, _i in payloads):
+        md += "\n**杯赛口径**：样本为近三季欧冠 502 场真实比分，杯赛没有公开赔率可用，概率为纯模型输出，不与联赛概率横向比较。\n"
+    pending = list(failed) + list(cup_skipped)
+    if pending:
+        md += "\n**未生成**\n\n" + "\n".join("- %s" % item for item in pending) + "\n"
 
     os.makedirs(BRIEF_DIR, exist_ok=True)
     date_path = os.path.join(BRIEF_DIR, "%s.md" % day)

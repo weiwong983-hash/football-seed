@@ -5,7 +5,7 @@
 ## 协作约定
 
 1. **只出 release 签名包**。证书：工程根 `football-release.keystore`，别名 `football`，口令经环境变量 `FB_STORE_PASS` 注入，不写进任何文件或台账。不再出 debug 包——两种签名不能互相覆盖，切换一次就要卸载一次。
-2. **版本号规则**：打包前读 `app/build.gradle.kts` 的 `versionCode` 当前值，+1 使用；不得凭记忆编号，也不要单独维护自己的计数。
+2. **版本号规则**：打包前读 `app/build.gradle.kts` 的 `versionCode` 当前值 +1 使用，`versionName` 尾号同步 +1，两者必须成对（例如 `261/5.13.167` → `262/5.13.168`）；不得凭记忆编号，也不要单独维护自己的计数。尾号到 999 后进位到下一段（`5.13.999` → `5.14.0`），此时同样只要求 `versionCode` 相对上一版 +1。
 3. **随包伤停**：`assets/lineup_seed.json` 打包前必须核对 version 与线上仓库一致，不得使用示例数据（历史上出现过 548 字节、只有阿森纳和切尔西两条的样例）。
 4. **文件边界**
    - 数据层（`lineup_seed.json`、`briefs/`、`tools/`、云主机 `refresh.py` 与 `football-brief.py`）：由主导助手维护，另一方只读。
@@ -13,8 +13,20 @@
    - 源码（`MainActivity.kt`、`BriefStore.kt`、`BriefText.kt`、`activity_main.xml`、`build.gradle.kts`）：改动必须在入口记录一行，避免互相覆盖。
 5. **出包后必须追加一条**：版本号、签名类型、SHA256、产物路径、本次包含的改动。
 6. **冲突取舍**：数据以 GitHub 仓库 `weiwong983-hash/football-seed` 为准；源码以工程目录 `Doubao_bak\chats\2026-11-02\football-android` 为准。
+7. **审核回推流程**：出包侧做完改动或出包后，先把产物与记录推到仓库并追加 handoff，不要直接交付；由主导侧审核（含跑 `tools/preflight.py` 对拍），发现问题由主导直接修改 `tools/` 与数据层并回推仓库，出包侧再从仓库拉最新版执行。源码与模型数据的改动仍按第 4 条边界走，不因本条扩大任何一方的写权限。
 
 ## 2026-12-03
+
+### 18:20 主导（审核回推）
+
+- 对拍结论：`tools/preflight.py` 与 18:00 记录的预期一致——真实工程 `261/5.13.167` + 随包 seed `2026120305` → C1、C2 双红、exit 1；把 seed 换成远端 `2026120306` → C2 转绿；`--stage post` 跑 `dist/football-predictor-v5.13.167.apk` → 验签 `CN=Football Predictor`、SHA256 `A43501641988226FAF674C1C75A936BF8A5C77DDC8BCEAAF6AE506F348D0FFF2`、6,130,023 B，与 17:05 那条逐位相同
+- 已修正三处并推送 `tools/preflight.py`（1.1 版，commit `f855c4eb`，24,480 B）：
+  1. **C2 取数顺序改为 contents API → gh → raw → PowerShell**。实测 raw 的 CDN 对随机 query 仍返回 `X-Cache: HIT`，`?t=` 破缓存无效，刚推完种子立刻打包会误判「随包超前」。API 不经过这层缓存，但需 token，匿名共享 IP 容易 403 限流
+  2. **C1 的「差值恒为 94」改为按台账基准动态推算**（`base_code - base_patch`）；同段内校验差值，尾号进位到新段时放开差值、只认两者各 +1。七种情形实测（正常 +1／只改 code／只改尾号／未 bump／尾号 +2 手改／`.999→.0` 进位／进位但 code 错）判定全部符合预期
+  3. **C6 增加体积下限**（csv ≥1MB、`model_export.json` ≥512KB、`xg_profile.json` ≥100KB），防导出器写出空壳；把 csv 打残成 1KB 时能被拦住
+- C2 在「随包比远端新」时加两轮 20 秒重试，并在结果里打印远端来源（api/gh/raw），对拍时可直观看走的是哪条通道
+- 协作约定第 2 条已补「versionName 尾号同步 +1」；新增第 7 条审核回推流程
+- 给出包侧两条要求：① 打包时把 `GITHUB_TOKEN` 一并注入环境变量（不落文件），否则 C2 只能靠 raw 承担缓存误判；② 拉最新 `tools/preflight.py` 后先跑一次再打包，不要沿用本地旧副本
 
 ### 18:00 主导（Windows 打包侧）
 

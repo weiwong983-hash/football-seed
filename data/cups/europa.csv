@@ -1,0 +1,379 @@
+Div,Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HomeXG,AwayXG,Stage,Leg,Neutral
+UEL,2024-09-25,AZ Alkmaar,IF Elfsborg,3,2,H,,,league phase,,0
+UEL,2024-09-25,Anderlecht,Ferencvaros,2,1,H,,,league phase,,0
+UEL,2024-09-25,Bodo/Glimt,FC Porto,3,2,H,,,league phase,,0
+UEL,2024-09-25,Dynamo Kyiv,Lazio,0,3,A,,,league phase,,0
+UEL,2024-09-25,FC Midtjylland,TSG Hoffenheim,1,1,D,,,league phase,,0
+UEL,2024-09-25,Galatasaray,PAOK,3,1,H,,,league phase,,0
+UEL,2024-09-25,Ludogorets Razgrad,Slavia Prague,0,2,A,,,league phase,,0
+UEL,2024-09-25,Manchester United,FC Twente,1,1,D,,,league phase,,0
+UEL,2024-09-25,Nice,Real Sociedad,1,1,D,,,league phase,,0
+UEL,2024-09-26,AS Roma,Athletic Club,1,1,D,,,league phase,,0
+UEL,2024-09-26,Ajax Amsterdam,Besiktas,4,0,H,,,league phase,,0
+UEL,2024-09-26,Braga,Maccabi Tel-Aviv,2,1,H,,,league phase,,0
+UEL,2024-09-26,Eintracht Frankfurt,Viktoria Plzen,3,3,D,,,league phase,,0
+UEL,2024-09-26,FCSB,Rigas Futbola Skola,4,1,H,,,league phase,,0
+UEL,2024-09-26,Fenerbahce,Union St.-Gilloise,2,1,H,,,league phase,,0
+UEL,2024-09-26,Lyon,Olympiacos,2,0,H,,,league phase,,0
+UEL,2024-09-26,Malmö FF,Rangers,0,2,A,,,league phase,,0
+UEL,2024-09-26,Tottenham Hotspur,FK Qarabag,3,0,H,,,league phase,,0
+UEL,2024-10-03,Athletic Club,AZ Alkmaar,2,0,H,,,league phase,,0
+UEL,2024-10-03,Besiktas,Eintracht Frankfurt,1,3,A,,,league phase,,0
+UEL,2024-10-03,FC Porto,Manchester United,3,3,D,,,league phase,,0
+UEL,2024-10-03,FC Twente,Fenerbahce,1,1,D,,,league phase,,0
+UEL,2024-10-03,FK Qarabag,Malmö FF,1,2,A,,,league phase,,0
+UEL,2024-10-03,Ferencvaros,Tottenham Hotspur,1,2,A,,,league phase,,0
+UEL,2024-10-03,IF Elfsborg,AS Roma,1,0,H,,,league phase,,0
+UEL,2024-10-03,Lazio,Nice,4,1,H,,,league phase,,0
+UEL,2024-10-03,Maccabi Tel-Aviv,FC Midtjylland,0,2,A,,,league phase,,0
+UEL,2024-10-03,Olympiacos,Braga,3,0,H,,,league phase,,0
+UEL,2024-10-03,PAOK,FCSB,0,1,A,,,league phase,,0
+UEL,2024-10-03,Rangers,Lyon,1,4,A,,,league phase,,0
+UEL,2024-10-03,Real Sociedad,Anderlecht,1,2,A,,,league phase,,0
+UEL,2024-10-03,Rigas Futbola Skola,Galatasaray,2,2,D,,,league phase,,0
+UEL,2024-10-03,Slavia Prague,Ajax Amsterdam,1,1,D,,,league phase,,0
+UEL,2024-10-03,TSG Hoffenheim,Dynamo Kyiv,2,0,H,,,league phase,,0
+UEL,2024-10-03,Union St.-Gilloise,Bodo/Glimt,0,0,D,,,league phase,,0
+UEL,2024-10-03,Viktoria Plzen,Ludogorets Razgrad,0,0,D,,,league phase,,0
+UEL,2024-10-23,Braga,Bodo/Glimt,1,2,A,,,league phase,,0
+UEL,2024-10-23,Galatasaray,IF Elfsborg,4,3,H,,,league phase,,0
+UEL,2024-10-24,AS Roma,Dynamo Kyiv,1,0,H,,,league phase,,0
+UEL,2024-10-24,Anderlecht,Ludogorets Razgrad,2,0,H,,,league phase,,0
+UEL,2024-10-24,Athletic Club,Slavia Prague,1,0,H,,,league phase,,0
+UEL,2024-10-24,Eintracht Frankfurt,Rigas Futbola Skola,1,0,H,,,league phase,,0
+UEL,2024-10-24,FC Midtjylland,Union St.-Gilloise,1,0,H,,,league phase,,0
+UEL,2024-10-24,FC Porto,TSG Hoffenheim,2,0,H,,,league phase,,0
+UEL,2024-10-24,FC Twente,Lazio,0,2,A,,,league phase,,0
+UEL,2024-10-24,FK Qarabag,Ajax Amsterdam,0,3,A,,,league phase,,0
+UEL,2024-10-24,Fenerbahce,Manchester United,1,1,D,,,league phase,,0
+UEL,2024-10-24,Ferencvaros,Nice,1,0,H,,,league phase,,0
+UEL,2024-10-24,Lyon,Besiktas,0,1,A,,,league phase,,0
+UEL,2024-10-24,Maccabi Tel-Aviv,Real Sociedad,1,2,A,,,league phase,,0
+UEL,2024-10-24,Malmö FF,Olympiacos,0,1,A,,,league phase,,0
+UEL,2024-10-24,PAOK,Viktoria Plzen,2,2,D,,,league phase,,0
+UEL,2024-10-24,Rangers,FCSB,4,0,H,,,league phase,,0
+UEL,2024-10-24,Tottenham Hotspur,AZ Alkmaar,1,0,H,,,league phase,,0
+UEL,2024-11-06,Besiktas,Malmö FF,2,1,H,,,league phase,,0
+UEL,2024-11-07,AZ Alkmaar,Fenerbahce,3,1,H,,,league phase,,0
+UEL,2024-11-07,Ajax Amsterdam,Maccabi Tel-Aviv,5,0,H,,,league phase,,0
+UEL,2024-11-07,Bodo/Glimt,FK Qarabag,1,2,A,,,league phase,,0
+UEL,2024-11-07,Dynamo Kyiv,Ferencvaros,0,4,A,,,league phase,,0
+UEL,2024-11-07,Eintracht Frankfurt,Slavia Prague,1,0,H,,,league phase,,0
+UEL,2024-11-07,FCSB,FC Midtjylland,2,0,H,,,league phase,,0
+UEL,2024-11-07,Galatasaray,Tottenham Hotspur,3,2,H,,,league phase,,0
+UEL,2024-11-07,IF Elfsborg,Braga,1,1,D,,,league phase,,0
+UEL,2024-11-07,Lazio,FC Porto,2,1,H,,,league phase,,0
+UEL,2024-11-07,Ludogorets Razgrad,Athletic Club,1,2,A,,,league phase,,0
+UEL,2024-11-07,Manchester United,PAOK,2,0,H,,,league phase,,0
+UEL,2024-11-07,Nice,FC Twente,2,2,D,,,league phase,,0
+UEL,2024-11-07,Olympiacos,Rangers,1,1,D,,,league phase,,0
+UEL,2024-11-07,Rigas Futbola Skola,Anderlecht,1,1,D,,,league phase,,0
+UEL,2024-11-07,TSG Hoffenheim,Lyon,2,2,D,,,league phase,,0
+UEL,2024-11-07,Union St.-Gilloise,AS Roma,1,1,D,,,league phase,,0
+UEL,2024-11-07,Viktoria Plzen,Real Sociedad,2,1,H,,,league phase,,0
+UEL,2024-11-28,AZ Alkmaar,Galatasaray,1,1,D,,,league phase,,0
+UEL,2024-11-28,Anderlecht,FC Porto,2,2,D,,,league phase,,0
+UEL,2024-11-28,Athletic Club,IF Elfsborg,3,0,H,,,league phase,,0
+UEL,2024-11-28,Besiktas,Maccabi Tel-Aviv,1,3,A,,,league phase,,0
+UEL,2024-11-28,Braga,TSG Hoffenheim,3,0,H,,,league phase,,0
+UEL,2024-11-28,Dynamo Kyiv,Viktoria Plzen,1,2,A,,,league phase,,0
+UEL,2024-11-28,FC Midtjylland,Eintracht Frankfurt,1,2,A,,,league phase,,0
+UEL,2024-11-28,FC Twente,Union St.-Gilloise,0,1,A,,,league phase,,0
+UEL,2024-11-28,FCSB,Olympiacos,0,0,D,,,league phase,,0
+UEL,2024-11-28,FK Qarabag,Lyon,1,4,A,,,league phase,,0
+UEL,2024-11-28,Ferencvaros,Malmö FF,4,1,H,,,league phase,,0
+UEL,2024-11-28,Lazio,Ludogorets Razgrad,0,0,D,,,league phase,,0
+UEL,2024-11-28,Manchester United,Bodo/Glimt,3,2,H,,,league phase,,0
+UEL,2024-11-28,Nice,Rangers,1,4,A,,,league phase,,0
+UEL,2024-11-28,Real Sociedad,Ajax Amsterdam,2,0,H,,,league phase,,0
+UEL,2024-11-28,Rigas Futbola Skola,PAOK,0,2,A,,,league phase,,0
+UEL,2024-11-28,Slavia Prague,Fenerbahce,1,2,A,,,league phase,,0
+UEL,2024-11-28,Tottenham Hotspur,AS Roma,2,2,D,,,league phase,,0
+UEL,2024-12-11,Fenerbahce,Athletic Club,0,2,A,,,league phase,,0
+UEL,2024-12-12,AS Roma,Braga,3,0,H,,,league phase,,0
+UEL,2024-12-12,Ajax Amsterdam,Lazio,1,3,A,,,league phase,,0
+UEL,2024-12-12,Bodo/Glimt,Besiktas,2,1,H,,,league phase,,0
+UEL,2024-12-12,FC Porto,FC Midtjylland,2,0,H,,,league phase,,0
+UEL,2024-12-12,IF Elfsborg,FK Qarabag,1,0,H,,,league phase,,0
+UEL,2024-12-12,Ludogorets Razgrad,AZ Alkmaar,2,2,D,,,league phase,,0
+UEL,2024-12-12,Lyon,Eintracht Frankfurt,3,2,H,,,league phase,,0
+UEL,2024-12-12,Maccabi Tel-Aviv,Rigas Futbola Skola,2,1,H,,,league phase,,0
+UEL,2024-12-12,Malmö FF,Galatasaray,2,2,D,,,league phase,,0
+UEL,2024-12-12,Olympiacos,FC Twente,0,0,D,,,league phase,,0
+UEL,2024-12-12,PAOK,Ferencvaros,5,0,H,,,league phase,,0
+UEL,2024-12-12,Rangers,Tottenham Hotspur,1,1,D,,,league phase,,0
+UEL,2024-12-12,Real Sociedad,Dynamo Kyiv,3,0,H,,,league phase,,0
+UEL,2024-12-12,Slavia Prague,Anderlecht,1,2,A,,,league phase,,0
+UEL,2024-12-12,TSG Hoffenheim,FCSB,0,0,D,,,league phase,,0
+UEL,2024-12-12,Union St.-Gilloise,Nice,2,1,H,,,league phase,,0
+UEL,2024-12-12,Viktoria Plzen,Manchester United,1,2,A,,,league phase,,0
+UEL,2025-01-21,Galatasaray,Dynamo Kyiv,3,3,D,,,league phase,,0
+UEL,2025-01-22,Besiktas,Athletic Club,4,1,H,,,league phase,,0
+UEL,2025-01-23,AZ Alkmaar,AS Roma,1,0,H,,,league phase,,0
+UEL,2025-01-23,Bodo/Glimt,Maccabi Tel-Aviv,3,1,H,,,league phase,,0
+UEL,2025-01-23,Eintracht Frankfurt,Ferencvaros,2,0,H,,,league phase,,0
+UEL,2025-01-23,FC Porto,Olympiacos,0,1,A,,,league phase,,0
+UEL,2025-01-23,FK Qarabag,FCSB,2,3,A,,,league phase,,0
+UEL,2025-01-23,Fenerbahce,Lyon,0,0,D,,,league phase,,0
+UEL,2025-01-23,IF Elfsborg,Nice,1,0,H,,,league phase,,0
+UEL,2025-01-23,Lazio,Real Sociedad,3,1,H,,,league phase,,0
+UEL,2025-01-23,Ludogorets Razgrad,FC Midtjylland,0,2,A,,,league phase,,0
+UEL,2025-01-23,Malmö FF,FC Twente,2,3,A,,,league phase,,0
+UEL,2025-01-23,Manchester United,Rangers,2,1,H,,,league phase,,0
+UEL,2025-01-23,PAOK,Slavia Prague,2,0,H,,,league phase,,0
+UEL,2025-01-23,Rigas Futbola Skola,Ajax Amsterdam,1,0,H,,,league phase,,0
+UEL,2025-01-23,TSG Hoffenheim,Tottenham Hotspur,2,3,A,,,league phase,,0
+UEL,2025-01-23,Union St.-Gilloise,Braga,2,1,H,,,league phase,,0
+UEL,2025-01-23,Viktoria Plzen,Anderlecht,2,0,H,,,league phase,,0
+UEL,2025-01-30,AS Roma,Eintracht Frankfurt,2,0,H,,,league phase,,0
+UEL,2025-01-30,Ajax Amsterdam,Galatasaray,2,1,H,,,league phase,,0
+UEL,2025-01-30,Anderlecht,TSG Hoffenheim,3,4,A,,,league phase,,0
+UEL,2025-01-30,Athletic Club,Viktoria Plzen,3,1,H,,,league phase,,0
+UEL,2025-01-30,Braga,Lazio,1,0,H,,,league phase,,0
+UEL,2025-01-30,Dynamo Kyiv,Rigas Futbola Skola,1,0,H,,,league phase,,0
+UEL,2025-01-30,FC Midtjylland,Fenerbahce,2,2,D,,,league phase,,0
+UEL,2025-01-30,FC Twente,Besiktas,1,0,H,,,league phase,,0
+UEL,2025-01-30,FCSB,Manchester United,0,2,A,,,league phase,,0
+UEL,2025-01-30,Ferencvaros,AZ Alkmaar,4,3,H,,,league phase,,0
+UEL,2025-01-30,Lyon,Ludogorets Razgrad,1,1,D,,,league phase,,0
+UEL,2025-01-30,Maccabi Tel-Aviv,FC Porto,0,1,A,,,league phase,,0
+UEL,2025-01-30,Nice,Bodo/Glimt,1,1,D,,,league phase,,0
+UEL,2025-01-30,Olympiacos,FK Qarabag,3,0,H,,,league phase,,0
+UEL,2025-01-30,Rangers,Union St.-Gilloise,2,1,H,,,league phase,,0
+UEL,2025-01-30,Real Sociedad,PAOK,2,0,H,,,league phase,,0
+UEL,2025-01-30,Slavia Prague,Malmö FF,2,2,D,,,league phase,,0
+UEL,2025-01-30,Tottenham Hotspur,IF Elfsborg,3,0,H,,,league phase,,0
+UEL,2025-02-13,AZ Alkmaar,Galatasaray,4,1,H,,,knockout round playoffs,,0
+UEL,2025-02-13,FC Midtjylland,Real Sociedad,1,2,A,,,knockout round playoffs,,0
+UEL,2025-02-13,FC Porto,AS Roma,1,1,D,,,knockout round playoffs,,0
+UEL,2025-02-13,FC Twente,Bodo/Glimt,2,1,H,,,knockout round playoffs,,0
+UEL,2025-02-13,Fenerbahce,Anderlecht,3,0,H,,,knockout round playoffs,,0
+UEL,2025-02-13,Ferencvaros,Viktoria Plzen,1,0,H,,,knockout round playoffs,,0
+UEL,2025-02-13,PAOK,FCSB,1,2,A,,,knockout round playoffs,,0
+UEL,2025-02-13,Union St.-Gilloise,Ajax Amsterdam,0,2,A,,,knockout round playoffs,,0
+UEL,2025-02-20,AS Roma,FC Porto,3,2,H,,,knockout round playoffs,,0
+UEL,2025-02-20,Ajax Amsterdam,Union St.-Gilloise,1,2,A,,,knockout round playoffs,,0
+UEL,2025-02-20,Anderlecht,Fenerbahce,2,2,D,,,knockout round playoffs,,0
+UEL,2025-02-20,Bodo/Glimt,FC Twente,5,2,H,,,knockout round playoffs,,0
+UEL,2025-02-20,FCSB,PAOK,2,0,H,,,knockout round playoffs,,0
+UEL,2025-02-20,Galatasaray,AZ Alkmaar,2,2,D,,,knockout round playoffs,,0
+UEL,2025-02-20,Real Sociedad,FC Midtjylland,5,2,H,,,knockout round playoffs,,0
+UEL,2025-02-20,Viktoria Plzen,Ferencvaros,3,0,H,,,knockout round playoffs,,0
+UEL,2025-03-06,AS Roma,Athletic Club,2,1,H,,,round of 16,,0
+UEL,2025-03-06,AZ Alkmaar,Tottenham Hotspur,1,0,H,,,round of 16,,0
+UEL,2025-03-06,Ajax Amsterdam,Eintracht Frankfurt,1,2,A,,,round of 16,,0
+UEL,2025-03-06,Bodo/Glimt,Olympiacos,3,0,H,,,round of 16,,0
+UEL,2025-03-06,FCSB,Lyon,1,3,A,,,round of 16,,0
+UEL,2025-03-06,Fenerbahce,Rangers,1,3,A,,,round of 16,,0
+UEL,2025-03-06,Real Sociedad,Manchester United,1,1,D,,,round of 16,,0
+UEL,2025-03-06,Viktoria Plzen,Lazio,1,2,A,,,round of 16,,0
+UEL,2025-03-13,Athletic Club,AS Roma,3,1,H,,,round of 16,,0
+UEL,2025-03-13,Eintracht Frankfurt,Ajax Amsterdam,4,1,H,,,round of 16,,0
+UEL,2025-03-13,Lazio,Viktoria Plzen,1,1,D,,,round of 16,,0
+UEL,2025-03-13,Lyon,FCSB,4,0,H,,,round of 16,,0
+UEL,2025-03-13,Manchester United,Real Sociedad,4,1,H,,,round of 16,,0
+UEL,2025-03-13,Olympiacos,Bodo/Glimt,2,1,H,,,round of 16,,0
+UEL,2025-03-13,Rangers,Fenerbahce,0,2,A,,,round of 16,,0
+UEL,2025-03-13,Tottenham Hotspur,AZ Alkmaar,3,1,H,,,round of 16,,0
+UEL,2025-04-10,Bodo/Glimt,Lazio,2,0,H,,,quarterfinals,,1
+UEL,2025-04-10,Lyon,Manchester United,2,2,D,,,quarterfinals,,1
+UEL,2025-04-10,Rangers,Athletic Club,0,0,D,,,quarterfinals,,1
+UEL,2025-04-10,Tottenham Hotspur,Eintracht Frankfurt,1,1,D,,,quarterfinals,,1
+UEL,2025-04-17,Athletic Club,Rangers,2,0,H,,,quarterfinals,,1
+UEL,2025-04-17,Eintracht Frankfurt,Tottenham Hotspur,0,1,A,,,quarterfinals,,1
+UEL,2025-04-17,Lazio,Bodo/Glimt,3,1,H,,,quarterfinals,,1
+UEL,2025-04-17,Manchester United,Lyon,5,4,H,,,quarterfinals,,1
+UEL,2025-05-01,Athletic Club,Manchester United,0,3,A,,,semifinals,,1
+UEL,2025-05-01,Tottenham Hotspur,Bodo/Glimt,3,1,H,,,semifinals,,1
+UEL,2025-05-08,Bodo/Glimt,Tottenham Hotspur,0,2,A,,,semifinals,,1
+UEL,2025-05-08,Manchester United,Athletic Club,4,1,H,,,semifinals,,1
+UEL,2025-05-21,Tottenham Hotspur,Manchester United,1,0,H,,,final,,1
+UEL,2025-09-24,Braga,Feyenoord Rotterdam,1,0,H,,,league phase,,0
+UEL,2025-09-24,Dinamo Zagreb,Fenerbahce,3,1,H,,,league phase,,0
+UEL,2025-09-24,FC Midtjylland,SK Sturm Graz,2,0,H,,,league phase,,0
+UEL,2025-09-24,Malmö FF,Ludogorets Razgrad,1,2,A,,,league phase,,0
+UEL,2025-09-24,Nice,AS Roma,1,2,A,,,league phase,,0
+UEL,2025-09-24,PAOK,Maccabi Tel-Aviv,0,0,D,,,league phase,,0
+UEL,2025-09-24,Real Betis,Nottingham Forest,2,2,D,,,league phase,,0
+UEL,2025-09-24,Red Star Belgrade,Celtic,1,1,D,,,league phase,,0
+UEL,2025-09-24,SC Freiburg,FC Basel,2,1,H,,,league phase,,0
+UEL,2025-09-25,Aston Villa,Bologna,1,0,H,,,league phase,,0
+UEL,2025-09-25,FC Utrecht,Lyon,0,1,A,,,league phase,,0
+UEL,2025-09-25,Ferencvaros,Viktoria Plzen,1,1,D,,,league phase,,0
+UEL,2025-09-25,Go Ahead Eagles,FCSB,0,1,A,,,league phase,,0
+UEL,2025-09-25,Lille,SK Brann,2,1,H,,,league phase,,0
+UEL,2025-09-25,RB Salzburg,FC Porto,0,1,A,,,league phase,,0
+UEL,2025-09-25,Rangers,Racing Genk,0,1,A,,,league phase,,0
+UEL,2025-09-25,VfB Stuttgart,Celta Vigo,2,1,H,,,league phase,,0
+UEL,2025-09-25,Young Boys,Panathinaikos,1,4,A,,,league phase,,0
+UEL,2025-10-02,AS Roma,Lille,0,1,A,,,league phase,,0
+UEL,2025-10-02,Bologna,SC Freiburg,1,1,D,,,league phase,,0
+UEL,2025-10-02,Celta Vigo,PAOK,3,1,H,,,league phase,,0
+UEL,2025-10-02,Celtic,Braga,0,2,A,,,league phase,,0
+UEL,2025-10-02,FC Basel,VfB Stuttgart,2,0,H,,,league phase,,0
+UEL,2025-10-02,FC Porto,Red Star Belgrade,2,1,H,,,league phase,,0
+UEL,2025-10-02,FCSB,Young Boys,0,2,A,,,league phase,,0
+UEL,2025-10-02,Fenerbahce,Nice,2,1,H,,,league phase,,0
+UEL,2025-10-02,Feyenoord Rotterdam,Aston Villa,0,2,A,,,league phase,,0
+UEL,2025-10-02,Ludogorets Razgrad,Real Betis,0,2,A,,,league phase,,0
+UEL,2025-10-02,Lyon,RB Salzburg,2,0,H,,,league phase,,0
+UEL,2025-10-02,Maccabi Tel-Aviv,Dinamo Zagreb,1,3,A,,,league phase,,0
+UEL,2025-10-02,Nottingham Forest,FC Midtjylland,2,3,A,,,league phase,,0
+UEL,2025-10-02,Panathinaikos,Go Ahead Eagles,1,2,A,,,league phase,,0
+UEL,2025-10-02,Racing Genk,Ferencvaros,0,1,A,,,league phase,,0
+UEL,2025-10-02,SK Brann,FC Utrecht,1,0,H,,,league phase,,0
+UEL,2025-10-02,SK Sturm Graz,Rangers,2,1,H,,,league phase,,0
+UEL,2025-10-02,Viktoria Plzen,Malmö FF,3,0,H,,,league phase,,0
+UEL,2025-10-23,AS Roma,Viktoria Plzen,1,2,A,,,league phase,,0
+UEL,2025-10-23,Braga,Red Star Belgrade,2,0,H,,,league phase,,0
+UEL,2025-10-23,Celta Vigo,Nice,2,1,H,,,league phase,,0
+UEL,2025-10-23,Celtic,SK Sturm Graz,2,1,H,,,league phase,,0
+UEL,2025-10-23,FCSB,Bologna,1,2,A,,,league phase,,0
+UEL,2025-10-23,Fenerbahce,VfB Stuttgart,1,0,H,,,league phase,,0
+UEL,2025-10-23,Feyenoord Rotterdam,Panathinaikos,3,1,H,,,league phase,,0
+UEL,2025-10-23,Go Ahead Eagles,Aston Villa,2,1,H,,,league phase,,0
+UEL,2025-10-23,Lille,PAOK,3,4,A,,,league phase,,0
+UEL,2025-10-23,Lyon,FC Basel,2,0,H,,,league phase,,0
+UEL,2025-10-23,Maccabi Tel-Aviv,FC Midtjylland,0,3,A,,,league phase,,0
+UEL,2025-10-23,Malmö FF,Dinamo Zagreb,1,1,D,,,league phase,,0
+UEL,2025-10-23,Nottingham Forest,FC Porto,2,0,H,,,league phase,,0
+UEL,2025-10-23,RB Salzburg,Ferencvaros,2,3,A,,,league phase,,0
+UEL,2025-10-23,Racing Genk,Real Betis,0,0,D,,,league phase,,0
+UEL,2025-10-23,SC Freiburg,FC Utrecht,2,0,H,,,league phase,,0
+UEL,2025-10-23,SK Brann,Rangers,3,0,H,,,league phase,,0
+UEL,2025-10-23,Young Boys,Ludogorets Razgrad,3,2,H,,,league phase,,0
+UEL,2025-11-06,Aston Villa,Maccabi Tel-Aviv,2,0,H,,,league phase,,0
+UEL,2025-11-06,Bologna,SK Brann,0,0,D,,,league phase,,0
+UEL,2025-11-06,Braga,Racing Genk,3,4,A,,,league phase,,0
+UEL,2025-11-06,Dinamo Zagreb,Celta Vigo,0,3,A,,,league phase,,0
+UEL,2025-11-06,FC Basel,FCSB,3,1,H,,,league phase,,0
+UEL,2025-11-06,FC Midtjylland,Celtic,3,1,H,,,league phase,,0
+UEL,2025-11-06,FC Utrecht,FC Porto,1,1,D,,,league phase,,0
+UEL,2025-11-06,Ferencvaros,Ludogorets Razgrad,3,1,H,,,league phase,,0
+UEL,2025-11-06,Malmö FF,Panathinaikos,0,1,A,,,league phase,,0
+UEL,2025-11-06,Nice,SC Freiburg,1,3,A,,,league phase,,0
+UEL,2025-11-06,PAOK,Young Boys,4,0,H,,,league phase,,0
+UEL,2025-11-06,RB Salzburg,Go Ahead Eagles,2,0,H,,,league phase,,0
+UEL,2025-11-06,Rangers,AS Roma,0,2,A,,,league phase,,0
+UEL,2025-11-06,Real Betis,Lyon,2,0,H,,,league phase,,0
+UEL,2025-11-06,Red Star Belgrade,Lille,1,0,H,,,league phase,,0
+UEL,2025-11-06,SK Sturm Graz,Nottingham Forest,0,0,D,,,league phase,,0
+UEL,2025-11-06,VfB Stuttgart,Feyenoord Rotterdam,2,0,H,,,league phase,,0
+UEL,2025-11-06,Viktoria Plzen,Fenerbahce,0,0,D,,,league phase,,0
+UEL,2025-11-27,AS Roma,FC Midtjylland,2,1,H,,,league phase,,0
+UEL,2025-11-27,Aston Villa,Young Boys,2,1,H,,,league phase,,0
+UEL,2025-11-27,Bologna,RB Salzburg,4,1,H,,,league phase,,0
+UEL,2025-11-27,FC Porto,Nice,3,0,H,,,league phase,,0
+UEL,2025-11-27,Fenerbahce,Ferencvaros,1,1,D,,,league phase,,0
+UEL,2025-11-27,Feyenoord Rotterdam,Celtic,1,3,A,,,league phase,,0
+UEL,2025-11-27,Go Ahead Eagles,VfB Stuttgart,0,4,A,,,league phase,,0
+UEL,2025-11-27,Lille,Dinamo Zagreb,4,0,H,,,league phase,,0
+UEL,2025-11-27,Ludogorets Razgrad,Celta Vigo,3,2,H,,,league phase,,0
+UEL,2025-11-27,Maccabi Tel-Aviv,Lyon,0,6,A,,,league phase,,0
+UEL,2025-11-27,Nottingham Forest,Malmö FF,3,0,H,,,league phase,,0
+UEL,2025-11-27,PAOK,SK Brann,1,1,D,,,league phase,,0
+UEL,2025-11-27,Panathinaikos,SK Sturm Graz,2,1,H,,,league phase,,0
+UEL,2025-11-27,Racing Genk,FC Basel,2,1,H,,,league phase,,0
+UEL,2025-11-27,Rangers,Braga,1,1,D,,,league phase,,0
+UEL,2025-11-27,Real Betis,FC Utrecht,2,1,H,,,league phase,,0
+UEL,2025-11-27,Red Star Belgrade,FCSB,1,0,H,,,league phase,,0
+UEL,2025-11-27,Viktoria Plzen,SC Freiburg,0,0,D,,,league phase,,0
+UEL,2025-12-11,Celta Vigo,Bologna,1,2,A,,,league phase,,0
+UEL,2025-12-11,Celtic,AS Roma,0,3,A,,,league phase,,0
+UEL,2025-12-11,Dinamo Zagreb,Real Betis,1,3,A,,,league phase,,0
+UEL,2025-12-11,FC Basel,Aston Villa,1,2,A,,,league phase,,0
+UEL,2025-12-11,FC Midtjylland,Racing Genk,1,0,H,,,league phase,,0
+UEL,2025-12-11,FC Porto,Malmö FF,2,1,H,,,league phase,,0
+UEL,2025-12-11,FC Utrecht,Nottingham Forest,1,2,A,,,league phase,,0
+UEL,2025-12-11,FCSB,Feyenoord Rotterdam,4,3,H,,,league phase,,0
+UEL,2025-12-11,Ferencvaros,Rangers,2,1,H,,,league phase,,0
+UEL,2025-12-11,Ludogorets Razgrad,PAOK,3,3,D,,,league phase,,0
+UEL,2025-12-11,Lyon,Go Ahead Eagles,2,1,H,,,league phase,,0
+UEL,2025-12-11,Nice,Braga,0,1,A,,,league phase,,0
+UEL,2025-12-11,Panathinaikos,Viktoria Plzen,0,0,D,,,league phase,,0
+UEL,2025-12-11,SC Freiburg,RB Salzburg,1,0,H,,,league phase,,0
+UEL,2025-12-11,SK Brann,Fenerbahce,0,4,A,,,league phase,,0
+UEL,2025-12-11,SK Sturm Graz,Red Star Belgrade,0,1,A,,,league phase,,0
+UEL,2025-12-11,VfB Stuttgart,Maccabi Tel-Aviv,4,1,H,,,league phase,,0
+UEL,2025-12-11,Young Boys,Lille,1,0,H,,,league phase,,0
+UEL,2026-01-22,AS Roma,VfB Stuttgart,2,0,H,,,league phase,,0
+UEL,2026-01-22,Bologna,Celtic,2,2,D,,,league phase,,0
+UEL,2026-01-22,Braga,Nottingham Forest,1,0,H,,,league phase,,0
+UEL,2026-01-22,Celta Vigo,Lille,2,1,H,,,league phase,,0
+UEL,2026-01-22,Dinamo Zagreb,FCSB,4,1,H,,,league phase,,0
+UEL,2026-01-22,FC Utrecht,Racing Genk,0,2,A,,,league phase,,0
+UEL,2026-01-22,Fenerbahce,Aston Villa,0,1,A,,,league phase,,0
+UEL,2026-01-22,Ferencvaros,Panathinaikos,1,1,D,,,league phase,,0
+UEL,2026-01-22,Feyenoord Rotterdam,SK Sturm Graz,3,0,H,,,league phase,,0
+UEL,2026-01-22,Malmö FF,Red Star Belgrade,0,1,A,,,league phase,,0
+UEL,2026-01-22,Nice,Go Ahead Eagles,3,1,H,,,league phase,,0
+UEL,2026-01-22,PAOK,Real Betis,2,0,H,,,league phase,,0
+UEL,2026-01-22,RB Salzburg,FC Basel,3,1,H,,,league phase,,0
+UEL,2026-01-22,Rangers,Ludogorets Razgrad,1,0,H,,,league phase,,0
+UEL,2026-01-22,SC Freiburg,Maccabi Tel-Aviv,1,0,H,,,league phase,,0
+UEL,2026-01-22,SK Brann,FC Midtjylland,3,3,D,,,league phase,,0
+UEL,2026-01-22,Viktoria Plzen,FC Porto,1,1,D,,,league phase,,0
+UEL,2026-01-22,Young Boys,Lyon,0,1,A,,,league phase,,0
+UEL,2026-01-29,Aston Villa,RB Salzburg,3,2,H,,,league phase,,0
+UEL,2026-01-29,Celtic,FC Utrecht,4,2,H,,,league phase,,0
+UEL,2026-01-29,FC Basel,Viktoria Plzen,0,1,A,,,league phase,,0
+UEL,2026-01-29,FC Midtjylland,Dinamo Zagreb,2,0,H,,,league phase,,0
+UEL,2026-01-29,FC Porto,Rangers,3,1,H,,,league phase,,0
+UEL,2026-01-29,FCSB,Fenerbahce,1,1,D,,,league phase,,0
+UEL,2026-01-29,Go Ahead Eagles,Braga,0,0,D,,,league phase,,0
+UEL,2026-01-29,Lille,SC Freiburg,1,0,H,,,league phase,,0
+UEL,2026-01-29,Ludogorets Razgrad,Nice,1,0,H,,,league phase,,0
+UEL,2026-01-29,Lyon,PAOK,4,2,H,,,league phase,,0
+UEL,2026-01-29,Maccabi Tel-Aviv,Bologna,0,3,A,,,league phase,,0
+UEL,2026-01-29,Nottingham Forest,Ferencvaros,4,0,H,,,league phase,,0
+UEL,2026-01-29,Panathinaikos,AS Roma,1,1,D,,,league phase,,0
+UEL,2026-01-29,Racing Genk,Malmö FF,2,1,H,,,league phase,,0
+UEL,2026-01-29,Real Betis,Feyenoord Rotterdam,2,1,H,,,league phase,,0
+UEL,2026-01-29,Red Star Belgrade,Celta Vigo,1,1,D,,,league phase,,0
+UEL,2026-01-29,SK Sturm Graz,SK Brann,1,0,H,,,league phase,,0
+UEL,2026-01-29,VfB Stuttgart,Young Boys,3,2,H,,,league phase,,0
+UEL,2026-02-19,Celtic,VfB Stuttgart,1,4,A,,,knockout round playoffs,,0
+UEL,2026-02-19,Dinamo Zagreb,Racing Genk,1,3,A,,,knockout round playoffs,,0
+UEL,2026-02-19,Fenerbahce,Nottingham Forest,0,3,A,,,knockout round playoffs,,0
+UEL,2026-02-19,Lille,Red Star Belgrade,0,1,A,,,knockout round playoffs,,0
+UEL,2026-02-19,Ludogorets Razgrad,Ferencvaros,2,1,H,,,knockout round playoffs,,0
+UEL,2026-02-19,PAOK,Celta Vigo,1,2,A,,,knockout round playoffs,,0
+UEL,2026-02-19,Panathinaikos,Viktoria Plzen,2,2,D,,,knockout round playoffs,,0
+UEL,2026-02-19,SK Brann,Bologna,0,1,A,,,knockout round playoffs,,0
+UEL,2026-02-26,Bologna,SK Brann,1,0,H,,,knockout round playoffs,,0
+UEL,2026-02-26,Celta Vigo,PAOK,1,0,H,,,knockout round playoffs,,0
+UEL,2026-02-26,Ferencvaros,Ludogorets Razgrad,2,0,H,,,knockout round playoffs,,0
+UEL,2026-02-26,Nottingham Forest,Fenerbahce,1,2,A,,,knockout round playoffs,,0
+UEL,2026-02-26,Racing Genk,Dinamo Zagreb,3,3,D,,,knockout round playoffs,,0
+UEL,2026-02-26,Red Star Belgrade,Lille,0,2,A,,,knockout round playoffs,,0
+UEL,2026-02-26,VfB Stuttgart,Celtic,0,1,A,,,knockout round playoffs,,0
+UEL,2026-02-26,Viktoria Plzen,Panathinaikos,1,1,D,,,knockout round playoffs,,0
+UEL,2026-03-12,Bologna,AS Roma,1,1,D,,,round of 16,,0
+UEL,2026-03-12,Celta Vigo,Lyon,1,1,D,,,round of 16,,0
+UEL,2026-03-12,Ferencvaros,Braga,2,0,H,,,round of 16,,0
+UEL,2026-03-12,Lille,Aston Villa,0,1,A,,,round of 16,,0
+UEL,2026-03-12,Nottingham Forest,FC Midtjylland,0,1,A,,,round of 16,,0
+UEL,2026-03-12,Panathinaikos,Real Betis,1,0,H,,,round of 16,,0
+UEL,2026-03-12,Racing Genk,SC Freiburg,1,0,H,,,round of 16,,0
+UEL,2026-03-12,VfB Stuttgart,FC Porto,1,2,A,,,round of 16,,0
+UEL,2026-03-18,Braga,Ferencvaros,4,0,H,,,round of 16,,0
+UEL,2026-03-19,AS Roma,Bologna,3,4,A,,,round of 16,,0
+UEL,2026-03-19,Aston Villa,Lille,2,0,H,,,round of 16,,0
+UEL,2026-03-19,FC Midtjylland,Nottingham Forest,1,2,A,,,round of 16,,0
+UEL,2026-03-19,FC Porto,VfB Stuttgart,2,0,H,,,round of 16,,0
+UEL,2026-03-19,Lyon,Celta Vigo,0,2,A,,,round of 16,,0
+UEL,2026-03-19,Real Betis,Panathinaikos,4,0,H,,,round of 16,,0
+UEL,2026-03-19,SC Freiburg,Racing Genk,5,1,H,,,round of 16,,0
+UEL,2026-04-08,Braga,Real Betis,1,1,D,,,quarterfinals,,1
+UEL,2026-04-09,Bologna,Aston Villa,1,3,A,,,quarterfinals,,1
+UEL,2026-04-09,FC Porto,Nottingham Forest,1,1,D,,,quarterfinals,,1
+UEL,2026-04-09,SC Freiburg,Celta Vigo,3,0,H,,,quarterfinals,,1
+UEL,2026-04-16,Aston Villa,Bologna,4,0,H,,,quarterfinals,,1
+UEL,2026-04-16,Celta Vigo,SC Freiburg,1,3,A,,,quarterfinals,,1
+UEL,2026-04-16,Nottingham Forest,FC Porto,1,0,H,,,quarterfinals,,1
+UEL,2026-04-16,Real Betis,Braga,2,4,A,,,quarterfinals,,1
+UEL,2026-04-30,Braga,SC Freiburg,2,1,H,,,semifinals,,1
+UEL,2026-04-30,Nottingham Forest,Aston Villa,1,0,H,,,semifinals,,1
+UEL,2026-05-07,Aston Villa,Nottingham Forest,4,0,H,,,semifinals,,1
+UEL,2026-05-07,SC Freiburg,Braga,3,1,H,,,semifinals,,1
+UEL,2026-05-20,SC Freiburg,Aston Villa,0,3,A,,,final,,1

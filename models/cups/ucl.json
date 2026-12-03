@@ -1,0 +1,348 @@
+{
+  "version": 4,
+  "trainedAt": "2026-12-03T15:05:15.780Z",
+  "config": {
+    "halfLifeDays": 420,
+    "regularization": 0.03,
+    "iterations": 900,
+    "learningRate": 0.04,
+    "xgWeight": 0,
+    "maxGoals": 10,
+    "marketWeight": 0
+  },
+  "league": {
+    "mu": 0.2909755171620123,
+    "homeAdvantage": 0.28819134076078745,
+    "rho": 0.03500000000000007,
+    "restCoefficient": -0.017977830846356124,
+    "averageRestDays": 12.595111583421891,
+    "averageGoalsPerMatch": 3.2788844621513946,
+    "firstMatchDate": "2023-09-19",
+    "lastMatchDate": "2026-05-30",
+    "matches": 502,
+    "teams": 63,
+    "xgMatches": 0,
+    "xgCoverage": 0,
+    "xgWeight": 0,
+    "neutralMatches": 38,
+    "marketWeight": 0
+  },
+  "teams": {
+    "1. FC Union Berlin": {
+      "attack": -0.2793830384041293,
+      "defense": -0.09096890596895497
+    },
+    "AC Milan": {
+      "attack": -0.07269850324941463,
+      "defense": 0.1320155929121197
+    },
+    "AS Monaco": {
+      "attack": -0.002991454657700017,
+      "defense": -0.0023697565351089214
+    },
+    "Ajax Amsterdam": {
+      "attack": -0.2088324070333995,
+      "defense": -0.36797238553799094
+    },
+    "Antwerp": {
+      "attack": -0.06720664671816365,
+      "defense": -0.10770997475052223
+    },
+    "Arsenal": {
+      "attack": 0.30255056310139855,
+      "defense": 0.6889833968871368
+    },
+    "Aston Villa": {
+      "attack": 0.13367432223708767,
+      "defense": 0.18771006689079378
+    },
+    "Atalanta": {
+      "attack": 0.008251678248103338,
+      "defense": 0.03960858306028897
+    },
+    "Athletic Club": {
+      "attack": -0.15342400345408302,
+      "defense": 0.055963209037146966
+    },
+    "Atlético Madrid": {
+      "attack": 0.36630494905274097,
+      "defense": 0.09970591491010804
+    },
+    "Barcelona": {
+      "attack": 0.5178364951526174,
+      "defense": 0.03832163198694509
+    },
+    "Bayer Leverkusen": {
+      "attack": 0.011639218638194553,
+      "defense": 0.14697840772454335
+    },
+    "Bayern Munich": {
+      "attack": 0.5542557557581332,
+      "defense": 0.2132269817101753
+    },
+    "Benfica": {
+      "attack": -0.11164274492507752,
+      "defense": 0.11783981707022757
+    },
+    "Bodo/Glimt": {
+      "attack": 0.1936100337284434,
+      "defense": -0.028225433309281053
+    },
+    "Bologna": {
+      "attack": -0.21477655087636838,
+      "defense": 0.0821870170552485
+    },
+    "Borussia Dortmund": {
+      "attack": 0.2129365016910898,
+      "defense": 0.1144256673145887
+    },
+    "Braga": {
+      "attack": -0.0738003295125785,
+      "defense": -0.03996620308406895
+    },
+    "Brest": {
+      "attack": -0.13961968360165897,
+      "defense": -0.09831347158152323
+    },
+    "Celtic": {
+      "attack": -0.09669165131006587,
+      "defense": -0.008015624507419156
+    },
+    "Chelsea": {
+      "attack": 0.15889362663600742,
+      "defense": 0.07238956179686581
+    },
+    "Club Brugge": {
+      "attack": 0.0813901179751299,
+      "defense": -0.096250405759211
+    },
+    "Dinamo Zagreb": {
+      "attack": -0.012882478885610985,
+      "defense": -0.135731326815326
+    },
+    "Eintracht Frankfurt": {
+      "attack": -0.07899641402433283,
+      "defense": -0.1945744618341148
+    },
+    "F.C. København": {
+      "attack": -0.08575814218222826,
+      "defense": -0.2302918785849712
+    },
+    "FC Porto": {
+      "attack": 0.09675245668403604,
+      "defense": 0.13355389196209227
+    },
+    "FK Qarabag": {
+      "attack": -0.012385391374621846,
+      "defense": -0.49175551167415554
+    },
+    "Feyenoord Rotterdam": {
+      "attack": 0.08006218955650089,
+      "defense": -0.14060225850856176
+    },
+    "Galatasaray": {
+      "attack": -0.011084964606714397,
+      "defense": -0.008138341271330864
+    },
+    "Girona": {
+      "attack": -0.2160049927560833,
+      "defense": -0.023262977438612043
+    },
+    "Internazionale": {
+      "attack": 0.1164769222906808,
+      "defense": 0.25375542244154353
+    },
+    "Juventus": {
+      "attack": -0.013509239773306314,
+      "defense": 0.122727760278004
+    },
+    "Kairat Almaty": {
+      "attack": -0.19796300712809947,
+      "defense": -0.3170530659566551
+    },
+    "Lazio": {
+      "attack": -0.12711755983730744,
+      "defense": 0.10751588709813287
+    },
+    "Lens": {
+      "attack": -0.007795787803771281,
+      "defense": 0.06242078417781109
+    },
+    "Lille": {
+      "attack": 0.02167262147176357,
+      "defense": 0.18428637631643346
+    },
+    "Liverpool": {
+      "attack": 0.20799480930816108,
+      "defense": 0.3733153794581849
+    },
+    "Manchester City": {
+      "attack": 0.20498583151415517,
+      "defense": 0.14904288240656188
+    },
+    "Manchester United": {
+      "attack": 0.07275007400610835,
+      "defense": 0.04319746943971834
+    },
+    "Marseille": {
+      "attack": 0.054721078388853525,
+      "defense": -0.032068413882361466
+    },
+    "Napoli": {
+      "attack": -0.15429354021923594,
+      "defense": 0.03952477520315244
+    },
+    "Newcastle United": {
+      "attack": 0.20610495848289556,
+      "defense": 0.13126194287800144
+    },
+    "Olympiacos": {
+      "attack": -0.20957175451197751,
+      "defense": 0.06411656856832063
+    },
+    "PSV Eindhoven": {
+      "attack": 0.22601024415040605,
+      "defense": -0.07927579793594339
+    },
+    "Pafos": {
+      "attack": -0.2202099036253419,
+      "defense": 0.06231408652005261
+    },
+    "Paris Saint-Germain": {
+      "attack": 0.5201620610488076,
+      "defense": 0.32105764765519174
+    },
+    "RB Leipzig": {
+      "attack": -0.01771575122500206,
+      "defense": 0.014586593358271463
+    },
+    "RB Salzburg": {
+      "attack": -0.2760009386852922,
+      "defense": -0.29397293278179704
+    },
+    "Real Madrid": {
+      "attack": 0.36513557174284506,
+      "defense": 0.14498421534562464
+    },
+    "Real Sociedad": {
+      "attack": -0.08942457945680765,
+      "defense": 0.007599092113539832
+    },
+    "Red Star Belgrade": {
+      "attack": -0.03124684614213564,
+      "defense": -0.30005647638964467
+    },
+    "SK Sturm Graz": {
+      "attack": -0.2335739265457081,
+      "defense": -0.039629351556807337
+    },
+    "Sevilla": {
+      "attack": -0.13832604144024555,
+      "defense": -0.09539433875600135
+    },
+    "Shakhtar Donetsk": {
+      "attack": -0.09264109051265265,
+      "defense": -0.05469425055361718
+    },
+    "Slavia Prague": {
+      "attack": -0.29388990092153017,
+      "defense": -0.19549429116066555
+    },
+    "Slovan Bratislava": {
+      "attack": -0.16517916370973543,
+      "defense": -0.3424380493809342
+    },
+    "Sparta Prague": {
+      "attack": -0.19347376692575105,
+      "defense": -0.2414790690330662
+    },
+    "Sporting CP": {
+      "attack": 0.11034043610500124,
+      "defense": 0.21823632504179438
+    },
+    "Tottenham Hotspur": {
+      "attack": 0.12061995312527404,
+      "defense": 0.08983625046630837
+    },
+    "Union St.-Gilloise": {
+      "attack": -0.17461236620128748,
+      "defense": -0.04191797487768689
+    },
+    "VfB Stuttgart": {
+      "attack": 0.05003338771801264,
+      "defense": -0.057010957839495446
+    },
+    "Villarreal": {
+      "attack": -0.12818475682434272,
+      "defense": -0.11579435830804755
+    },
+    "Young Boys": {
+      "attack": -0.3302477787192271,
+      "defense": -0.2901308555820702
+    }
+  },
+  "calibration": null,
+  "marketBlend": {
+    "method": "market-prior-holdout",
+    "status": "insufficient-samples",
+    "weight": 0,
+    "samples": 0,
+    "oddsSource": "pre-match",
+    "validationFrom": "2025-12-09",
+    "validationTo": "2026-05-30"
+  },
+  "xgSelection": {
+    "method": "time-holdout",
+    "samples": 502,
+    "xgMatches": 0,
+    "xgCoverage": 0,
+    "minimumMatches": 80,
+    "minimumCoverage": 0.2,
+    "status": "insufficient-coverage",
+    "weight": 0,
+    "reason": "xG 覆盖 0.0%，低于自动启用阈值 20%"
+  },
+  "meta": {
+    "leagueId": "ucl",
+    "leagueName": "欧冠",
+    "englishName": "UEFA Champions League",
+    "country": "欧洲",
+    "code": "UCL",
+    "type": "cup",
+    "source": "local",
+    "dataSha256": null,
+    "dataAsOf": null,
+    "resultCutoff": null,
+    "prior": {
+      "source": "leagues",
+      "k": 10,
+      "offsets": {
+        "epl": {
+          "attack": 0.00019473735197625408,
+          "defense": 0.08074177521692359,
+          "n": 8
+        },
+        "laliga": {
+          "attack": -0.2092079318642235,
+          "defense": -0.07474597476536705,
+          "n": 7
+        },
+        "seriea": {
+          "attack": -0.28396861776875854,
+          "defense": -0.06638200297188566,
+          "n": 7
+        },
+        "bundesliga": {
+          "attack": -0.17546942256744893,
+          "defense": -0.09872565536000229,
+          "n": 7
+        },
+        "ligue1": {
+          "attack": -0.16386042232304304,
+          "defense": -0.09109125734687558,
+          "n": 6
+        }
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "version": 2026120305,
-  "updatedAt": "2026-12-03T07:30:27.000Z",
+  "version": 2026120306,
+  "updatedAt": "2026-12-03T09:03:03.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -162,8 +162,8 @@
     },
     {
       "team": "Genoa",
-      "attack": 0.92,
-      "defence": 1.0,
+      "attack": 0.89,
+      "defence": 1.01,
       "note": "伤停：L. Colombo 伤缺；T. Baldanzi 伤缺"
     },
     {

@@ -16,6 +16,19 @@
 
 ## 2026-12-03
 
+### 18:00 主导（Windows 打包侧）
+
+- 新增 `tools/preflight.py`：打包前硬闸，放在 `tools/` 双方共用同一份，不放在各自目录
+- 六项检查：C1 版本成对（versionCode 与 versionName 尾号各 +1，且差值恒为 94）｜C2 随包 seed 的 version 等于远端最新、同版本内容指纹一致｜C3 队数 73 且文件 >10KB（防 548 字节样例回流）｜C4 release 证书 CN=Football Predictor（pre 读 keystore，post 用 apksigner 验产物，拒 Android Debug）｜C5 出包后打印 SHA256 供本条抄写｜C6 三项数据文件存在且非空
+- 硬闸不是提示：任一项不过即不放行，退出码 0 全过 / 1 有项不过 / 2 输入不可达，三种非 0 都禁止打包或出包
+- 用法：`python tools/preflight.py --project <安卓工程根>`；出包后再跑一次 `--stage post --apk <apk>` 拿 SHA256
+- 本次两套实测：真实工程 `261/5.13.167` + 随包 seed `2026120305` → C1、C2 双红拦住，exit 1；构造已 bump 工程 `262/5.13.168` + seed `2026120306` → 六项全绿，exit 0
+- 出包阶段实测 v5.13.167 那份 apk：验签 `CN=Football Predictor`，SHA256 `A43501641988226FAF674C1C75A936BF8A5C77DDC8BCEAAF6AE506F348D0FFF2`，与 17:05 记录一致
+- 版本基准：优先 `BUILD_LOG.md` 最后一行；没有台账时退回 `dist/` 最新 apk 文件名，两种来源都会打印在结果里
+- 远端拉取三级回退 urllib → gh api → PowerShell（本机 python 直连 GitHub 报 SSL EOF，只靠单一通道会误判成"远端不可达"），失败重试两轮
+- `FB_STORE_PASS` 未注入时 C4 直接 FAIL（不落文件、不写台账）
+- 请对拍：麻烦跑一遍两边结论是否一致；另外协作约定 2 现文只写了 versionCode +1，没写 versionName 尾号同步 +1，脚本是按「两者各 +1」执行的，约定正文我没动，等你补一句
+
 ### 17:05 主导
 
 - `refresh.py` 在导出 seed 的同时联写 `data/availability.json`（73 队 / 237 名球员），简报与 App 从此用同一份当天伤停

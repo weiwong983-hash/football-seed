@@ -1,0 +1,924 @@
+Div,Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HomeXG,AwayXG,Stage,Leg,Neutral
+BRA,2024-04-13,Criciúma,Juventude,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-04-13,Internacional,Bahia,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-14,Athletico-PR,Cuiabá,4,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-14,Atlético Goianiense,Flamengo,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-04-14,Corinthians,Atlético-MG,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-04-14,Cruzeiro,Botafogo,3,2,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-14,Fluminense,Red Bull Bragantino,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-04-14,São Paulo,Fortaleza,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-04-14,Vasco da Gama,Grêmio,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-14,Vitória,Palmeiras,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-04-17,Bahia,Fluminense,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-19,Botafogo,Atlético Goianiense,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-20,Fluminense,Vasco da Gama,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-20,Grêmio,Cuiabá,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-20,Red Bull Bragantino,Corinthians,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-21,Athletico-PR,Internacional,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-21,Atlético Goianiense,São Paulo,0,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-04-21,Atlético-MG,Cruzeiro,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-21,Botafogo,Juventude,5,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-21,Palmeiras,Flamengo,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-04-21,Vitória,Bahia,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-04-27,Cuiabá,Atlético-MG,0,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-04-27,Vasco da Gama,Criciúma,0,4,A,,,2024 brasileiro serie a,,0
+BRA,2024-04-28,Bahia,Grêmio,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-28,Corinthians,Fluminense,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-28,Cruzeiro,Vitória,3,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-04-28,Flamengo,Botafogo,0,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-04-28,Fortaleza,Red Bull Bragantino,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-04-28,Internacional,Atlético Goianiense,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-04-28,Juventude,Athletico-PR,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-04-29,São Paulo,Palmeiras,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-05-04,Fluminense,Atlético-MG,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-05-04,Red Bull Bragantino,Flamengo,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-05-05,Athletico-PR,Vasco da Gama,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-05-05,Botafogo,Bahia,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-05-05,Corinthians,Fortaleza,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-05-05,Cuiabá,Palmeiras,0,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-05-05,Vitória,São Paulo,1,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-05-11,Flamengo,Corinthians,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-05-12,Atlético Goianiense,Cruzeiro,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-05-12,Bahia,Red Bull Bragantino,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-05-12,Fortaleza,Botafogo,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-05-12,Palmeiras,Athletico-PR,0,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-05-12,Vasco da Gama,Vitória,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-05-13,São Paulo,Fluminense,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-01,Cuiabá,Internacional,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-01,Fluminense,Juventude,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-01,Grêmio,Red Bull Bragantino,0,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-01,Vitória,Atlético Goianiense,0,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-02,Atlético-MG,Bahia,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-02,Corinthians,Botafogo,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-02,Criciúma,Palmeiras,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-02,Fortaleza,Athletico-PR,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-02,São Paulo,Cruzeiro,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-02,Vasco da Gama,Flamengo,1,6,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-09,Criciúma,Cuiabá,2,5,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-11,Atlético Goianiense,Corinthians,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-11,Botafogo,Fluminense,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-11,Juventude,Vitória,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-12,Red Bull Bragantino,Atlético-MG,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-13,Athletico-PR,Criciúma,3,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-13,Cruzeiro,Cuiabá,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-13,Flamengo,Grêmio,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-13,Internacional,São Paulo,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-14,Bahia,Fortaleza,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-14,Palmeiras,Vasco da Gama,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-15,Red Bull Bragantino,Juventude,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-16,Athletico-PR,Flamengo,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-16,Corinthians,São Paulo,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-16,Criciúma,Bahia,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-16,Cuiabá,Fortaleza,5,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-16,Fluminense,Atlético Goianiense,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-16,Grêmio,Botafogo,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-16,Vasco da Gama,Cruzeiro,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-16,Vitória,Internacional,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-17,Atlético-MG,Palmeiras,0,4,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-20,Flamengo,Bahia,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-20,Vitória,Atlético-MG,4,2,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-21,Palmeiras,Red Bull Bragantino,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-22,Criciúma,Botafogo,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-22,Cuiabá,Atlético Goianiense,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-22,Grêmio,Internacional,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-23,Athletico-PR,Corinthians,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-23,Atlético-MG,Fortaleza,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-23,Bahia,Cruzeiro,4,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-23,Fluminense,Flamengo,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-23,Palmeiras,Juventude,3,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-23,Red Bull Bragantino,Vitória,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-23,Vasco da Gama,São Paulo,4,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-27,Fluminense,Vitória,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-06-27,São Paulo,Criciúma,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-29,Cuiabá,Red Bull Bragantino,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-29,Vasco da Gama,Botafogo,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-30,Atlético-MG,Atlético Goianiense,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-30,Criciúma,Internacional,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-06-30,Flamengo,Cruzeiro,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-30,Fortaleza,Juventude,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-30,Grêmio,Fluminense,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-30,São Paulo,Bahia,3,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-06-30,Vitória,Athletico-PR,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-07-01,Palmeiras,Corinthians,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-04,Bahia,Juventude,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-04,Corinthians,Vitória,3,2,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-04,Fluminense,Internacional,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-07-04,Grêmio,Palmeiras,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-07-06,Flamengo,Cuiabá,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-07-06,São Paulo,Red Bull Bragantino,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-07,Atlético Goianiense,Athletico-PR,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-07-07,Botafogo,Atlético-MG,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-07,Cruzeiro,Corinthians,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-07,Fortaleza,Fluminense,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-07,Internacional,Vasco da Gama,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-07-07,Juventude,Grêmio,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-07,Palmeiras,Bahia,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-07,Vitória,Criciúma,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-11,Criciúma,Fluminense,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-07-11,Flamengo,Fortaleza,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-07-11,Palmeiras,Atlético Goianiense,3,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-12,Atlético-MG,São Paulo,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-12,Vitória,Botafogo,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-07-13,Bahia,Cuiabá,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-07-13,Cruzeiro,Red Bull Bragantino,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-16,Juventude,Atlético-MG,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-07-17,Corinthians,Criciúma,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-20,Botafogo,Internacional,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-20,Flamengo,Criciúma,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-21,Atlético-MG,Vasco da Gama,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-21,Bahia,Corinthians,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-07-21,Cuiabá,Fluminense,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-07-21,Fortaleza,Atlético Goianiense,3,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-21,Grêmio,Vitória,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-21,Juventude,São Paulo,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-07-21,Palmeiras,Cruzeiro,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-21,Red Bull Bragantino,Athletico-PR,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-25,Corinthians,Grêmio,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-07-27,Bahia,Internacional,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-07-27,Juventude,Criciúma,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-07-27,Palmeiras,Vitória,0,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-07-28,Atlético-MG,Corinthians,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-28,Botafogo,Cruzeiro,0,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-07-28,Cuiabá,Athletico-PR,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-07-28,Flamengo,Atlético Goianiense,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-28,Fortaleza,São Paulo,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-28,Grêmio,Vasco da Gama,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-07-28,Red Bull Bragantino,Fluminense,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-08-03,Atlético Goianiense,Botafogo,1,4,A,,,2024 brasileiro serie a,,0
+BRA,2024-08-03,Criciúma,Atlético-MG,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-03,Vasco da Gama,Red Bull Bragantino,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-08-03,Vitória,Cuiabá,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-04,Athletico-PR,Grêmio,0,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-08-04,Corinthians,Juventude,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-08-04,Fluminense,Bahia,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-04,Internacional,Palmeiras,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-08-04,São Paulo,Flamengo,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-06,Cruzeiro,Fortaleza,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-08-10,Cuiabá,Grêmio,1,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-08-10,Fortaleza,Criciúma,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-11,Bahia,Vitória,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-11,Corinthians,Red Bull Bragantino,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-08-11,Cruzeiro,Atlético-MG,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-08-11,Flamengo,Palmeiras,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-08-11,Internacional,Athletico-PR,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-08-11,Juventude,Botafogo,3,2,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-11,São Paulo,Atlético Goianiense,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-11,Vasco da Gama,Fluminense,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-17,Atlético-MG,Cuiabá,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-08-17,Grêmio,Bahia,0,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-08-17,Red Bull Bragantino,Fortaleza,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-08-18,Athletico-PR,Juventude,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-08-18,Atlético Goianiense,Internacional,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-18,Botafogo,Flamengo,4,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-18,Criciúma,Vasco da Gama,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-08-18,Fluminense,Corinthians,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-08-18,Palmeiras,São Paulo,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-19,Vitória,Cruzeiro,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-08-24,Atlético Goianiense,Juventude,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-24,Palmeiras,Cuiabá,5,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-25,Atlético-MG,Fluminense,0,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-08-25,Bahia,Botafogo,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-08-25,Criciúma,Grêmio,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-08-25,Flamengo,Red Bull Bragantino,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-25,Fortaleza,Corinthians,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-25,Internacional,Cruzeiro,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-25,São Paulo,Vitória,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-27,Vasco da Gama,Athletico-PR,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-08-31,Cuiabá,Criciúma,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-01,Athletico-PR,Palmeiras,0,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-09-01,Botafogo,Fortaleza,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-01,Corinthians,Flamengo,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-01,Cruzeiro,Atlético Goianiense,3,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-01,Fluminense,São Paulo,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-01,Grêmio,Atlético-MG,2,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-09-01,Juventude,Internacional,1,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-09-01,Red Bull Bragantino,Bahia,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-01,Vitória,Vasco da Gama,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-09-05,Cuiabá,Juventude,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-09-14,Athletico-PR,Fortaleza,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-09-14,Atlético Goianiense,Vitória,0,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-09-15,Bahia,Atlético-MG,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-15,Botafogo,Corinthians,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-15,Cruzeiro,São Paulo,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-09-15,Flamengo,Vasco da Gama,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-09-15,Juventude,Fluminense,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-15,Palmeiras,Criciúma,5,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-15,Red Bull Bragantino,Grêmio,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-09-16,Internacional,Cuiabá,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-21,Corinthians,Atlético Goianiense,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-21,Fluminense,Botafogo,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-09-21,Vitória,Juventude,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-22,Atlético-MG,Red Bull Bragantino,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-22,Criciúma,Athletico-PR,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-09-22,Cuiabá,Cruzeiro,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-09-22,Fortaleza,Bahia,4,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-22,Grêmio,Flamengo,3,2,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-22,São Paulo,Internacional,1,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-09-22,Vasco da Gama,Palmeiras,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-09-28,Palmeiras,Atlético-MG,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-29,Atlético Goianiense,Fluminense,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-29,Bahia,Criciúma,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-29,Botafogo,Grêmio,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-09-29,Cruzeiro,Vasco da Gama,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-09-29,Flamengo,Athletico-PR,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-29,Fortaleza,Cuiabá,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-29,Internacional,Vitória,3,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-09-29,Juventude,Red Bull Bragantino,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-09-29,São Paulo,Corinthians,3,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-03,Criciúma,Atlético Goianiense,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-04,Fluminense,Cruzeiro,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-05,Athletico-PR,Botafogo,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-10-05,Atlético-MG,Vitória,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-10-05,Bahia,Flamengo,0,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-10-05,Corinthians,Internacional,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-10-05,Cuiabá,São Paulo,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-05,Grêmio,Fortaleza,3,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-05,Red Bull Bragantino,Palmeiras,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-10-06,Vasco da Gama,Juventude,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-10-17,Corinthians,Athletico-PR,5,2,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-17,Flamengo,Fluminense,0,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-10-18,Atlético Goianiense,Cuiabá,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-10-18,Botafogo,Criciúma,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-10-19,Cruzeiro,Bahia,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-10-19,Internacional,Grêmio,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-19,Vitória,Red Bull Bragantino,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-20,Juventude,Palmeiras,3,5,A,,,2024 brasileiro serie a,,0
+BRA,2024-10-22,Fluminense,Athletico-PR,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-24,Vasco da Gama,Cuiabá,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-26,Athletico-PR,Cruzeiro,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-26,Atlético-MG,Internacional,1,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-10-26,Flamengo,Juventude,4,2,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-26,Grêmio,Atlético Goianiense,3,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-26,Palmeiras,Fortaleza,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-10-26,Red Bull Bragantino,Botafogo,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-10-26,Vitória,Fluminense,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-10-27,Criciúma,São Paulo,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-10-28,Cuiabá,Corinthians,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-10-29,Vasco da Gama,Bahia,3,2,H,,,2024 brasileiro serie a,,0
+BRA,2024-11-02,Athletico-PR,Vitória,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-11-02,Fluminense,Grêmio,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-11-02,Juventude,Fortaleza,0,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-11-02,Red Bull Bragantino,Cuiabá,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-11-04,Corinthians,Palmeiras,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-11-06,Bahia,São Paulo,0,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-11-06,Botafogo,Vasco da Gama,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-11-06,Internacional,Criciúma,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-11-08,Internacional,Fluminense,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-11-09,Atlético Goianiense,Red Bull Bragantino,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-11-09,Botafogo,Cuiabá,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-11-09,Cruzeiro,Criciúma,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-11-09,Fortaleza,Vasco da Gama,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-11-09,Juventude,Bahia,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-11-09,Palmeiras,Grêmio,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-11-09,Vitória,Corinthians,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-11-10,São Paulo,Athletico-PR,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-11-16,Athletico-PR,Atlético-MG,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-11-21,Vasco da Gama,Internacional,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-11-23,Atlético Goianiense,Palmeiras,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-11-23,Botafogo,Vitória,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-11-23,Fluminense,Fortaleza,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-11-23,Juventude,Cuiabá,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-11-24,Bahia,Athletico-PR,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-11-24,Corinthians,Vasco da Gama,3,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-11-24,Internacional,Red Bull Bragantino,4,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-11-24,São Paulo,Atlético-MG,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-11-26,Fluminense,Criciúma,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-11-26,Fortaleza,Flamengo,0,0,D,,,2024 brasileiro serie a,,0
+BRA,2024-11-27,Atlético-MG,Juventude,2,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-11-27,Palmeiras,Botafogo,1,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-11-30,Criciúma,Corinthians,2,4,A,,,2024 brasileiro serie a,,0
+BRA,2024-11-30,Cuiabá,Bahia,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-12-01,Athletico-PR,Fluminense,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-12-01,Flamengo,Internacional,3,2,H,,,2024 brasileiro serie a,,0
+BRA,2024-12-01,Grêmio,São Paulo,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-12-01,Red Bull Bragantino,Cruzeiro,1,1,D,,,2024 brasileiro serie a,,0
+BRA,2024-12-01,Vasco da Gama,Atlético Goianiense,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-12-01,Vitória,Fortaleza,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-12-03,Corinthians,Bahia,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-12-05,Athletico-PR,Red Bull Bragantino,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-12-05,Fluminense,Cuiabá,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-12-08,Atlético-MG,Athletico-PR,1,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-12-08,Bahia,Atlético Goianiense,2,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-12-08,Botafogo,São Paulo,2,1,H,,,2024 brasileiro serie a,,0
+BRA,2024-12-08,Cuiabá,Vasco da Gama,1,2,A,,,2024 brasileiro serie a,,0
+BRA,2024-12-08,Flamengo,Vitória,2,2,D,,,2024 brasileiro serie a,,0
+BRA,2024-12-08,Fortaleza,Internacional,3,0,H,,,2024 brasileiro serie a,,0
+BRA,2024-12-08,Grêmio,Corinthians,0,3,A,,,2024 brasileiro serie a,,0
+BRA,2024-12-08,Juventude,Cruzeiro,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-12-08,Palmeiras,Fluminense,0,1,A,,,2024 brasileiro serie a,,0
+BRA,2024-12-08,Red Bull Bragantino,Criciúma,5,1,H,,,2024 brasileiro serie a,,0
+BRA,2025-03-29,Cruzeiro,Mirassol,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-03-29,Fortaleza,Fluminense,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-03-29,Grêmio,Atlético-MG,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-03-29,Juventude,Vitória,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-03-29,São Paulo,Sport,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-03-30,Bahia,Corinthians,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-03-30,Flamengo,Internacional,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-03-30,Palmeiras,Botafogo,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-03-30,Vasco da Gama,Santos,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-03-31,Red Bull Bragantino,Ceará,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-05,Ceará,Grêmio,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-05,Corinthians,Vasco da Gama,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-06,Atlético-MG,São Paulo,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-06,Botafogo,Juventude,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-06,Fluminense,Red Bull Bragantino,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-06,Internacional,Cruzeiro,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-06,Mirassol,Fortaleza,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-06,Santos,Bahia,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-06,Sport,Palmeiras,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-04-06,Vitória,Flamengo,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-04-12,Juventude,Ceará,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-12,Palmeiras,Corinthians,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-12,Red Bull Bragantino,Botafogo,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-13,Atlético-MG,Vitória,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-13,Bahia,Mirassol,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-13,Fluminense,Santos,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-13,Fortaleza,Internacional,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-13,Grêmio,Flamengo,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-04-13,São Paulo,Cruzeiro,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-13,Vasco da Gama,Sport,3,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-16,Ceará,Vasco da Gama,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-18,Cruzeiro,Bahia,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-19,Corinthians,Sport,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-19,Vasco da Gama,Flamengo,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-20,Atlético-MG,Botafogo,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-20,Fluminense,Vitória,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-20,Fortaleza,Palmeiras,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-04-20,Grêmio,Internacional,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-20,Juventude,Mirassol,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-20,Red Bull Bragantino,Cruzeiro,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-20,São Paulo,Santos,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-21,Bahia,Ceará,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-26,Ceará,São Paulo,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-26,Internacional,Juventude,3,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-26,Mirassol,Atlético-MG,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-26,Sport,Fortaleza,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-04-27,Botafogo,Fluminense,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-27,Cruzeiro,Vasco da Gama,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-27,Flamengo,Corinthians,4,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-04-27,Palmeiras,Bahia,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-04-27,Santos,Red Bull Bragantino,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-04-27,Vitória,Grêmio,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-05-03,Ceará,Vitória,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-03,Corinthians,Internacional,4,2,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-03,Fluminense,Sport,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-03,São Paulo,Fortaleza,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-05-04,Bahia,Botafogo,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-04,Cruzeiro,Flamengo,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-04,Grêmio,Santos,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-04,Vasco da Gama,Palmeiras,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-05-05,Juventude,Atlético-MG,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-05-05,Red Bull Bragantino,Mirassol,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-10,Fortaleza,Juventude,5,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-10,Grêmio,Red Bull Bragantino,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-05-10,Mirassol,Corinthians,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-10,Vitória,Vasco da Gama,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-11,Atlético-MG,Fluminense,3,2,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-11,Botafogo,Internacional,4,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-11,Flamengo,Bahia,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-11,Palmeiras,São Paulo,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-11,Sport,Cruzeiro,0,4,A,,,2025 brasileiro serie a,,0
+BRA,2025-05-12,Santos,Ceará,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-05-17,Ceará,Sport,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-17,Vasco da Gama,Fortaleza,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-18,Bahia,Vitória,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-18,Corinthians,Santos,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-18,Cruzeiro,Atlético-MG,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-05-18,Flamengo,Botafogo,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-05-18,Internacional,Mirassol,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-05-18,Juventude,Fluminense,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-05-18,Red Bull Bragantino,Palmeiras,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-05-18,São Paulo,Grêmio,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-24,Fluminense,Vasco da Gama,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-24,São Paulo,Mirassol,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-05-25,Atlético-MG,Corinthians,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-05-25,Fortaleza,Cruzeiro,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-05-25,Grêmio,Bahia,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-25,Palmeiras,Flamengo,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-05-25,Sport,Internacional,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-05-25,Vitória,Santos,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-05-26,Red Bull Bragantino,Juventude,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-05-31,Bahia,São Paulo,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-06-01,Ceará,Atlético-MG,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-06-01,Corinthians,Vitória,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-06-01,Cruzeiro,Palmeiras,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-06-01,Flamengo,Fortaleza,5,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-06-01,Internacional,Fluminense,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-06-01,Juventude,Grêmio,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-06-01,Mirassol,Sport,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-06-01,Santos,Botafogo,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-06-01,Vasco da Gama,Red Bull Bragantino,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-06-12,Fortaleza,Santos,2,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-06-12,Grêmio,Corinthians,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-06-12,Red Bull Bragantino,Bahia,0,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-06-12,Vitória,Cruzeiro,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-06-13,Atlético-MG,Internacional,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-06-13,São Paulo,Vasco da Gama,1,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-07-12,Flamengo,São Paulo,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-12,Internacional,Vitória,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-12,Vasco da Gama,Botafogo,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-07-13,Bahia,Atlético-MG,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-13,Corinthians,Red Bull Bragantino,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-07-13,Cruzeiro,Grêmio,4,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-13,Fortaleza,Ceará,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-07-14,Juventude,Sport,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-17,Fluminense,Cruzeiro,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-07-19,Fortaleza,Bahia,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-07-19,Mirassol,Santos,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-19,Vasco da Gama,Grêmio,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-07-20,Cruzeiro,Juventude,4,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-20,Flamengo,Fluminense,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-20,Internacional,Ceará,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-20,Palmeiras,Atlético-MG,3,2,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-20,Sport,Botafogo,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-07-20,São Paulo,Corinthians,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-20,Vitória,Red Bull Bragantino,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-24,Juventude,São Paulo,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-07-26,Botafogo,Corinthians,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-07-26,Fortaleza,Red Bull Bragantino,3,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-26,Mirassol,Vitória,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-07-26,Sport,Santos,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-07-27,Bahia,Juventude,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-27,Cruzeiro,Ceará,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-07-27,Flamengo,Atlético-MG,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-27,Internacional,Vasco da Gama,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-07-27,Palmeiras,Grêmio,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-27,São Paulo,Fluminense,3,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-07-29,Grêmio,Fortaleza,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-02,Mirassol,Vasco da Gama,3,2,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-02,Sport,Bahia,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-08-03,Atlético-MG,Red Bull Bragantino,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-03,Botafogo,Cruzeiro,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-03,Ceará,Flamengo,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-08-03,Corinthians,Fortaleza,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-08-03,Fluminense,Grêmio,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-03,Internacional,São Paulo,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-03,Vitória,Palmeiras,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-08-04,Santos,Juventude,3,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-09,Flamengo,Mirassol,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-09,Fortaleza,Botafogo,0,5,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-09,Red Bull Bragantino,Internacional,1,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-09,São Paulo,Vitória,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-10,Bahia,Fluminense,3,3,D,,,2025 brasileiro serie a,,0
+BRA,2025-08-10,Cruzeiro,Santos,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-10,Grêmio,Sport,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-10,Palmeiras,Ceará,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-10,Vasco da Gama,Atlético-MG,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-08-11,Juventude,Corinthians,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-16,Ceará,Red Bull Bragantino,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-16,Fluminense,Fortaleza,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-16,Sport,São Paulo,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-08-16,Vitória,Juventude,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-08-17,Atlético-MG,Grêmio,1,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-17,Botafogo,Palmeiras,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-17,Corinthians,Bahia,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-17,Internacional,Flamengo,1,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-17,Santos,Vasco da Gama,0,6,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-18,Mirassol,Cruzeiro,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-08-23,Cruzeiro,Internacional,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-23,Red Bull Bragantino,Fluminense,4,2,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-24,Bahia,Santos,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-24,Fortaleza,Mirassol,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-24,Grêmio,Ceará,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-08-24,Juventude,Botafogo,1,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-24,São Paulo,Atlético-MG,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-24,Vasco da Gama,Corinthians,2,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-25,Palmeiras,Sport,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-26,Flamengo,Vitória,8,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-30,Botafogo,Red Bull Bragantino,4,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-30,Ceará,Juventude,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-31,Corinthians,Palmeiras,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-08-31,Cruzeiro,São Paulo,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-31,Flamengo,Grêmio,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-08-31,Internacional,Fortaleza,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-31,Mirassol,Bahia,5,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-08-31,Santos,Fluminense,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-08-31,Sport,Vasco da Gama,2,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-08-31,Vitória,Atlético-MG,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-13,Fortaleza,Vitória,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-13,Grêmio,Mirassol,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-09-13,Palmeiras,Internacional,4,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-14,Atlético-MG,Santos,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-09-14,Fluminense,Corinthians,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-09-14,Juventude,Flamengo,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-09-14,Red Bull Bragantino,Sport,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-09-14,São Paulo,Botafogo,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-14,Vasco da Gama,Ceará,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-09-15,Bahia,Cruzeiro,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-09-20,Botafogo,Atlético-MG,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-20,Ceará,Bahia,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-09-20,Vitória,Fluminense,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-09-21,Cruzeiro,Red Bull Bragantino,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-21,Flamengo,Vasco da Gama,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-09-21,Internacional,Grêmio,2,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-09-21,Mirassol,Juventude,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-21,Palmeiras,Fortaleza,4,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-21,Santos,São Paulo,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-21,Sport,Corinthians,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-27,Fortaleza,Sport,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-27,Juventude,Internacional,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-09-27,Vasco da Gama,Cruzeiro,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-28,Atlético-MG,Mirassol,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-28,Bahia,Palmeiras,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-28,Corinthians,Flamengo,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-09-28,Fluminense,Botafogo,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-28,Grêmio,Vitória,3,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-09-28,Red Bull Bragantino,Santos,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-09-29,São Paulo,Ceará,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-10-01,Atlético-MG,Juventude,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-10-02,Flamengo,Cruzeiro,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-10-02,Fortaleza,São Paulo,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-10-02,Vitória,Ceará,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-04,Fluminense,Atlético-MG,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-04,Internacional,Botafogo,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-04,Red Bull Bragantino,Grêmio,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-05,Bahia,Flamengo,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-05,Ceará,Santos,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-05,Corinthians,Mirassol,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-05,Cruzeiro,Sport,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-10-05,Juventude,Fortaleza,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-10-05,São Paulo,Palmeiras,2,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-10-05,Vasco da Gama,Vitória,4,3,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-11,Palmeiras,Juventude,4,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-16,Grêmio,São Paulo,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-17,Fluminense,Juventude,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-17,Vitória,Bahia,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-18,Corinthians,Atlético-MG,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-19,Bahia,Grêmio,4,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-19,Ceará,Botafogo,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-10-19,Cruzeiro,Fortaleza,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-19,Flamengo,Palmeiras,3,2,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-19,Internacional,Sport,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-19,Mirassol,São Paulo,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-20,Juventude,Red Bull Bragantino,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-20,Vasco da Gama,Fluminense,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-21,Santos,Vitória,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-10-25,Atlético-MG,Ceará,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-25,Fluminense,Internacional,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-25,Fortaleza,Flamengo,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-25,Sport,Mirassol,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-10-25,Vitória,Corinthians,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-10-26,Botafogo,Santos,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-10-26,Grêmio,Juventude,3,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-10-26,Palmeiras,Cruzeiro,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-10-26,Red Bull Bragantino,Vasco da Gama,0,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-10-26,São Paulo,Bahia,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-01,Cruzeiro,Vitória,3,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-01,Mirassol,Botafogo,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-01,Santos,Fortaleza,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-02,Bahia,Red Bull Bragantino,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-02,Ceará,Fluminense,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-02,Corinthians,Grêmio,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-02,Flamengo,Sport,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-02,Internacional,Atlético-MG,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-02,Juventude,Palmeiras,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-11-02,Vasco da Gama,São Paulo,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-11-06,Ceará,Fortaleza,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-06,Fluminense,Mirassol,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-07,Palmeiras,Santos,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-08,Internacional,Bahia,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-08,Sport,Atlético-MG,2,4,A,,,2025 brasileiro serie a,,0
+BRA,2025-11-08,Vasco da Gama,Juventude,1,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-11-09,Corinthians,Ceará,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-11-09,Cruzeiro,Fluminense,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-09,Flamengo,Santos,3,2,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-09,Fortaleza,Grêmio,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-09,Mirassol,Palmeiras,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-09,São Paulo,Red Bull Bragantino,0,1,A,,,2025 brasileiro serie a,,0
+BRA,2025-11-09,Vitória,Botafogo,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-15,Sport,Flamengo,1,5,A,,,2025 brasileiro serie a,,0
+BRA,2025-11-16,Red Bull Bragantino,Atlético-MG,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-16,Santos,Palmeiras,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-18,Botafogo,Sport,3,2,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-20,Bahia,Fortaleza,2,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-11-20,Corinthians,São Paulo,3,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-20,Juventude,Cruzeiro,3,3,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-21,Ceará,Internacional,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-11-22,Botafogo,Grêmio,3,2,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-23,Bahia,Vasco da Gama,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-23,Cruzeiro,Corinthians,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-23,Flamengo,Red Bull Bragantino,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-23,Palmeiras,Fluminense,0,0,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-23,Sport,Vitória,1,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-11-23,São Paulo,Juventude,2,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-24,Mirassol,Ceará,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-25,Internacional,Santos,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-26,Atlético-MG,Flamengo,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-26,Grêmio,Palmeiras,3,2,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-27,Fluminense,São Paulo,6,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-28,Juventude,Bahia,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-28,Vasco da Gama,Internacional,5,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-29,Santos,Sport,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-29,Vitória,Mirassol,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-11-30,Ceará,Cruzeiro,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-30,Corinthians,Botafogo,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-11-30,Fortaleza,Atlético-MG,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-12-02,Vasco da Gama,Mirassol,0,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-12-03,Grêmio,Fluminense,1,2,A,,,2025 brasileiro serie a,,0
+BRA,2025-12-04,Cruzeiro,Botafogo,2,2,D,,,2025 brasileiro serie a,,0
+BRA,2025-12-06,Mirassol,Flamengo,3,3,D,,,2025 brasileiro serie a,,0
+BRA,2025-12-07,Atlético-MG,Vasco da Gama,5,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-12-07,Botafogo,Fortaleza,4,2,H,,,2025 brasileiro serie a,,0
+BRA,2025-12-07,Ceará,Palmeiras,1,3,A,,,2025 brasileiro serie a,,0
+BRA,2025-12-07,Corinthians,Juventude,1,1,D,,,2025 brasileiro serie a,,0
+BRA,2025-12-07,Fluminense,Bahia,2,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-12-07,Internacional,Red Bull Bragantino,3,1,H,,,2025 brasileiro serie a,,0
+BRA,2025-12-07,Santos,Cruzeiro,3,0,H,,,2025 brasileiro serie a,,0
+BRA,2025-12-07,Sport,Grêmio,0,4,A,,,2025 brasileiro serie a,,0
+BRA,2025-12-07,Vitória,São Paulo,1,0,H,,,2025 brasileiro serie a,,0
+BRA,2026-01-29,Mirassol,Vasco da Gama,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-01-30,Botafogo,Cruzeiro,4,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-02-05,Bahia,Fluminense,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-02-05,Vasco da Gama,Chapecoense,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-02-06,Cruzeiro,Coritiba,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-02-11,Vitória,Flamengo,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-02-12,Athletico-PR,Santos,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-02-12,Corinthians,Red Bull Bragantino,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-02-12,Fluminense,Botafogo,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-02-13,Internacional,Palmeiras,1,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-02-19,Athletico-PR,Corinthians,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-02-26,Santos,Vasco da Gama,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-11,Mirassol,Santos,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-03-12,Remo,Fluminense,0,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-03-12,São Paulo,Chapecoense,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-12,Vasco da Gama,Palmeiras,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-13,Grêmio,Red Bull Bragantino,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-03-14,Botafogo,Flamengo,0,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-03-14,Vitória,Atlético-MG,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-15,Coritiba,Remo,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-15,Cruzeiro,Vasco da Gama,3,3,D,,,2026 brasileiro serie a,,0
+BRA,2026-03-15,Fluminense,Athletico-PR,3,2,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-15,Internacional,Bahia,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-03-15,Palmeiras,Mirassol,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-15,Red Bull Bragantino,São Paulo,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-03-15,Santos,Corinthians,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-03-16,Chapecoense,Grêmio,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-03-19,Flamengo,Remo,3,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-19,Grêmio,Vitória,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-20,Chapecoense,Corinthians,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-03-21,Fluminense,Atlético-MG,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-21,Red Bull Bragantino,Botafogo,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-03-22,Athletico-PR,Coritiba,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-22,Corinthians,Flamengo,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-03-22,Cruzeiro,Santos,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-03-22,Internacional,Chapecoense,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-22,Remo,Bahia,4,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-22,São Paulo,Palmeiras,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-03-22,Vasco da Gama,Grêmio,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-22,Vitória,Mirassol,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-03-29,Athletico-PR,Botafogo,4,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-02,Chapecoense,Atlético-MG,0,4,A,,,2026 brasileiro serie a,,0
+BRA,2026-04-02,Santos,Remo,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-03,Palmeiras,Grêmio,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-03,Red Bull Bragantino,Flamengo,3,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-04,Coritiba,Fluminense,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-04-04,São Paulo,Cruzeiro,4,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-05,Atlético-MG,Athletico-PR,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-05,Bahia,Palmeiras,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-04-05,Chapecoense,Vitória,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-04-05,Corinthians,Internacional,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-04-05,Flamengo,Santos,3,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-05,Grêmio,Remo,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-04-05,Mirassol,Red Bull Bragantino,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-04-05,Vasco da Gama,Botafogo,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-04-11,Internacional,Grêmio,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-04-11,Mirassol,Bahia,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-04-11,Remo,Vasco da Gama,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-04-11,Santos,Atlético-MG,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-11,Vitória,São Paulo,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-12,Athletico-PR,Chapecoense,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-12,Botafogo,Coritiba,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-04-12,Corinthians,Palmeiras,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-04-12,Cruzeiro,Red Bull Bragantino,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-12,Fluminense,Flamengo,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-04-18,Chapecoense,Botafogo,1,4,A,,,2026 brasileiro serie a,,0
+BRA,2026-04-18,Cruzeiro,Grêmio,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-18,Vasco da Gama,São Paulo,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-18,Vitória,Corinthians,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-04-19,Coritiba,Atlético-MG,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-19,Flamengo,Bahia,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-19,Internacional,Mirassol,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-04-19,Palmeiras,Athletico-PR,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-19,Red Bull Bragantino,Remo,4,2,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-19,Santos,Fluminense,2,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-04-25,Bahia,Santos,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-04-25,Botafogo,Internacional,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-04-25,Remo,Cruzeiro,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-04-26,Athletico-PR,Vitória,3,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-26,Atlético-MG,Flamengo,0,4,A,,,2026 brasileiro serie a,,0
+BRA,2026-04-26,Corinthians,Vasco da Gama,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-26,Fluminense,Chapecoense,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-26,Grêmio,Coritiba,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-04-26,Red Bull Bragantino,Palmeiras,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-04-26,São Paulo,Mirassol,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-02,Athletico-PR,Grêmio,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-02,Botafogo,Remo,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-05-02,Palmeiras,Santos,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-02,Vitória,Coritiba,4,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-03,Chapecoense,Red Bull Bragantino,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-05-03,Cruzeiro,Atlético-MG,1,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-05-03,Flamengo,Vasco da Gama,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-03,Internacional,Fluminense,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-03,Mirassol,Corinthians,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-03,São Paulo,Bahia,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-09,Coritiba,Internacional,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-09,Fluminense,Vitória,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-10,Atlético-MG,Botafogo,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-10,Bahia,Cruzeiro,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-05-10,Corinthians,São Paulo,3,2,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-10,Grêmio,Flamengo,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-05-10,Mirassol,Chapecoense,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-10,Remo,Palmeiras,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-10,Santos,Red Bull Bragantino,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-10,Vasco da Gama,Athletico-PR,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-16,Atlético-MG,Mirassol,3,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-16,Fluminense,São Paulo,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-16,Internacional,Vasco da Gama,4,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-17,Athletico-PR,Flamengo,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-17,Bahia,Grêmio,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-17,Botafogo,Corinthians,3,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-17,Chapecoense,Remo,2,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-05-17,Palmeiras,Cruzeiro,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-17,Red Bull Bragantino,Vitória,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-17,Santos,Coritiba,0,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-05-23,Grêmio,Santos,3,2,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-23,Mirassol,Fluminense,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-23,São Paulo,Botafogo,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-23,Vitória,Internacional,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-24,Corinthians,Atlético-MG,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-24,Cruzeiro,Chapecoense,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-24,Flamengo,Palmeiras,0,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-05-24,Remo,Athletico-PR,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-05-24,Vasco da Gama,Red Bull Bragantino,0,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-05-25,Coritiba,Bahia,3,2,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-30,Athletico-PR,Mirassol,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-30,Bahia,Botafogo,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-30,Flamengo,Coritiba,3,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-30,Grêmio,Corinthians,1,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-05-30,Santos,Vitória,3,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-31,Cruzeiro,Fluminense,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-05-31,Palmeiras,Chapecoense,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-31,Red Bull Bragantino,Internacional,3,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-31,Remo,São Paulo,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-05-31,Vasco da Gama,Atlético-MG,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-07-16,Botafogo,Santos,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-07-16,Vitória,Vasco da Gama,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-07-17,Bahia,Chapecoense,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-07-17,Fluminense,Red Bull Bragantino,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-07-17,Mirassol,Grêmio,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-07-21,Atlético-MG,Bahia,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-07-23,Botafogo,Vitória,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-07-23,Corinthians,Remo,3,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-07-25,Athletico-PR,Internacional,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-07-25,Santos,Chapecoense,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-07-25,Vasco da Gama,Mirassol,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-07-26,Bahia,Corinthians,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-07-26,Cruzeiro,Botafogo,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-07-26,Flamengo,São Paulo,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-07-26,Grêmio,Fluminense,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-07-26,Palmeiras,Atlético-MG,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-07-26,Red Bull Bragantino,Coritiba,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-07-26,Remo,Vitória,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-07-30,Corinthians,Athletico-PR,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-07-31,Coritiba,Cruzeiro,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-08-08,Coritiba,Chapecoense,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-08,Grêmio,São Paulo,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-08,Remo,Atlético-MG,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-08-09,Bahia,Vasco da Gama,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-08-09,Botafogo,Fluminense,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-08-09,Cruzeiro,Mirassol,3,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-09,Flamengo,Vitória,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-09,Palmeiras,Internacional,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-08-09,Red Bull Bragantino,Corinthians,0,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-08-09,Santos,Athletico-PR,0,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-08-15,Athletico-PR,Red Bull Bragantino,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-08-15,Fluminense,Palmeiras,3,2,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-16,Atlético-MG,Grêmio,3,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-16,Chapecoense,Bahia,3,3,D,,,2026 brasileiro serie a,,0
+BRA,2026-08-16,Corinthians,Cruzeiro,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-08-16,Mirassol,Flamengo,1,5,A,,,2026 brasileiro serie a,,0
+BRA,2026-08-16,São Paulo,Coritiba,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-08-16,Vasco da Gama,Santos,0,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-08-16,Vitória,Botafogo,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-17,Internacional,Remo,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-08-22,Cruzeiro,Flamengo,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-22,Fluminense,Remo,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-22,Internacional,Atlético-MG,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-08-23,Chapecoense,São Paulo,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-23,Coritiba,Corinthians,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-23,Palmeiras,Vasco da Gama,4,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-23,Red Bull Bragantino,Grêmio,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-23,Santos,Mirassol,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-08-23,Vitória,Bahia,0,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-08-24,Botafogo,Athletico-PR,2,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-08-29,Atlético-MG,Vitória,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-29,São Paulo,Red Bull Bragantino,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-30,Athletico-PR,Fluminense,3,3,D,,,2026 brasileiro serie a,,0
+BRA,2026-08-30,Bahia,Internacional,3,2,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-30,Corinthians,Santos,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-08-30,Flamengo,Botafogo,3,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-30,Grêmio,Chapecoense,3,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-30,Mirassol,Palmeiras,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-08-30,Vasco da Gama,Cruzeiro,3,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-08-31,Remo,Coritiba,2,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-09-05,Red Bull Bragantino,Bahia,2,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-09-05,São Paulo,Atlético-MG,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-06,Botafogo,Palmeiras,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-09-06,Corinthians,Chapecoense,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-09-06,Coritiba,Mirassol,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-09-06,Cruzeiro,Athletico-PR,3,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-06,Fluminense,Vasco da Gama,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-06,Internacional,Santos,2,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-09-06,Remo,Flamengo,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-09-07,Vitória,Grêmio,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-12,Atlético-MG,Fluminense,3,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-12,Botafogo,Red Bull Bragantino,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-09-12,Chapecoense,Internacional,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-09-12,Coritiba,Athletico-PR,3,3,D,,,2026 brasileiro serie a,,0
+BRA,2026-09-12,Grêmio,Vasco da Gama,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-09-12,Palmeiras,São Paulo,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-13,Flamengo,Corinthians,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-13,Mirassol,Vitória,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-09-13,Santos,Cruzeiro,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-14,Bahia,Remo,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-19,Atlético-MG,Chapecoense,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-09-19,Mirassol,Botafogo,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-19,Remo,Santos,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-09-19,Vasco da Gama,Coritiba,5,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-20,Athletico-PR,Bahia,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-20,Corinthians,Fluminense,1,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-09-20,Flamengo,Red Bull Bragantino,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-20,Grêmio,Palmeiras,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-09-20,São Paulo,Internacional,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-09-20,Vitória,Cruzeiro,1,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-10-02,São Paulo,Santos,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-10-03,Atlético-MG,Red Bull Bragantino,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-08,Athletico-PR,Atlético-MG,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-10-08,Santos,Flamengo,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-10-09,Fluminense,Coritiba,4,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-09,Palmeiras,Bahia,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-10,Vasco da Gama,Remo,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-10-11,Atlético-MG,Santos,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-11,Bahia,Mirassol,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-11,Flamengo,Fluminense,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-11,Grêmio,Internacional,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-10-11,Palmeiras,Corinthians,4,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-11,São Paulo,Vitória,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-12,Chapecoense,Athletico-PR,1,4,A,,,2026 brasileiro serie a,,0
+BRA,2026-10-12,Coritiba,Botafogo,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-10-13,Red Bull Bragantino,Cruzeiro,4,2,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-16,Mirassol,Internacional,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-17,Athletico-PR,Palmeiras,0,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-10-17,Atlético-MG,Coritiba,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-17,Botafogo,Chapecoense,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-18,Bahia,Flamengo,0,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-10-18,Fluminense,Santos,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-10-18,Grêmio,Cruzeiro,2,4,A,,,2026 brasileiro serie a,,0
+BRA,2026-10-18,Remo,Red Bull Bragantino,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-10-18,São Paulo,Vasco da Gama,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-19,Corinthians,Vitória,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-10-23,Cruzeiro,Remo,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-24,Chapecoense,Fluminense,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-24,Internacional,Botafogo,3,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-24,Mirassol,São Paulo,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-10-24,Palmeiras,Red Bull Bragantino,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-24,Vasco da Gama,Corinthians,3,2,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-24,Vitória,Athletico-PR,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-10-25,Santos,Bahia,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-10-26,Coritiba,Grêmio,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-10-26,Flamengo,Atlético-MG,3,2,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-29,Atlético-MG,Cruzeiro,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-10-29,Vasco da Gama,Flamengo,1,4,A,,,2026 brasileiro serie a,,0
+BRA,2026-10-30,Corinthians,Mirassol,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-30,Grêmio,Athletico-PR,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-10-31,Coritiba,Vitória,2,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-02,Red Bull Bragantino,Santos,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-03,Chapecoense,Mirassol,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-11-04,Internacional,Coritiba,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-05,Palmeiras,Remo,6,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-06,Cruzeiro,Bahia,3,2,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-06,Vitória,Fluminense,0,3,A,,,2026 brasileiro serie a,,0
+BRA,2026-11-14,Chapecoense,Vasco da Gama,0,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-11-14,Mirassol,Atlético-MG,0,0,D,,,2026 brasileiro serie a,,0
+BRA,2026-11-19,Vasco da Gama,Internacional,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-19,Vitória,Red Bull Bragantino,2,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-20,São Paulo,Fluminense,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-11-21,Bahia,Coritiba,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-11-21,Palmeiras,Flamengo,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-11-22,Athletico-PR,Remo,4,2,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-22,Chapecoense,Cruzeiro,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-11-22,Fluminense,Mirassol,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-22,Red Bull Bragantino,Vasco da Gama,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-23,Botafogo,São Paulo,1,1,D,,,2026 brasileiro serie a,,0
+BRA,2026-11-23,Internacional,Vitória,2,5,A,,,2026 brasileiro serie a,,0
+BRA,2026-11-24,Chapecoense,Palmeiras,3,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-24,Santos,Grêmio,0,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-11-26,São Paulo,Remo,3,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-27,Fluminense,Cruzeiro,0,1,A,,,2026 brasileiro serie a,,0
+BRA,2026-11-29,Atlético-MG,Vasco da Gama,0,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-11-29,Botafogo,Bahia,1,2,A,,,2026 brasileiro serie a,,0
+BRA,2026-11-29,Corinthians,Grêmio,3,1,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-29,Coritiba,Flamengo,2,2,D,,,2026 brasileiro serie a,,0
+BRA,2026-11-29,Internacional,Red Bull Bragantino,1,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-29,Mirassol,Athletico-PR,3,0,H,,,2026 brasileiro serie a,,0
+BRA,2026-11-29,Vitória,Santos,2,3,A,,,2026 brasileiro serie a,,0

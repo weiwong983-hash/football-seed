@@ -29,6 +29,7 @@ import urllib.request
 CST = dt.timezone(dt.timedelta(hours=8))
 LEVEL2ZH = {"high": "高", "medium": "中", "low": "低"}
 _ZH = {}
+GAPS = []  # 缺数据只标注，不补数
 
 
 def load_zh():
@@ -730,6 +731,9 @@ def r8_one(brief_path, seed, cfg, rule):
         if not strict:
             continue
         # 文案骨架：结论前置 / 首推比分与方向一致 / 领先 pt / 置信级 / 伤停幅度
+        gap_hit = re.search(r"本场缺口：(.+?)。", blk)
+        if gap_hit:
+            GAPS.append({"match": title[:40], "gap": gap_hit.group(1).strip()})
         lines = [ln.strip() for ln in blk.splitlines()[1:] if ln.strip()]
         first = lines[0] if lines else ""
         vm = re.match(r"^模型结论：(.+?)\s*([\d.]+)%（[^）]*），领先次选(.+?)\s*([\d.]+)pt，置信度(.+?)（分\s*(\d+)）", first)
@@ -796,6 +800,7 @@ def main(argv=None):
     ap.add_argument("--out", required=True)
     ap.add_argument("--cache", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache"))
     args = ap.parse_args(argv)
+    GAPS.clear()
 
     cfg = load_json(os.path.join(os.path.dirname(os.path.abspath(__file__)), "qc_config.json"))
     seed = load_json(args.seed)
@@ -829,6 +834,7 @@ def main(argv=None):
                   "checkedAt": now_cst().isoformat(timespec="seconds"),
                   "rules": [rules.data[k] for k in sorted(rules.data)],
                   "observations": obs, "log": log,
+                  "gaps": GAPS,
                   "summary": {"total": len(rules.data), "passed": sum(1 for v in rules.data.values() if v["pass"]),
                               "failed": len(bad), "pending": len(pend),
                               "issueCount": sum(len(v["issues"]) for v in rules.data.values())}}
@@ -864,6 +870,11 @@ def main(argv=None):
         lines.append("观察：%d 队备注未列全共 %d 人（不在规则判定内，仅提示展示层）" % (len(nm), total))
         for x in nm[:6]:
             lines.append("  · %s 缺 %d 人：%s" % (x["team"], len(x["players"]), ",".join(x["players"][:3])))
+    lines.append("缺口（只标注，不补数、不绕验证）：%d 场" % len(GAPS))
+    for g in GAPS[:8]:
+        lines.append("  · %s：%s" % (g["match"], g["gap"]))
+    if len(GAPS) > 8:
+        lines.append("  …… 另有 %d 场缺口" % (len(GAPS) - 8))
     lines.append("小结：trust=%s，规则 %d 过 / %d 不过 / %d 待核，问题 %d 条。" %
                  (report["trust"], report["summary"]["passed"], report["summary"]["failed"],
                   report["summary"].get("pending", 0), report["summary"]["issueCount"]))

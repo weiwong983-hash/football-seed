@@ -17,18 +17,6 @@
 
 ## 2026-12-04
 
-### 20:12 发布闸门（质检通过自动推送）
-
-- 质检 seed `v2026120401`：P0 三闸 + R1~R8 全过，trust=trusted
-- 入库：qc/qc_report_2026120401.json, qc/qc_summary_2026120401.md, briefs/2026-12-04.md, briefs/latest.md
-- 报告：`qc/qc_report_2026120401.json`
-
-### 20:10 发布闸门（质检通过自动推送）
-
-- 质检 seed `v2026120401`：P0 三闸 + R1~R8 全过，trust=trusted
-- 入库：qc/qc_report_2026120401.json, qc/qc_summary_2026120401.md
-- 报告：`qc/qc_report_2026120401.json`
-
 ### 20:30 主导（发布闸门加变基自愈）
 
 - 今天首次真实推送被拒：远端已有 19 个提交（次级联赛模型 + 赔率开关 + token 预警），`daily_publish.py` 只 fetch 不合并，push 必然 non-fast-forward。
@@ -44,6 +32,18 @@
 - R8 扩到 8 项一致性校验（结论前置 / 方向概率 / 领先 pt / 置信级与分数 / 首推方向 / 队名中文化 / 伤停幅度对齐种子 / 概率和 100±2），同一道闸门内扩展，未另建第二套。负向测试注入 3 处错误全部拦下。
 - 规则文档：`docs/简报格式_v1.2.md`。质检本轮 trusted（8 条全过，0 问题），简报 21 场已随本次推送入库。
 - 待办：杯赛简报 `2026-12-08.md`、`2026-12-09.md` 仍是 12-03 的旧格式，下次杯赛窗口重跑时自动转新格式。
+
+### 20:12 发布闸门（质检通过自动推送）
+
+- 质检 seed `v2026120401`：P0 三闸 + R1~R8 全过，trust=trusted
+- 入库：qc/qc_report_2026120401.json, qc/qc_summary_2026120401.md, briefs/2026-12-04.md, briefs/latest.md
+- 报告：`qc/qc_report_2026120401.json`
+
+### 20:10 发布闸门（质检通过自动推送）
+
+- 质检 seed `v2026120401`：P0 三闸 + R1~R8 全过，trust=trusted
+- 入库：qc/qc_report_2026120401.json, qc/qc_summary_2026120401.md
+- 报告：`qc/qc_report_2026120401.json`
 
 ### 20:10 主导（token 到期预警）
 

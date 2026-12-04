@@ -274,6 +274,9 @@ CUP_CALIBER = {
     "jpn1": {"kind": "其他联赛", "sample": "日职近三季 1089 场", "full": "近三季日职 1089 场真实比分训练"},
     "bra1": {"kind": "其他联赛", "sample": "巴西甲近三季 923 场", "full": "近三季巴西甲 923 场真实比分训练"},
 }
+# 当期赔率源只覆盖英超/西甲，匹配率长期为 0；默认关闭，需要时用 BRIEF_ODDS=1 打开。
+ODDS_ENABLED = os.environ.get("BRIEF_ODDS", "0") == "1"
+
 _CUP_TEAMS = {}
 _CUP_MODELS = {}
 _LEAGUE_TEAMS = None
@@ -555,7 +558,8 @@ def brief_input(game, prediction):
         info = CUP_CALIBER.get(game.get("cupId"), {})
         caliber = "%s｜%s，无市场赔率源" % (info.get("kind", "杯赛"), info.get("full", "本赛事历史比分训练"))
     else:
-        caliber = "联赛｜联赛历史数据训练，含市场赔率校正"
+        caliber = ("联赛｜联赛历史数据训练，含市场赔率校正" if ODDS_ENABLED
+                   else "联赛｜联赛历史数据训练")
     if game.get("priorInfo"):
         parts = ["%s 无本赛事样本，按%s数据估计" % (name, info.get("sourceLabel") or info.get("league", ""))
                  for name, info in game["priorInfo"].items()]
@@ -596,13 +600,14 @@ BAD_PHRASES = ("样本偏少", "样本较少", "样本不足", "样本量小", "
 
 def scrub(text):
     """删掉 LLM 自己加的定性判断句，数字与事实保留；整行删空则原样保留，避免断句。"""
+    banned = BAD_PHRASES if ODDS_ENABLED else BAD_PHRASES + ("赔率", "盘口", "水位", "市场")
     out = []
     for line in text.split("\n"):
         if not line.strip():
             out.append(line)
             continue
         pieces = re.split(r"(?<=[。；])", line)
-        kept = "".join(p for p in pieces if not any(word in p for word in BAD_PHRASES))
+        kept = "".join(p for p in pieces if not any(word in p for word in banned))
         out.append(kept if kept.strip() else line)
     return "\n".join(out)
 
@@ -662,14 +667,17 @@ def main():
     for item in cup_skipped:
         log("[杯赛] 跳过 %s" % item)
 
-    odds_map = fetch_odds()
-    matched = 0
-    for game in games:
-        odds = odds_map.get((_okey(game["homeModel"]), _okey(game["awayModel"])))
-        if odds:
-            game["odds"] = odds
-            matched += 1
-    log("赔率匹配 %d/%d 场" % (matched, len(games)))
+    if ODDS_ENABLED:
+        odds_map = fetch_odds()
+        matched = 0
+        for game in games:
+            odds = odds_map.get((_okey(game["homeModel"]), _okey(game["awayModel"])))
+            if odds:
+                game["odds"] = odds
+                matched += 1
+        log("赔率匹配 %d/%d 场" % (matched, len(games)))
+    else:
+        log("赔率源已关闭（BRIEF_ODDS=0），本次只出纯模型概率")
 
     payloads, failed = [], []
     for game in games:
@@ -699,13 +707,16 @@ def main():
               % (day, label))
     md = header + body.strip() + "\n\n---\n\n**本场次清单**\n\n"
     for game, _item in payloads:
-        tag = (("｜%s，无市场价" % CUP_CALIBER.get(game.get("cupId"), {}).get("kind", "杯赛"))
-               if game.get("isCup")
-               else ("｜含市场价" if game.get("odds") else "｜无市场价"))
+        if game.get("isCup"):
+            tag = "｜%s" % CUP_CALIBER.get(game.get("cupId"), {}).get("kind", "杯赛")
+        elif not ODDS_ENABLED:
+            tag = ""
+        else:
+            tag = "｜含市场价" if game.get("odds") else "｜无市场价"
         md += "- %s %s vs %s（北京时间 %s）%s\n" % (
             game["league"], game["home"], game["away"], game["startCst"], tag)
     league_payloads = [(g, i) for g, i in payloads if not g.get("isCup")]
-    if league_payloads:
+    if league_payloads and ODDS_ENABLED:
         covered = sum(1 for g, _i in league_payloads if g.get("odds"))
         by_league = {}
         for g, _i in league_payloads:

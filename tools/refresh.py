@@ -279,6 +279,92 @@ def build_items(team_players):
     return items
 
 
+LEAGUE_OF = {}
+for _lid, _lname, _tlist in LEAGUES:
+    for _t in _tlist:
+        LEAGUE_OF[_t] = _lid
+
+AVAIL_FILE = "/home/user/football-predictor/data/availability.json"
+
+
+IMP_CACHE_FILE = "/home/user/football-seed/importance_cache.json"
+
+
+def _pkey(name):
+    return re.sub(r"[^a-z0-9]", "", (name or "").lower())
+
+
+def load_imp_cache():
+    try:
+        with open(IMP_CACHE_FILE, encoding="utf-8") as fh:
+            return json.load(fh)
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def save_imp_cache(cache):
+    try:
+        with open(IMP_CACHE_FILE, "w", encoding="utf-8") as fh:
+            json.dump(cache, fh, ensure_ascii=False, indent=1, sort_keys=True)
+            fh.write("\n")
+    except Exception as exc:  # noqa: BLE001
+        log("写重要度缓存失败: %s" % exc)
+
+
+def apply_imp_cache(team_players, cache):
+    """同一球员首次判定后固定 position/importance，之后只更新状态，避免每日重判导致概率抖动。"""
+    locked = 0
+    for team, entries in team_players.items():
+        for entry in entries:
+            key = team + "|" + _pkey(entry["player"])
+            cached = cache.get(key)
+            if cached:
+                if (entry["position"] != cached.get("position")
+                        or entry["importance"] != cached.get("importance")):
+                    locked += 1
+                entry["position"] = cached.get("position", entry["position"])
+                entry["importance"] = cached.get("importance", entry["importance"])
+            else:
+                cache[key] = {
+                    "position": entry["position"],
+                    "importance": entry["importance"],
+                    "team": team,
+                    "player": entry["player"],
+                    "first": datetime.now(CST).strftime("%Y-%m-%d"),
+                }
+    return locked
+
+
+def build_availability(team_players):
+    """给本地预测项目写 availability.json：球员级满值影响，status 折算交给 node 侧处理。"""
+    comps = {}
+    for team in sorted(team_players):
+        lid = LEAGUE_OF.get(team)
+        if not lid:
+            continue
+        players = []
+        for idx, entry in enumerate(team_players[team]):
+            pos = entry["position"] if entry["position"] in IMPACT_MATRIX else "MID"
+            level = entry["importance"] if entry["importance"] in IMPACT_MATRIX[pos] else "starter"
+            a_imp, d_imp = IMPACT_MATRIX[pos][level]
+            players.append({
+                "name": entry["player"],
+                "status": entry["status"],
+                "attackImpact": a_imp,
+                "defenseImpact": d_imp,
+                "note": "%s/%s" % (pos, level),
+                "order": idx,
+            })
+        if players:
+            comps.setdefault(lid, {})[team] = {"players": players}
+    return {
+        "version": 1,
+        "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.") + "000Z",
+        "source": "cloud:daily-refresh",
+        "competitions": comps,
+    }
+
+
 def next_version():
     base = int(datetime.now(CST).strftime("%Y%m%d")) * 100
     prev = 0
@@ -329,11 +415,50 @@ def push_github(seed_path, version, token):
     return result.get("content", {}).get("sha", "")[:7]
 
 
+def check_token_expiry(token, warn_days=14):
+    """看一眼 token 还能用多久；快到期或已失效就写进日志，避免到期当天才发现推送失败。"""
+    if not token:
+        log("[预警] 没有 GITHUB_TOKEN，推送会失败")
+        return
+    req = Request("https://api.github.com/user",
+                  headers={"Authorization": "token " + token, "User-Agent": UA})
+    try:
+        with urlopen(req, timeout=30) as resp:
+            raw = resp.headers.get("github-authentication-token-expiration") or ""
+    except HTTPError as exc:
+        if exc.code == 401:
+            log("[预警] GITHUB_TOKEN 已失效（401），今晚推送会失败，请尽快更换")
+        else:
+            log("[预警] token 检查失败：HTTP %s" % exc.code)
+        return
+    except Exception as exc:  # noqa: BLE001
+        log("[预警] token 检查异常：%s" % exc)
+        return
+    if not raw:
+        log("token 无到期日，长期有效")
+        return
+    try:
+        exp = datetime.strptime(raw.replace("UTC", "").strip(), "%Y-%m-%d %H:%M:%S")
+    except ValueError:
+        log("token 到期日解析不了：%s" % raw)
+        return
+    exp = exp.replace(tzinfo=timezone.utc)
+    left = (exp - datetime.now(timezone.utc)).days
+    when = exp.astimezone(CST).strftime("%Y-%m-%d %H:%M")
+    if left < 0:
+        log("[预警] GITHUB_TOKEN 已于 %s（北京时间）过期，推送会失败" % when)
+    elif left <= warn_days:
+        log("[预警] GITHUB_TOKEN 将在 %s（北京时间）过期，还剩 %d 天，请提前更换" % (when, left))
+    else:
+        log("token 有效期至 %s（北京时间），还剩 %d 天" % (when, left))
+
+
 def main():
     dry = "--dry" in sys.argv
     conf = load_env()
 
     log("=== 开始 ===")
+    check_token_expiry(conf.get("GITHUB_TOKEN", ""))
     html = http_get(SRC)
     rows = parse_rows(to_lines(html))
     log("抓取行数: %d" % len(rows))
@@ -385,6 +510,10 @@ def main():
         log("[%s] 清单 %d 行 → 抽取 %d 条 → 采用 %d 条" % (league_name, len(rows_lg), len(entries), len(kept)))
 
     log("丢弃非五大联赛球队: %d 队" % len(dropped))
+    cache = load_imp_cache()
+    locked = apply_imp_cache(team_players, cache)
+    save_imp_cache(cache)
+    log("重要度缓存：锁定 %d 处差异，共 %d 名球员" % (locked, len(cache)))
     items = build_items(team_players)
     if len(items) < 10:
         log("受影响球队仅 %d 个，疑似异常，终止不推送" % len(items))
@@ -411,6 +540,18 @@ def main():
         json.dump(seed, fh, ensure_ascii=False, indent=2)
         fh.write("\n")
     log("已写出 version=%d 受影响队=%d 联赛分布=%s" % (version, len(items), per_comp))
+
+    avail = build_availability(team_players)
+    try:
+        os.makedirs(os.path.dirname(AVAIL_FILE), exist_ok=True)
+        with open(AVAIL_FILE, "w", encoding="utf-8") as fh:
+            json.dump(avail, fh, ensure_ascii=False, indent=2)
+            fh.write("\n")
+        n_team = sum(len(v) for v in avail["competitions"].values())
+        n_player = sum(len(t["players"]) for v in avail["competitions"].values() for t in v.values())
+        log("已同步 availability.json：%d 队 / %d 名球员 → %s" % (n_team, n_player, AVAIL_FILE))
+    except Exception as exc:  # noqa: BLE001
+        log("同步 availability.json 失败：%s" % exc)
 
     if dry:
         log("--dry 模式，不推送")

@@ -91,19 +91,25 @@ ALIAS = {
     "rayovallecano": "vallecano",
 }
 
-SYS_PROMPT = """你是足球赛前简报编辑。输入是若干场比赛的结构化数据。
+SYS_PROMPT = """你是足球赛前简报编辑。输入是若干场比赛的结构化数据，其中结论句/比分句/伤停句/缺口句已按格式写好。
 
-请写一篇中文赛前简报，规则：
-1. 每场比赛一段，80~120 字，包含：模型结论（胜平负概率）、支撑因素、风险提示。
-2. 所有数字必须与输入完全一致，不得四舍五入到不同精度、不得自行计算、不得新增任何输入里没有的数字。
-3. 只做表达转换，不做额外推断；不得预测输入之外的内容（如伤病后续、转会、天气），也不得写输入里没有的定性判断（如「样本偏少」「状态波动大」「主场优势」「历史交锋占优」「实力差距明显」）。
-4. 不得出现任何投注、下注、资金、仓位、盈利相关的表述或建议。
-5. 语气像体育媒体赛前前瞻，客观、克制，不夸张。
+每场比赛输出：二级标题「## 主队 vs 客队（联赛，北京时间 时间）」，然后是正文 5 行，行间不空行、不加列表符号、不加粗：
+
+第 1 行：原样照抄输入的「结论句」，一个字都不改。
+第 2 行：原样照抄输入的「比分句」。
+第 3 行：把输入的「支撑」「背离」组织成一句，格式「支撑：…；背离：…。」——支撑为空写「支撑：无。」，背离为空写「背离：无。」，两项都空写「支撑与背离：均无。」；只能搬用输入里的句子，可以删掉重复的队名，不得改数字。
+第 4 行：原样照抄输入的「伤停句」。
+第 5 行：原样照抄输入的「缺口句」。
+
+硬规则：
+1. 第 1、2、4、5 行只做照抄，不得改写、不得补充概率、不得插入输入里没有的数字或判断。
+2. 第 3 行不得新增任何输入里没有的判断、趋势、结论或数字。
+3. 不得出现投注、下注、资金、仓位、盈利相关的表述或建议。
+4. 队名一律用输入给的中文名；若某队给的是英文，则两队都用英文，同一句内不得中英混用。
+5. 不写开场白、不写小结、不写过渡句，不用感叹号。
 6. 输出 Markdown，不要额外解释。
-7. 若某队“伤停修正”的进攻或防守调整绝对值 ≥10%，必须用一句话点出，数字照抄输入。
-8. 每场用二级标题「## 主队 vs 客队（联赛，北京时间 时间）」，正文一段。
-9. 若输入里有「市场对比」，用一句话并列写出「纯模型」与「市场去水」的胜平负百分比，并说明最终概率是按给定「市场权重」融合后的结果；不要自行计算差值、不要做任何加减。若输入写「未提供市场赔率」，正文不要出现市场、赔率、盘口等字样。
-10. 标了「杯赛」的场次，正文只写模型概率和两队攻防强弱，禁止把杯赛概率和联赛概率横向比较，禁止说「数据样本充足」这类结论；样本年份与场次只能照抄输入的「口径」字段。整篇简报禁止出现「样本」「波动」「状态起伏」「主场优势」「实力差距」等定性词，只允许照抄输入里的数字与事实。"""
+7. 若输入里有「市场对比」，在第 3 行后加一句并列写出「纯模型」与「市场去水」的胜平负百分比，并说明最终概率按给定「市场权重」融合；不自行计算差值。若输入写「未提供市场赔率」，正文不要出现市场、赔率、盘口等字样。
+8. 标了「杯赛」的场次只写模型概率和两队攻防强弱，禁止与联赛概率横向比较，禁止说「样本充足」这类结论，样本年份与场次只能照抄「口径」字段。"""
 
 
 def log(msg):
@@ -537,6 +543,151 @@ def predict_one(game):
     return json.loads(proc.stdout)
 
 
+DIRECTION_ZH = {"home": "主胜", "draw": "平局", "away": "客胜"}
+LEVEL_ZH = {"high": "高", "medium": "中", "low": "低"}
+TEAM_ZH_PATHS = (
+    os.path.join(ROOT, "data", "teams_zh.json"),
+    "/home/user/Doubao/chats/38458211502321410/repo/tools/data/teams_zh.json",
+)
+_TEAM_ZH = {}
+
+
+def _norm_key(name):
+    text = unicodedata.normalize("NFKD", str(name or ""))
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def _loose_key(name):
+    drop = {"fc", "cf", "sc", "ac", "as", "ss", "us", "sv", "fk", "bk", "if", "ik",
+            "sk", "cd", "ca", "club", "de", "the", "cp", "cfc", "afc"}
+    parts = [p for p in re.split(r"[\s\.\-]+", str(name or "")) if p]
+    kept = [p for p in parts if _norm_key(p) not in drop]
+    return _norm_key("".join(kept)) or _norm_key(name)
+
+
+def load_teams_zh():
+    """队名中文表来自安卓工程 MatchFetcher.kt 的 TEAM_MAP/EN_TO_CN，缺失时静默降级为英文。"""
+    global _TEAM_ZH
+    if _TEAM_ZH:
+        return _TEAM_ZH
+    data = {}
+    for path in TEAM_ZH_PATHS:
+        if not os.path.exists(path):
+            continue
+        try:
+            with open(path, "r", encoding="utf-8") as fh:
+                data = json.load(fh)
+            break
+        except (OSError, ValueError):
+            data = {}
+    cn = data.get("cn") or {}
+    alias = data.get("alias") or {}
+    index = {}
+    for key, value in cn.items():
+        if value:
+            index.setdefault(_norm_key(key), value)
+            index.setdefault(_loose_key(key), value)
+    for key, target in alias.items():
+        value = cn.get(target)
+        if value:
+            index.setdefault(_norm_key(key), value)
+            index.setdefault(_loose_key(key), value)
+    _TEAM_ZH = {"cn": cn, "alias": alias, "index": index}
+    return _TEAM_ZH
+
+
+def team_zh(name):
+    table = load_teams_zh()
+    if name in table["cn"]:
+        return table["cn"][name]
+    target = table["alias"].get(name)
+    if target and table["cn"].get(target):
+        return table["cn"][target]
+    for key in (_norm_key(name), _loose_key(name)):
+        if key in table["index"]:
+            return table["index"][key]
+    hits = {value for key, value in table["index"].items()
+            if len(key) >= 6 and len(_loose_key(name)) >= 6
+            and (key in _loose_key(name) or _loose_key(name) in key)}
+    return hits.pop() if len(hits) == 1 else None
+
+
+_ZH_RE = []
+
+
+def zh_regex():
+    if not _ZH_RE:
+        table = load_teams_zh()["cn"]
+        keys = sorted(table, key=len, reverse=True)
+        if not keys:
+            _ZH_RE.append((None, table))
+        else:
+            pattern = re.compile(r"(?<![A-Za-z])(" + "|".join(re.escape(k) for k in keys) + r")(?![A-Za-z])")
+            _ZH_RE.append((pattern, table))
+    return _ZH_RE[0]
+
+
+def zh_ize(text):
+    """把事实句里的英文队名整体换成中文；替换不了的保留英文，交给 display_names 兜底。"""
+    pattern, table = zh_regex()
+    if not pattern:
+        return text
+    return pattern.sub(lambda m: table[m.group(1)], text)
+
+
+def display_names(game):
+    """同一条里要么全中文、要么全英文，避免中英混排。"""
+    home, away = team_zh(game["home"]), team_zh(game["away"])
+    if home and away:
+        return home, away
+    return game["home"], game["away"]
+
+
+def score_direction(score):
+    try:
+        left, right = [int(part) for part in str(score).split("-")]
+    except (TypeError, ValueError):
+        return None
+    return "home" if left > right else ("away" if right > left else "draw")
+
+
+def score_block(prediction, fav_outcome):
+    rows = [{"比分": str(item.get("score")), "概率": pct(item.get("probability"))}
+            for item in (prediction.get("topScorelines") or [])[:6]]
+    top = rows[0] if rows else None
+    lead = next((row for row in rows if score_direction(row["比分"]) == fav_outcome), None)
+    rest = [row for row in rows if row is not lead and row is not top][:2]
+    return {"首推": lead, "整体最高": top, "候选": rest}
+
+
+def injury_block(availability, home_label, away_label):
+    """攻防调整 → 人话：正 attack 进球更多，正 defence 失球更多（因子乘在对手 λ 上）。"""
+    out = {}
+    for side, label, other in (("home", home_label, away_label), ("away", away_label, home_label)):
+        adj = availability.get(side) or {}
+        attack = float(adj.get("attackAdjustment") or 0)
+        defense = float(adj.get("defenseAdjustment") or 0)
+        if abs(attack) < 1e-9 and abs(defense) < 1e-9:
+            continue
+        impact = attack - defense
+        if impact > 0.01:
+            lean = "对%s有利，不利于%s" % (label, other)
+        elif impact < -0.01:
+            lean = "对%s不利，利于%s" % (label, other)
+        else:
+            lean = "对双方影响接近抵消"
+        out[side] = {
+            "队名": label,
+            "进攻": (("%+.1f%%" % (attack * 100)) if abs(attack) > 1e-9 else "无调整"),
+            "进攻方向": ("进球预期上升" if attack > 0.01 else ("进球预期下降" if attack < -0.01 else "")),
+            "防守": (("%+.1f%%" % (defense * 100)) if abs(defense) > 1e-9 else "无调整"),
+            "防守方向": ("失球预期上升" if defense > 0.01 else ("失球预期下降" if defense < -0.01 else "")),
+            "综合": lean,
+        }
+    return out
+
+
 def brief_input(game, prediction):
     analysis = prediction.get("analysis") or {}
     probs = prediction.get("probabilities") or {}
@@ -564,27 +715,103 @@ def brief_input(game, prediction):
         parts = ["%s 无本赛事样本，按%s数据估计" % (name, info.get("sourceLabel") or info.get("league", ""))
                  for name, info in game["priorInfo"].items()]
         caliber += "；" + "、".join(parts)
+    home_zh, away_zh = display_names(game)
+    home_label, away_label = home_zh, away_zh
+
+    favorite = analysis.get("favorite") or {}
+    fav_outcome = favorite.get("outcome")
+    fav_label = favorite.get("label") or DIRECTION_ZH.get(fav_outcome, "")
+    fav_prob = favorite.get("probability")
+    if fav_prob is None:
+        fav_prob = probs.get(fav_outcome)
+    second_label = DIRECTION_ZH.get(favorite.get("secondOutcome"), "")
+    margin = favorite.get("margin")
+    if margin is None and fav_prob is not None:
+        others = [probs.get(key) or 0 for key in ("home", "draw", "away") if key != fav_outcome]
+        margin = float(fav_prob) - max(others) if others else 0
+
+    factors = analysis.get("factors") or []
+    banned = BAD_PHRASES if ODDS_ENABLED else BAD_PHRASES + ("市场", "赔率", "盘口")
+    support, diverge = [], []
+    for factor in factors:
+        if factor.get("key") in ("availability", "favorite"):
+            continue  # 伤停与方向已由结论行/伤停行承接，不重复
+        text = factor.get("text") or ""
+        if not text or any(word in text for word in banned):
+            continue
+        text = zh_ize(text)
+        text = re.sub(r"(?<=[\u4e00-\u9fa5])\s+(?=[\u4e00-\u9fa5])", "", text)
+        direction = factor.get("direction")
+        if direction == fav_outcome:
+            support.append(text)
+        elif direction in ("home", "draw", "away"):
+            diverge.append(text)
+    support.sort(key=lambda item: 0 if "百分" not in item else 1)
+    confidence = analysis.get("confidence") or {}
+    notes = [str(note).replace("市场", "外部") for note in (confidence.get("notes") or [])]
+    GENERIC_NOTES = ("近期样本少于 8 场", "未融合赛前外部概率")
+    gaps = [note for note in notes if note not in GENERIC_NOTES]
+
+    level_zh = LEVEL_ZH.get(confidence.get("level"), confidence.get("level") or "未知")
+    margin_txt = ("%.1fpt" % (float(margin) * 100)) if margin is not None else "无"
+    others = [("%s %s" % (label, pct(probs.get(key))))
+              for label, key in (("主胜", "home"), ("平局", "draw"), ("客胜", "away"))
+              if key != fav_outcome]
+    conclusion = "模型结论：%s %s（%s），领先次选%s %s，置信度%s（分 %s）。" % (
+        fav_label, pct(fav_prob), "、".join(others), second_label or "无", margin_txt,
+        level_zh, confidence.get("score"))
+
+    scores = score_block(prediction, fav_outcome)
+    goals = prediction.get("expectedGoals") or {}
+    score_parts = ["预期进球 %.2f-%.2f" % (goals.get("home", 0), goals.get("away", 0))]
+    if scores["首推"]:
+        score_parts.append("首推比分 %s（%s）" % (scores["首推"]["比分"], scores["首推"]["概率"]))
+    if scores["候选"]:
+        score_parts.append("候选比分 " + "、".join("%s（%s）" % (c["比分"], c["概率"]) for c in scores["候选"]))
+    if scores["整体最高"] and scores["整体最高"] is not scores["首推"]:
+        score_parts.append("整体最高 %s（%s）" % (scores["整体最高"]["比分"], scores["整体最高"]["概率"]))
+    if not scores["首推"]:
+        score_parts.append("本场无与结论方向一致的比分")
+    score_line = "；".join(score_parts) + "。"
+
+    injuries = injury_block(availability, home_label, away_label)
+    injury_parts = []
+    for side in ("home", "away"):
+        item = injuries.get(side)
+        if not item:
+            continue
+        detail = []
+        for key, note in (("进攻", "进攻方向"), ("防守", "防守方向")):
+            value = item[key]
+            if value == "无调整":
+                detail.append("%s 无调整" % key)
+            else:
+                detail.append("%s %s（%s）" % (key, value, item[note]))
+        injury_parts.append("%s %s，综合%s" % (item["队名"], "，".join(detail), item["综合"]))
+    injury_line = ("伤停：" + "；".join(injury_parts) + "。") if injury_parts else "伤停：本场无伤停修正。"
+    gap_line = ("本场缺口：" + "；".join(gaps) + "。") if gaps else "本场无额外缺口。"
+
     return {
-        "对阵": "%s vs %s（%s，北京时间 %s）" % (game["home"], game["away"], game["league"], game["startCst"]),
+        "对阵": "%s vs %s（%s，北京时间 %s）" % (home_label, away_label, game["league"], game["startCst"]),
+        "中文队名": {"主队": home_label, "客队": away_label},
         "口径": caliber,
         "模型概率": probability,
         "市场对比": market_block if market_block else "未提供市场赔率",
-        "预期比分": "%.2f - %.2f" % (prediction.get("expectedGoals", {}).get("home", 0),
-                                   prediction.get("expectedGoals", {}).get("away", 0)),
-        "双方进球": pct(prediction.get("bothTeamsScore")),
-        "大2.5": pct((prediction.get("totals") or {}).get("2.5")),
-        "最可能比分": [item.get("score") for item in (prediction.get("topScorelines") or [])[:3]],
-        "置信度": "%s（分 %s）" % (analysis.get("confidence", {}).get("level", ""),
-                               analysis.get("confidence", {}).get("score", "")),
-        "摘要": analysis.get("summary", ""),
-        "关键因素": [factor.get("text", "") for factor in (analysis.get("factors") or [])],
-        "风险": (analysis.get("risks") or [])[:3],
-        "伤停修正": {
-            "主队": {"进攻": pct((availability.get("home") or {}).get("attackAdjustment")),
-                     "防守": pct((availability.get("home") or {}).get("defenseAdjustment"))},
-            "客队": {"进攻": pct((availability.get("away") or {}).get("attackAdjustment")),
-                     "防守": pct((availability.get("away") or {}).get("defenseAdjustment"))},
+        "结论句": conclusion,
+        "比分句": score_line,
+        "伤停句": injury_line,
+        "缺口句": gap_line,
+        "结论": {
+            "方向": fav_label,
+            "概率": pct(fav_prob),
+            "次选": second_label,
+            "次选概率": pct(favorite.get("secondProbability")),
+            "领先": margin_txt,
+            "置信级": level_zh,
+            "置信分": confidence.get("score"),
         },
+        "支撑": support[:2],
+        "背离": diverge[:2],
     }
 
 
@@ -704,9 +931,11 @@ def main():
     label = first_cst if first_cst == last_cst else "%s~%s" % (first_cst, last_cst)
     header = ("# %s 赛前简报（%s）\n\n"
               "> 数据来源：赛程来自公开接口，概率与伤停修正由本地模型计算；本简报仅做表达整理，不含投注建议。\n\n"
+              "> 全局边界：以下概率均为模型输出，单场结果存在随机性；本批未接入外部概率校准，样本窗不足 8 场的场次置信度已相应下调，低置信场次只宜看方向与比分区间。\n\n"
               % (day, label))
     md = header + body.strip() + "\n\n---\n\n**本场次清单**\n\n"
     for game, _item in payloads:
+        home_label, away_label = display_names(game)
         if game.get("isCup"):
             tag = "｜%s" % CUP_CALIBER.get(game.get("cupId"), {}).get("kind", "杯赛")
         elif not ODDS_ENABLED:
@@ -714,7 +943,7 @@ def main():
         else:
             tag = "｜含市场价" if game.get("odds") else "｜无市场价"
         md += "- %s %s vs %s（北京时间 %s）%s\n" % (
-            game["league"], game["home"], game["away"], game["startCst"], tag)
+            game["league"], home_label, away_label, game["startCst"], tag)
     league_payloads = [(g, i) for g, i in payloads if not g.get("isCup")]
     if league_payloads and ODDS_ENABLED:
         covered = sum(1 for g, _i in league_payloads if g.get("odds"))

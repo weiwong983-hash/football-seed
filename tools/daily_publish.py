@@ -66,7 +66,16 @@ def main():
     today = dt.datetime.now(CST).strftime("%Y-%m-%d")
 
     # 1) 同步仓库，拿到「远端上一版」
-    git(a.repo, "fetch", "-q", "https://x-access-token:%s@github.com/weiwong983-hash/football-seed.git" % tok, "main")
+    remote = "https://x-access-token:%s@github.com/weiwong983-hash/football-seed.git" % tok
+    git(a.repo, "fetch", "-q", remote, "main")
+    # 远端被别人推过就先变基，否则最后 push 必然 non-fast-forward 被拒
+    if git(a.repo, "rev-parse", "HEAD") != git(a.repo, "rev-parse", "FETCH_HEAD"):
+        rb = subprocess.run(["git", "-C", a.repo, "rebase", "-q", "FETCH_HEAD"], capture_output=True, text=True)
+        if rb.returncode != 0:
+            subprocess.run(["git", "-C", a.repo, "rebase", "--abort"], capture_output=True, text=True)
+            log("本地有未推送提交且与远端冲突，变基已回滚，需人工合并（多半是 handoff.md）")
+            return 2
+        log("已变基到远端最新（%s）" % git(a.repo, "rev-parse", "HEAD")[:7])
     head_before = git(a.repo, "rev-parse", "HEAD")
     prev_path = os.path.join(a.repo, ".prev_seed.json")
     open(prev_path, "w", encoding="utf-8").write(git(a.repo, "show", "HEAD:lineup_seed.json"))
@@ -133,12 +142,18 @@ def main():
     git(a.repo, "add", "-A")
     git(a.repo, "-c", "user.name=weiwong983-hash", "-c", "user.email=weiwong983-hash@users.noreply.github.com",
         "commit", "-q", "-m", "seed v%s 质检通过推送（%s）" % (ver, ", ".join(changed[:3])))
-    push = subprocess.run(["git", "-C", a.repo, "push", "-q",
-                           "https://x-access-token:%s@github.com/weiwong983-hash/football-seed.git" % tok, "main"],
-                          capture_output=True, text=True)
+    push = subprocess.run(["git", "-C", a.repo, "push", "-q", remote, "main"], capture_output=True, text=True)
     if push.returncode != 0:
-        log("推送失败：%s" % (push.stderr or push.stdout).strip()[:300])
-        return 2
+        err = (push.stderr or push.stdout).strip()
+        # 一轮自愈：抓完变基再推一次
+        git(a.repo, "fetch", "-q", remote, "main", check=False)
+        rb = subprocess.run(["git", "-C", a.repo, "rebase", "-q", "FETCH_HEAD"], capture_output=True, text=True)
+        if rb.returncode == 0:
+            push = subprocess.run(["git", "-C", a.repo, "push", "-q", remote, "main"], capture_output=True, text=True)
+        if push.returncode != 0:
+            subprocess.run(["git", "-C", a.repo, "rebase", "--abort"], capture_output=True, text=True)
+            log("推送失败：%s" % err[:300])
+            return 2
     log("已推送：%s（commit %s）" % (", ".join(changed), git(a.repo, "rev-parse", "HEAD")[:7]))
     return 0
 

@@ -1,2 +1,4 @@
 tools/cache/
 __pycache__/
+.prev_seed.json
+.qc_run/

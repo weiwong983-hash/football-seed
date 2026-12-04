@@ -109,6 +109,7 @@ def p0_gate(seed, seed_path, cfg):
 # ---------------------------------------------------------------- 名单（R1）
 
 def build_team_map(avail, cache_dir, log):
+    os.makedirs(cache_dir, exist_ok=True)
     """种子没有联赛字段，按 availability 的联赛归属，在对应联赛的 ESPN 队表里定位球队。"""
     path = os.path.join(cache_dir, "team_map.json")
     if os.path.exists(path):

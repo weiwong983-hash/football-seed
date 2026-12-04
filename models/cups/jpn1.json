@@ -1,0 +1,169 @@
+{
+  "version": 4,
+  "trainedAt": "2026-12-04T04:01:28.459Z",
+  "config": {
+    "halfLifeDays": 730,
+    "regularization": 0.03,
+    "iterations": 900,
+    "learningRate": 0.04,
+    "xgWeight": 0,
+    "maxGoals": 10,
+    "marketWeight": 0
+  },
+  "league": {
+    "mu": 0.17831679321155428,
+    "homeAdvantage": 0.15499463080825046,
+    "rho": 0.005000000000000071,
+    "restCoefficient": 0.012510294342863253,
+    "averageRestDays": 7.514869888475836,
+    "averageGoalsPerMatch": 2.6152433425160697,
+    "firstMatchDate": "2024-02-23",
+    "lastMatchDate": "2026-11-29",
+    "matches": 1089,
+    "teams": 26,
+    "xgMatches": 0,
+    "xgCoverage": 0,
+    "xgWeight": 0,
+    "neutralMatches": 0,
+    "marketWeight": 0
+  },
+  "teams": {
+    "Albirex Niigata": {
+      "attack": -0.13524498072131194,
+      "defense": -0.1815758694174366
+    },
+    "Avispa Fukuoka": {
+      "attack": -0.24258109300634265,
+      "defense": 0.04120686496101141
+    },
+    "Cerezo Osaka": {
+      "attack": 0.062120734988996965,
+      "defense": -0.0789979273552546
+    },
+    "Consadole Sapporo": {
+      "attack": -0.05022638074171093,
+      "defense": -0.12182014779144766
+    },
+    "FC Tokyo": {
+      "attack": 0.16294958791711148,
+      "defense": 0.16278593106749709
+    },
+    "Fagiano Okayama": {
+      "attack": -0.06932058478315946,
+      "defense": 0.03451347636230066
+    },
+    "Gamba Osaka": {
+      "attack": 0.0550211668913075,
+      "defense": -0.009511039509271348
+    },
+    "JEF United Ichihara-Chiba": {
+      "attack": -0.08271977654649035,
+      "defense": -0.17424403825503929
+    },
+    "Jubilo Iwata": {
+      "attack": -0.025326840616673202,
+      "defense": -0.14451178996443584
+    },
+    "Kashima Antlers": {
+      "attack": 0.18743478019547674,
+      "defense": 0.20207868440278434
+    },
+    "Kashiwa Reysol": {
+      "attack": 0.155199671209976,
+      "defense": 0.0830232823554121
+    },
+    "Kawasaki Frontale": {
+      "attack": 0.24028342556880405,
+      "defense": -0.11668366729351826
+    },
+    "Kyoto Sanga": {
+      "attack": 0.08430888397856419,
+      "defense": -0.0023424685172461386
+    },
+    "Machida Zelvia": {
+      "attack": 0.1355622228739728,
+      "defense": 0.27622992558969084
+    },
+    "Mito Hollyhock": {
+      "attack": -0.1723147784006384,
+      "defense": -0.16392691063692572
+    },
+    "Nagoya Grampus": {
+      "attack": 0.014688987910522056,
+      "defense": -0.061609338570127875
+    },
+    "Sagan Tosu": {
+      "attack": 0.0003631642979028202,
+      "defense": -0.14388381989827173
+    },
+    "Sanfrecce Hiroshima": {
+      "attack": 0.2376122732582873,
+      "defense": 0.23971842220967063
+    },
+    "Shimizu S-Pulse": {
+      "attack": -0.2029422283413432,
+      "defense": -0.04043891307689418
+    },
+    "Shonan Bellmare": {
+      "attack": -0.054094615566068274,
+      "defense": -0.13722991242830157
+    },
+    "Tokyo Verdy 1969": {
+      "attack": -0.2506151692270546,
+      "defense": 0.016345694210452563
+    },
+    "Urawa Red Diamonds": {
+      "attack": 0.03740804919337328,
+      "defense": 0.03750367123855179
+    },
+    "V-Varen Nagasaki": {
+      "attack": -0.10197142220786544,
+      "defense": -0.049318826782469384
+    },
+    "Vissel Kobe": {
+      "attack": 0.11266620251690972,
+      "defense": 0.23810142119062128
+    },
+    "Yokohama F. Marinos": {
+      "attack": 0.1316837700025243,
+      "defense": 0.003685923041247479
+    },
+    "Yokohama FC": {
+      "attack": -0.2299451083449816,
+      "defense": 0.09090143518933787
+    }
+  },
+  "calibration": null,
+  "marketBlend": {
+    "method": "market-prior-holdout",
+    "status": "insufficient-samples",
+    "weight": 0,
+    "samples": 0,
+    "oddsSource": "pre-match",
+    "validationFrom": "2026-05-22",
+    "validationTo": "2026-11-29"
+  },
+  "xgSelection": {
+    "method": "time-holdout",
+    "samples": 1089,
+    "xgMatches": 0,
+    "xgCoverage": 0,
+    "minimumMatches": 80,
+    "minimumCoverage": 0.2,
+    "status": "insufficient-coverage",
+    "weight": 0,
+    "reason": "xG 覆盖 0.0%，低于自动启用阈值 20%"
+  },
+  "meta": {
+    "leagueId": "jpn1",
+    "leagueName": "日职",
+    "englishName": "J1 League",
+    "country": "日本",
+    "code": "J1",
+    "type": "cup",
+    "source": "local",
+    "dataSha256": null,
+    "dataAsOf": null,
+    "resultCutoff": null
+  }
+}

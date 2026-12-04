@@ -27,6 +27,29 @@ import urllib.parse
 import urllib.request
 
 CST = dt.timezone(dt.timedelta(hours=8))
+LEVEL2ZH = {"high": "高", "medium": "中", "low": "低"}
+_ZH = {}
+
+
+def load_zh():
+    """队名中文表（安卓工程 MatchFetcher.kt 导出），用于校验简报队名是否已中文化。"""
+    global _ZH
+    if _ZH:
+        return _ZH
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "teams_zh.json")
+    data = {}
+    if os.path.exists(path):
+        try:
+            data = json.load(open(path, encoding="utf-8"))
+        except ValueError:
+            data = {}
+    cn = data.get("cn") or {}
+    rev = {}
+    for en, zh in cn.items():
+        rev.setdefault(zh, en)
+    _ZH = {"cn": cn, "rev": rev}
+    return _ZH
+
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/teams/{tid}/roster"
 LEAGUES = {"epl": "eng.1", "laliga": "esp.1", "seriea": "ita.1", "bundesliga": "ger.1", "ligue1": "fra.1"}
 WEAK = {"no eligibility", "fitness", "unknown injury", "called up to national team"}
@@ -666,11 +689,18 @@ def r8_one(brief_path, seed, cfg, rule):
         issues.append({"field": "matches", "actual": "解析不到场次", "expected": "至少 1 场", "cause": "文本抽取错误"})
     today = now_cst()
     known = set(cfg["known_teams"]) | cup_teams(cfg)
+    # 新版骨架（结论前置 + 四句照抄）自描述：只有含「模型结论：」的简报才按新规则校验，
+    # 历史简报保持原口径，避免回溯性报错。
+    strict = ("领先次选" in text and "pt，置信度" in text)
+    rev_zh = load_zh()["rev"]
+    known |= set(rev_zh)  # 中文化后的简报按中文队名比对
     for home, away, league, mm, dd, hhmm in matches:
         for t in (home.strip(), away.strip()):
             seed_teams = {i["team"] for i in seed.get("items") or []}
             if not team_known(t, known) and not team_known(t, seed_teams):
                 issues.append({"team": t, "field": "team", "actual": t, "expected": "可识别队名", "cause": "队名不可识别"})
+            if strict and rev_zh and re.search(r"[A-Za-z]", t) and t not in rev_zh:
+                issues.append({"team": t, "field": "team_zh", "actual": t, "expected": "中文队名", "cause": "队名未中文化"})
         try:
             kd = dt.datetime(today.year, int(mm), int(dd), int(hhmm[:2]), int(hhmm[3:]), tzinfo=CST)
         except ValueError:
@@ -697,6 +727,57 @@ def r8_one(brief_path, seed, cfg, rule):
         if abs(s - 100) > cfg["prob_sum_tol"]:
             issues.append({"field": "prob", "actual": "合计 %.1f%%" % s, "expected": "100%% ±%d" % cfg["prob_sum_tol"],
                            "cause": "文本抽取错误", "team": title[:40]})
+        if not strict:
+            continue
+        # 文案骨架：结论前置 / 首推比分与方向一致 / 领先 pt / 置信级 / 伤停幅度
+        lines = [ln.strip() for ln in blk.splitlines()[1:] if ln.strip()]
+        first = lines[0] if lines else ""
+        vm = re.match(r"^模型结论：(.+?)\s*([\d.]+)%（[^）]*），领先次选(.+?)\s*([\d.]+)pt，置信度(.+?)（分\s*(\d+)）", first)
+        if not vm:
+            issues.append({"field": "skeleton", "actual": first[:40] or "空", "expected": "首句「模型结论：方向 x%（其余两项概率），领先次选 Y npt，置信度 级（分 N）」",
+                           "cause": "文案格式不符", "team": title[:40]})
+            continue
+        fav_label, fav_p, second, margin, level, score = vm.groups()
+        prob_of = {"主胜": vals[0], "平局": vals[1], "客胜": vals[2]}
+        exp_p = prob_of.get(fav_label)
+        if exp_p is None:
+            issues.append({"field": "direction", "actual": fav_label, "expected": "主胜/平局/客胜",
+                           "cause": "文案格式不符", "team": title[:40]})
+        elif abs(float(fav_p) - exp_p) > 0.05:
+            issues.append({"field": "direction", "actual": "%s %.1f%%" % (fav_label, float(fav_p)),
+                           "expected": "与三项概率一致（%.1f%%）" % exp_p,
+                           "cause": "结论与概率不一致", "team": title[:40]})
+        others = sorted([v for k, v in prob_of.items() if k != fav_label], reverse=True)
+        if others and abs(float(margin) - (float(fav_p) - others[0])) > 0.6:
+            issues.append({"field": "margin", "actual": "%.1fpt" % float(margin),
+                           "expected": "%.1fpt" % (float(fav_p) - others[0]),
+                           "cause": "领先差与概率不符", "team": title[:40]})
+        need = "high" if float(score) >= 80 else ("medium" if float(score) >= 60 else "low")
+        if level != LEVEL2ZH[need]:
+            issues.append({"field": "confidence", "actual": "%s（分 %s）" % (level, score),
+                           "expected": "置信级应为「%s」（分 %s）" % (LEVEL2ZH[need], score),
+                           "cause": "置信级与分数不符", "team": title[:40]})
+        sm = re.search(r"首推比分\s*(\d+)-(\d+)（([\d.]+)%）", blk)
+        if not sm:
+            issues.append({"field": "scoreline", "actual": "无首推比分", "expected": "首推比分 H-A（x%）",
+                           "cause": "文案格式不符", "team": title[:40]})
+        else:
+            h, a = int(sm.group(1)), int(sm.group(2))
+            actual_dir = "主胜" if h > a else ("客胜" if a > h else "平局")
+            if actual_dir != fav_label:
+                issues.append({"field": "scoreline", "actual": "%d-%d（%s）" % (h, a, actual_dir),
+                               "expected": "与结论方向一致（%s）" % fav_label,
+                               "cause": "首推比分与方向矛盾", "team": title[:40]})
+        seed_map = {i["team"]: i for i in seed.get("items") or []}
+        for label, field, key in (("进攻", "attack", "attack"), ("防守", "defence", "defence")):
+            for tm, val in re.findall(r"([^\s，。；、]{2,12})\s*" + label + r"\s*([+-][\d.]+)%", blk):
+                it = seed_map.get(rev_zh.get(tm) or "")
+                if not it:
+                    continue
+                exp = (float(it.get(key) or 1.0) - 1) * 100
+                if abs(float(val) - exp) > 0.6:
+                    issues.append({"team": tm, "field": "injury_" + field, "actual": "%+.1f%%" % float(val),
+                                   "expected": "%+.1f%%" % exp, "cause": "伤停幅度与种子不符"})
     for kw in ("示例", "占位", "TODO", "xxx"):
         if kw.lower() in text.lower():
             issues.append({"field": "placeholder", "actual": kw, "expected": "无占位文本", "cause": "模板残留"})

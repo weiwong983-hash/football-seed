@@ -1,0 +1,995 @@
+Div,Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HomeXG,AwayXG,Stage,Leg,Neutral
+SP2,2024-08-17,Deportivo,Real Oviedo,0,1,A,,,regular season,,0
+SP2,2024-08-17,Eibar,Castellón,1,0,H,,,regular season,,0
+SP2,2024-08-17,Racing Ferrol,Málaga,2,2,D,,,regular season,,0
+SP2,2024-08-18,Burgos,FC Cartagena,3,1,H,,,regular season,,0
+SP2,2024-08-18,Elche,Huesca,0,1,A,,,regular season,,0
+SP2,2024-08-18,Racing Santander,Almería,2,2,D,,,regular season,,0
+SP2,2024-08-18,Sporting Gijón,Levante,1,2,A,,,regular season,,0
+SP2,2024-08-19,Eldense,Tenerife,2,1,H,,,regular season,,0
+SP2,2024-08-24,Levante,Cádiz,1,1,D,,,regular season,,0
+SP2,2024-08-24,Málaga,Mirandés,1,1,D,,,regular season,,0
+SP2,2024-08-24,Racing Ferrol,Granada,0,1,A,,,regular season,,0
+SP2,2024-08-24,Sporting Gijón,Eldense,0,0,D,,,regular season,,0
+SP2,2024-08-24,Tenerife,Almería,0,1,A,,,regular season,,0
+SP2,2024-08-25,Albacete,Elche,1,0,H,,,regular season,,0
+SP2,2024-08-25,Castellón,Real Oviedo,0,0,D,,,regular season,,0
+SP2,2024-08-26,Córdoba,Burgos,2,2,D,,,regular season,,0
+SP2,2024-08-26,FC Cartagena,Real Zaragoza,1,2,A,,,regular season,,0
+SP2,2024-08-31,Almería,Sporting Gijón,1,1,D,,,regular season,,0
+SP2,2024-08-31,Cádiz,Tenerife,2,2,D,,,regular season,,0
+SP2,2024-08-31,Málaga,Albacete,2,1,H,,,regular season,,0
+SP2,2024-09-01,Burgos,Castellón,0,2,A,,,regular season,,0
+SP2,2024-09-01,Deportivo,Racing Ferrol,1,0,H,,,regular season,,0
+SP2,2024-09-01,Eldense,FC Cartagena,1,2,A,,,regular season,,0
+SP2,2024-09-01,Mirandés,Real Zaragoza,0,0,D,,,regular season,,0
+SP2,2024-09-02,Eibar,Levante,2,2,D,,,regular season,,0
+SP2,2024-09-02,Elche,Córdoba,3,1,H,,,regular season,,0
+SP2,2024-09-07,Córdoba,Málaga,0,0,D,,,regular season,,0
+SP2,2024-09-07,Granada,Deportivo,1,1,D,,,regular season,,0
+SP2,2024-09-07,Huesca,Burgos,0,1,A,,,regular season,,0
+SP2,2024-09-07,Sporting Gijón,Real Oviedo,3,1,H,,,regular season,,0
+SP2,2024-09-08,Eldense,Almería,1,0,H,,,regular season,,0
+SP2,2024-09-08,FC Cartagena,Levante,0,1,A,,,regular season,,0
+SP2,2024-09-08,Racing Ferrol,Mirandés,0,0,D,,,regular season,,0
+SP2,2024-09-08,Real Zaragoza,Elche,3,0,H,,,regular season,,0
+SP2,2024-09-09,Albacete,Eibar,0,1,A,,,regular season,,0
+SP2,2024-09-09,Castellón,Cádiz,1,3,A,,,regular season,,0
+SP2,2024-09-14,Eibar,Tenerife,1,0,H,,,regular season,,0
+SP2,2024-09-14,Levante,Eldense,3,1,H,,,regular season,,0
+SP2,2024-09-14,Málaga,Huesca,1,0,H,,,regular season,,0
+SP2,2024-09-14,Racing Santander,Sporting Gijón,1,0,H,,,regular season,,0
+SP2,2024-09-15,Burgos,Real Zaragoza,1,0,H,,,regular season,,0
+SP2,2024-09-15,Cádiz,Racing Ferrol,0,0,D,,,regular season,,0
+SP2,2024-09-15,Elche,Granada,2,2,D,,,regular season,,0
+SP2,2024-09-15,Mirandés,Albacete,2,0,H,,,regular season,,0
+SP2,2024-09-15,Real Oviedo,FC Cartagena,1,0,H,,,regular season,,0
+SP2,2024-09-16,Almería,Castellón,2,5,A,,,regular season,,0
+SP2,2024-09-21,Deportivo,Burgos,0,2,A,,,regular season,,0
+SP2,2024-09-21,Eldense,Real Oviedo,1,1,D,,,regular season,,0
+SP2,2024-09-21,Racing Ferrol,Albacete,1,4,A,,,regular season,,0
+SP2,2024-09-21,Real Zaragoza,Levante,2,1,H,,,regular season,,0
+SP2,2024-09-22,Almería,Eibar,2,2,D,,,regular season,,0
+SP2,2024-09-22,Castellón,Racing Santander,0,1,A,,,regular season,,0
+SP2,2024-09-22,Elche,Mirandés,1,0,H,,,regular season,,0
+SP2,2024-09-22,FC Cartagena,Cádiz,1,2,A,,,regular season,,0
+SP2,2024-09-22,Tenerife,Sporting Gijón,1,1,D,,,regular season,,0
+SP2,2024-09-23,Huesca,Córdoba,4,1,H,,,regular season,,0
+SP2,2024-09-28,Cádiz,Eldense,1,2,A,,,regular season,,0
+SP2,2024-09-28,Mirandés,Huesca,1,0,H,,,regular season,,0
+SP2,2024-09-28,Málaga,Elche,0,3,A,,,regular season,,0
+SP2,2024-09-28,Sporting Gijón,Real Zaragoza,1,0,H,,,regular season,,0
+SP2,2024-09-29,Burgos,Granada,2,2,D,,,regular season,,0
+SP2,2024-09-29,Castellón,Tenerife,2,1,H,,,regular season,,0
+SP2,2024-09-29,Córdoba,Racing Ferrol,3,1,H,,,regular season,,0
+SP2,2024-09-29,Levante,Almería,4,2,H,,,regular season,,0
+SP2,2024-09-29,Real Oviedo,Eibar,1,0,H,,,regular season,,0
+SP2,2024-09-30,Racing Santander,FC Cartagena,1,2,A,,,regular season,,0
+SP2,2024-10-05,Almería,Burgos,2,0,H,,,regular season,,0
+SP2,2024-10-05,Eibar,Sporting Gijón,1,3,A,,,regular season,,0
+SP2,2024-10-05,Mirandés,Granada,0,1,A,,,regular season,,0
+SP2,2024-10-05,Racing Ferrol,Elche,1,0,H,,,regular season,,0
+SP2,2024-10-05,Real Zaragoza,Racing Santander,2,3,A,,,regular season,,0
+SP2,2024-10-05,Tenerife,FC Cartagena,2,0,H,,,regular season,,0
+SP2,2024-10-06,Albacete,Córdoba,1,1,D,,,regular season,,0
+SP2,2024-10-06,Deportivo,Málaga,0,0,D,,,regular season,,0
+SP2,2024-10-06,Eldense,Castellón,2,3,A,,,regular season,,0
+SP2,2024-10-06,Levante,Real Oviedo,0,0,D,,,regular season,,0
+SP2,2024-10-12,Cádiz,Málaga,2,2,D,,,regular season,,0
+SP2,2024-10-12,Eibar,Eldense,1,0,H,,,regular season,,0
+SP2,2024-10-12,FC Cartagena,Racing Ferrol,0,1,A,,,regular season,,0
+SP2,2024-10-13,Burgos,Mirandés,0,1,A,,,regular season,,0
+SP2,2024-10-13,Elche,Deportivo,0,0,D,,,regular season,,0
+SP2,2024-10-13,Granada,Córdoba,1,0,H,,,regular season,,0
+SP2,2024-10-13,Huesca,Albacete,2,2,D,,,regular season,,0
+SP2,2024-10-13,Racing Santander,Levante,1,0,H,,,regular season,,0
+SP2,2024-10-13,Real Oviedo,Almería,3,2,H,,,regular season,,0
+SP2,2024-10-14,Sporting Gijón,Castellón,2,1,H,,,regular season,,0
+SP2,2024-10-19,Castellón,Levante,2,0,H,,,regular season,,0
+SP2,2024-10-19,Deportivo,Eldense,1,1,D,,,regular season,,0
+SP2,2024-10-19,Granada,Tenerife,4,0,H,,,regular season,,0
+SP2,2024-10-19,Mirandés,Eibar,1,0,H,,,regular season,,0
+SP2,2024-10-19,Málaga,Real Oviedo,0,0,D,,,regular season,,0
+SP2,2024-10-20,Cádiz,Racing Santander,0,1,A,,,regular season,,0
+SP2,2024-10-20,Elche,Sporting Gijón,2,1,H,,,regular season,,0
+SP2,2024-10-20,Racing Ferrol,Huesca,0,0,D,,,regular season,,0
+SP2,2024-10-20,Real Zaragoza,Almería,1,2,A,,,regular season,,0
+SP2,2024-10-21,Albacete,Burgos,2,0,H,,,regular season,,0
+SP2,2024-10-22,Castellón,Granada,2,3,A,,,regular season,,0
+SP2,2024-10-22,Real Oviedo,Mirandés,4,1,H,,,regular season,,0
+SP2,2024-10-23,Eibar,Cádiz,1,0,H,,,regular season,,0
+SP2,2024-10-23,Eldense,Real Zaragoza,2,3,A,,,regular season,,0
+SP2,2024-10-23,FC Cartagena,Elche,0,0,D,,,regular season,,0
+SP2,2024-10-23,Racing Santander,Córdoba,2,0,H,,,regular season,,0
+SP2,2024-10-26,Cádiz,Real Oviedo,2,0,H,,,regular season,,0
+SP2,2024-10-26,Córdoba,Eldense,2,0,H,,,regular season,,0
+SP2,2024-10-26,Mirandés,FC Cartagena,3,1,H,,,regular season,,0
+SP2,2024-10-26,Real Zaragoza,Castellón,1,2,A,,,regular season,,0
+SP2,2024-10-27,Albacete,Sporting Gijón,3,3,D,,,regular season,,0
+SP2,2024-10-27,Deportivo,Racing Santander,1,2,A,,,regular season,,0
+SP2,2024-10-27,Elche,Burgos,1,0,H,,,regular season,,0
+SP2,2024-10-27,Granada,Levante,1,2,A,,,regular season,,0
+SP2,2024-10-27,Huesca,Almería,2,2,D,,,regular season,,0
+SP2,2024-10-27,Málaga,Eibar,1,0,H,,,regular season,,0
+SP2,2024-10-28,Racing Ferrol,Tenerife,1,1,D,,,regular season,,0
+SP2,2024-11-02,Eibar,Elche,0,2,A,,,regular season,,0
+SP2,2024-11-02,FC Cartagena,Deportivo,1,5,A,,,regular season,,0
+SP2,2024-11-02,Racing Santander,Albacete,1,1,D,,,regular season,,0
+SP2,2024-11-02,Real Zaragoza,Granada,2,1,H,,,regular season,,0
+SP2,2024-11-02,Sporting Gijón,Cádiz,2,0,H,,,regular season,,0
+SP2,2024-11-03,Real Oviedo,Burgos,3,1,H,,,regular season,,0
+SP2,2024-11-03,Tenerife,Mirandés,1,0,H,,,regular season,,0
+SP2,2024-11-09,Granada,Eldense,3,2,H,,,regular season,,0
+SP2,2024-11-09,Huesca,Real Zaragoza,1,1,D,,,regular season,,0
+SP2,2024-11-09,Mirandés,Cádiz,2,2,D,,,regular season,,0
+SP2,2024-11-09,Málaga,FC Cartagena,1,0,H,,,regular season,,0
+SP2,2024-11-10,Albacete,Real Oviedo,2,2,D,,,regular season,,0
+SP2,2024-11-10,Burgos,Sporting Gijón,0,2,A,,,regular season,,0
+SP2,2024-11-10,Córdoba,Castellón,2,2,D,,,regular season,,0
+SP2,2024-11-10,Racing Ferrol,Racing Santander,1,2,A,,,regular season,,0
+SP2,2024-11-11,Deportivo,Eibar,1,0,H,,,regular season,,0
+SP2,2024-11-16,Castellón,Mirandés,1,3,A,,,regular season,,0
+SP2,2024-11-16,Eibar,Racing Ferrol,2,0,H,,,regular season,,0
+SP2,2024-11-16,Eldense,Albacete,2,0,H,,,regular season,,0
+SP2,2024-11-16,Levante,Elche,1,1,D,,,regular season,,0
+SP2,2024-11-16,Racing Santander,Burgos,2,0,H,,,regular season,,0
+SP2,2024-11-16,Sporting Gijón,Granada,1,2,A,,,regular season,,0
+SP2,2024-11-17,Almería,Deportivo,2,1,H,,,regular season,,0
+SP2,2024-11-17,Cádiz,Córdoba,2,0,H,,,regular season,,0
+SP2,2024-11-17,FC Cartagena,Huesca,1,0,H,,,regular season,,0
+SP2,2024-11-17,Real Oviedo,Tenerife,3,1,H,,,regular season,,0
+SP2,2024-11-17,Real Zaragoza,Málaga,0,0,D,,,regular season,,0
+SP2,2024-11-20,Eldense,Huesca,2,1,H,,,regular season,,0
+SP2,2024-11-23,Burgos,Eibar,1,0,H,,,regular season,,0
+SP2,2024-11-23,Córdoba,Real Zaragoza,2,2,D,,,regular season,,0
+SP2,2024-11-23,FC Cartagena,Almería,1,2,A,,,regular season,,0
+SP2,2024-11-23,Granada,Cádiz,0,0,D,,,regular season,,0
+SP2,2024-11-23,Málaga,Racing Santander,0,0,D,,,regular season,,0
+SP2,2024-11-24,Albacete,Tenerife,2,1,H,,,regular season,,0
+SP2,2024-11-24,Deportivo,Sporting Gijón,1,1,D,,,regular season,,0
+SP2,2024-11-24,Elche,Real Oviedo,4,0,H,,,regular season,,0
+SP2,2024-11-24,Huesca,Castellón,1,1,D,,,regular season,,0
+SP2,2024-11-24,Mirandés,Eldense,1,0,H,,,regular season,,0
+SP2,2024-11-26,Almería,Córdoba,4,0,H,,,regular season,,0
+SP2,2024-11-27,Castellón,Racing Ferrol,0,0,D,,,regular season,,0
+SP2,2024-11-27,Levante,Málaga,4,2,H,,,regular season,,0
+SP2,2024-11-30,Almería,Granada,2,1,H,,,regular season,,0
+SP2,2024-11-30,Cádiz,Deportivo,2,4,A,,,regular season,,0
+SP2,2024-11-30,Racing Santander,Mirandés,0,1,A,,,regular season,,0
+SP2,2024-11-30,Real Zaragoza,Albacete,0,1,A,,,regular season,,0
+SP2,2024-11-30,Tenerife,Elche,1,1,D,,,regular season,,0
+SP2,2024-12-01,Castellón,Málaga,2,0,H,,,regular season,,0
+SP2,2024-12-01,Eldense,Racing Ferrol,0,0,D,,,regular season,,0
+SP2,2024-12-01,Levante,Burgos,3,1,H,,,regular season,,0
+SP2,2024-12-01,Sporting Gijón,Córdoba,2,0,H,,,regular season,,0
+SP2,2024-12-02,Eibar,FC Cartagena,1,0,H,,,regular season,,0
+SP2,2024-12-07,Deportivo,Real Zaragoza,1,1,D,,,regular season,,0
+SP2,2024-12-07,Elche,Cádiz,2,1,H,,,regular season,,0
+SP2,2024-12-07,Granada,Racing Santander,3,0,H,,,regular season,,0
+SP2,2024-12-07,Huesca,Eibar,2,1,H,,,regular season,,0
+SP2,2024-12-08,Albacete,Castellón,0,0,D,,,regular season,,0
+SP2,2024-12-08,Burgos,Eldense,1,0,H,,,regular season,,0
+SP2,2024-12-08,Córdoba,Tenerife,3,0,H,,,regular season,,0
+SP2,2024-12-08,Málaga,Almería,1,1,D,,,regular season,,0
+SP2,2024-12-08,Racing Ferrol,Real Oviedo,1,5,A,,,regular season,,0
+SP2,2024-12-09,FC Cartagena,Sporting Gijón,1,0,H,,,regular season,,0
+SP2,2024-12-14,Castellón,FC Cartagena,4,1,H,,,regular season,,0
+SP2,2024-12-14,Cádiz,Albacete,1,0,H,,,regular season,,0
+SP2,2024-12-14,Eibar,Real Zaragoza,2,1,H,,,regular season,,0
+SP2,2024-12-14,Eldense,Elche,0,0,D,,,regular season,,0
+SP2,2024-12-14,Levante,Córdoba,2,2,D,,,regular season,,0
+SP2,2024-12-14,Real Oviedo,Granada,2,0,H,,,regular season,,0
+SP2,2024-12-15,Burgos,Málaga,0,0,D,,,regular season,,0
+SP2,2024-12-15,Racing Santander,Huesca,0,1,A,,,regular season,,0
+SP2,2024-12-15,Sporting Gijón,Racing Ferrol,1,3,A,,,regular season,,0
+SP2,2024-12-17,Albacete,Levante,0,0,D,,,regular season,,0
+SP2,2024-12-17,Córdoba,Eibar,2,1,H,,,regular season,,0
+SP2,2024-12-17,Granada,FC Cartagena,4,1,H,,,regular season,,0
+SP2,2024-12-17,Real Zaragoza,Real Oviedo,2,3,A,,,regular season,,0
+SP2,2024-12-18,Mirandés,Sporting Gijón,1,1,D,,,regular season,,0
+SP2,2024-12-18,Málaga,Eldense,3,0,H,,,regular season,,0
+SP2,2024-12-18,Racing Ferrol,Almería,1,4,A,,,regular season,,0
+SP2,2024-12-21,Eibar,Granada,1,1,D,,,regular season,,0
+SP2,2024-12-21,Real Oviedo,Córdoba,2,3,A,,,regular season,,0
+SP2,2024-12-21,Real Zaragoza,Racing Ferrol,1,0,H,,,regular season,,0
+SP2,2024-12-21,Sporting Gijón,Málaga,1,3,A,,,regular season,,0
+SP2,2024-12-22,Almería,Cádiz,1,1,D,,,regular season,,0
+SP2,2024-12-22,Burgos,Tenerife,1,0,H,,,regular season,,0
+SP2,2024-12-22,Castellón,Elche,0,2,A,,,regular season,,0
+SP2,2024-12-22,Deportivo,Mirandés,0,4,A,,,regular season,,0
+SP2,2024-12-22,Levante,Huesca,1,1,D,,,regular season,,0
+SP2,2024-12-22,Racing Santander,Eldense,2,2,D,,,regular season,,0
+SP2,2025-01-07,Tenerife,Levante,0,3,A,,,regular season,,0
+SP2,2025-01-11,Albacete,Racing Santander,2,2,D,,,regular season,,0
+SP2,2025-01-11,Huesca,Mirandés,1,0,H,,,regular season,,0
+SP2,2025-01-11,Málaga,Deportivo,1,1,D,,,regular season,,0
+SP2,2025-01-11,Racing Ferrol,FC Cartagena,0,0,D,,,regular season,,0
+SP2,2025-01-11,Real Oviedo,Sporting Gijón,1,1,D,,,regular season,,0
+SP2,2025-01-11,Tenerife,Castellón,2,0,H,,,regular season,,0
+SP2,2025-01-12,Cádiz,Levante,0,0,D,,,regular season,,0
+SP2,2025-01-12,Córdoba,Almería,0,3,A,,,regular season,,0
+SP2,2025-01-12,Elche,Real Zaragoza,1,0,H,,,regular season,,0
+SP2,2025-01-13,Eldense,Eibar,1,3,A,,,regular season,,0
+SP2,2025-01-18,Eibar,Albacete,1,1,D,,,regular season,,0
+SP2,2025-01-18,Eldense,Cádiz,1,4,A,,,regular season,,0
+SP2,2025-01-18,Levante,Granada,3,1,H,,,regular season,,0
+SP2,2025-01-18,Sporting Gijón,Elche,1,1,D,,,regular season,,0
+SP2,2025-01-19,Almería,Huesca,0,0,D,,,regular season,,0
+SP2,2025-01-19,Burgos,Deportivo,0,1,A,,,regular season,,0
+SP2,2025-01-19,Castellón,Córdoba,1,2,A,,,regular season,,0
+SP2,2025-01-19,Racing Santander,Racing Ferrol,6,0,H,,,regular season,,0
+SP2,2025-01-19,Real Zaragoza,Tenerife,2,2,D,,,regular season,,0
+SP2,2025-01-20,Mirandés,Málaga,3,2,H,,,regular season,,0
+SP2,2025-01-25,Córdoba,Racing Santander,1,2,A,,,regular season,,0
+SP2,2025-01-25,Deportivo,Levante,1,2,A,,,regular season,,0
+SP2,2025-01-25,Huesca,FC Cartagena,4,0,H,,,regular season,,0
+SP2,2025-01-25,Tenerife,Eldense,0,1,A,,,regular season,,0
+SP2,2025-01-26,Albacete,Almería,2,1,H,,,regular season,,0
+SP2,2025-01-26,Granada,Sporting Gijón,3,1,H,,,regular season,,0
+SP2,2025-01-26,Málaga,Real Zaragoza,1,2,A,,,regular season,,0
+SP2,2025-01-26,Real Oviedo,Castellón,1,0,H,,,regular season,,0
+SP2,2025-01-27,Cádiz,Mirandés,3,1,H,,,regular season,,0
+SP2,2025-01-29,Tenerife,Deportivo,0,0,D,,,regular season,,0
+SP2,2025-02-01,Almería,Real Oviedo,1,1,D,,,regular season,,0
+SP2,2025-02-01,Mirandés,Elche,3,0,H,,,regular season,,0
+SP2,2025-02-01,Racing Santander,Málaga,2,1,H,,,regular season,,0
+SP2,2025-02-01,Sporting Gijón,Burgos,2,0,H,,,regular season,,0
+SP2,2025-02-02,Castellón,Huesca,0,1,A,,,regular season,,0
+SP2,2025-02-02,Eibar,Deportivo,0,1,A,,,regular season,,0
+SP2,2025-02-02,FC Cartagena,Córdoba,0,1,A,,,regular season,,0
+SP2,2025-02-02,Real Zaragoza,Cádiz,0,0,D,,,regular season,,0
+SP2,2025-02-02,Tenerife,Albacete,3,1,H,,,regular season,,0
+SP2,2025-02-03,Levante,Racing Ferrol,0,1,A,,,regular season,,0
+SP2,2025-02-08,Granada,Mirandés,0,0,D,,,regular season,,0
+SP2,2025-02-08,Málaga,Levante,1,1,D,,,regular season,,0
+SP2,2025-02-08,Racing Ferrol,Castellón,1,3,A,,,regular season,,0
+SP2,2025-02-08,Sporting Gijón,Eibar,0,0,D,,,regular season,,0
+SP2,2025-02-09,Burgos,Racing Santander,2,1,H,,,regular season,,0
+SP2,2025-02-09,Cádiz,FC Cartagena,5,2,H,,,regular season,,0
+SP2,2025-02-09,Córdoba,Huesca,1,2,A,,,regular season,,0
+SP2,2025-02-09,Deportivo,Almería,3,1,H,,,regular season,,0
+SP2,2025-02-09,Elche,Tenerife,2,0,H,,,regular season,,0
+SP2,2025-02-10,Real Oviedo,Eldense,0,0,D,,,regular season,,0
+SP2,2025-02-15,Castellón,Eibar,2,0,H,,,regular season,,0
+SP2,2025-02-15,FC Cartagena,Málaga,0,1,A,,,regular season,,0
+SP2,2025-02-15,Racing Santander,Cádiz,2,3,A,,,regular season,,0
+SP2,2025-02-15,Tenerife,Córdoba,2,3,A,,,regular season,,0
+SP2,2025-02-16,Eldense,Deportivo,2,0,H,,,regular season,,0
+SP2,2025-02-16,Huesca,Granada,1,1,D,,,regular season,,0
+SP2,2025-02-16,Levante,Sporting Gijón,0,0,D,,,regular season,,0
+SP2,2025-02-16,Real Oviedo,Albacete,1,0,H,,,regular season,,0
+SP2,2025-02-16,Real Zaragoza,Burgos,0,1,A,,,regular season,,0
+SP2,2025-02-17,Almería,Elche,1,1,D,,,regular season,,0
+SP2,2025-02-22,Burgos,Real Oviedo,1,2,A,,,regular season,,0
+SP2,2025-02-22,Eibar,Racing Santander,2,2,D,,,regular season,,0
+SP2,2025-02-22,Granada,Real Zaragoza,2,2,D,,,regular season,,0
+SP2,2025-02-22,Racing Ferrol,Córdoba,0,1,A,,,regular season,,0
+SP2,2025-02-22,Sporting Gijón,Almería,1,1,D,,,regular season,,0
+SP2,2025-02-23,Albacete,Eldense,0,1,A,,,regular season,,0
+SP2,2025-02-23,Cádiz,Castellón,0,0,D,,,regular season,,0
+SP2,2025-02-23,Deportivo,Huesca,0,0,D,,,regular season,,0
+SP2,2025-02-23,Elche,FC Cartagena,2,1,H,,,regular season,,0
+SP2,2025-02-23,Levante,Mirandés,1,0,H,,,regular season,,0
+SP2,2025-03-01,Almería,Málaga,2,2,D,,,regular season,,0
+SP2,2025-03-01,Castellón,Burgos,2,1,H,,,regular season,,0
+SP2,2025-03-01,Huesca,Racing Ferrol,3,1,H,,,regular season,,0
+SP2,2025-03-01,Real Zaragoza,Sporting Gijón,1,1,D,,,regular season,,0
+SP2,2025-03-02,Albacete,Cádiz,3,0,H,,,regular season,,0
+SP2,2025-03-02,Córdoba,Granada,5,0,H,,,regular season,,0
+SP2,2025-03-02,Eldense,Levante,1,2,A,,,regular season,,0
+SP2,2025-03-02,Racing Santander,Elche,2,0,H,,,regular season,,0
+SP2,2025-03-02,Real Oviedo,Deportivo,1,2,A,,,regular season,,0
+SP2,2025-03-03,Mirandés,Tenerife,2,0,H,,,regular season,,0
+SP2,2025-03-05,Racing Ferrol,Burgos,0,1,A,,,regular season,,0
+SP2,2025-03-08,Elche,Castellón,3,1,H,,,regular season,,0
+SP2,2025-03-08,Mirandés,Real Oviedo,1,0,H,,,regular season,,0
+SP2,2025-03-08,Real Zaragoza,Eldense,2,4,A,,,regular season,,0
+SP2,2025-03-08,Sporting Gijón,Racing Santander,1,1,D,,,regular season,,0
+SP2,2025-03-09,Granada,Racing Ferrol,3,0,H,,,regular season,,0
+SP2,2025-03-09,Levante,FC Cartagena,3,0,H,,,regular season,,0
+SP2,2025-03-09,Málaga,Cádiz,0,2,A,,,regular season,,0
+SP2,2025-03-09,Tenerife,Huesca,2,0,H,,,regular season,,0
+SP2,2025-03-10,Burgos,Albacete,1,0,H,,,regular season,,0
+SP2,2025-03-15,Albacete,Málaga,2,0,H,,,regular season,,0
+SP2,2025-03-15,Almería,Real Zaragoza,4,1,H,,,regular season,,0
+SP2,2025-03-15,Córdoba,Sporting Gijón,1,1,D,,,regular season,,0
+SP2,2025-03-15,FC Cartagena,Burgos,0,1,A,,,regular season,,0
+SP2,2025-03-15,Racing Ferrol,Eibar,0,0,D,,,regular season,,0
+SP2,2025-03-16,Cádiz,Granada,1,0,H,,,regular season,,0
+SP2,2025-03-16,Eldense,Mirandés,2,2,D,,,regular season,,0
+SP2,2025-03-16,Huesca,Levante,1,2,A,,,regular season,,0
+SP2,2025-03-16,Racing Santander,Tenerife,2,1,H,,,regular season,,0
+SP2,2025-03-17,Castellón,Deportivo,2,2,D,,,regular season,,0
+SP2,2025-03-22,Elche,Eldense,2,0,H,,,regular season,,0
+SP2,2025-03-22,Granada,Real Oviedo,1,0,H,,,regular season,,0
+SP2,2025-03-22,Mirandés,Racing Santander,2,1,H,,,regular season,,0
+SP2,2025-03-22,Málaga,Racing Ferrol,2,0,H,,,regular season,,0
+SP2,2025-03-23,Deportivo,FC Cartagena,2,2,D,,,regular season,,0
+SP2,2025-03-23,Eibar,Huesca,2,1,H,,,regular season,,0
+SP2,2025-03-23,Levante,Castellón,3,2,H,,,regular season,,0
+SP2,2025-03-23,Sporting Gijón,Albacete,0,2,A,,,regular season,,0
+SP2,2025-03-23,Tenerife,Cádiz,2,1,H,,,regular season,,0
+SP2,2025-03-24,Real Zaragoza,Córdoba,1,1,D,,,regular season,,0
+SP2,2025-03-29,Almería,Levante,1,0,H,,,regular season,,0
+SP2,2025-03-29,Eldense,Burgos,0,0,D,,,regular season,,0
+SP2,2025-03-29,FC Cartagena,Castellón,2,2,D,,,regular season,,0
+SP2,2025-03-29,Racing Ferrol,Deportivo,0,1,A,,,regular season,,0
+SP2,2025-03-29,Racing Santander,Real Zaragoza,2,0,H,,,regular season,,0
+SP2,2025-03-30,Albacete,Mirandés,3,2,H,,,regular season,,0
+SP2,2025-03-30,Córdoba,Elche,1,2,A,,,regular season,,0
+SP2,2025-03-30,Huesca,Sporting Gijón,3,2,H,,,regular season,,0
+SP2,2025-03-30,Real Oviedo,Málaga,2,1,H,,,regular season,,0
+SP2,2025-03-31,Cádiz,Eibar,0,0,D,,,regular season,,0
+SP2,2025-04-05,Eibar,Real Oviedo,1,1,D,,,regular season,,0
+SP2,2025-04-05,FC Cartagena,Eldense,0,1,A,,,regular season,,0
+SP2,2025-04-05,Granada,Almería,3,1,H,,,regular season,,0
+SP2,2025-04-05,Sporting Gijón,Tenerife,1,3,A,,,regular season,,0
+SP2,2025-04-06,Burgos,Huesca,2,1,H,,,regular season,,0
+SP2,2025-04-06,Deportivo,Cádiz,1,0,H,,,regular season,,0
+SP2,2025-04-06,Levante,Racing Santander,3,1,H,,,regular season,,0
+SP2,2025-04-06,Málaga,Córdoba,0,1,A,,,regular season,,0
+SP2,2025-04-06,Real Zaragoza,Mirandés,1,0,H,,,regular season,,0
+SP2,2025-04-07,Elche,Racing Ferrol,1,0,H,,,regular season,,0
+SP2,2025-04-12,Cádiz,Elche,0,1,A,,,regular season,,0
+SP2,2025-04-12,Real Oviedo,Racing Ferrol,3,0,H,,,regular season,,0
+SP2,2025-04-12,Real Zaragoza,Eibar,2,2,D,,,regular season,,0
+SP2,2025-04-12,Tenerife,Burgos,0,0,D,,,regular season,,0
+SP2,2025-04-13,Albacete,Granada,0,2,A,,,regular season,,0
+SP2,2025-04-13,Almería,FC Cartagena,2,1,H,,,regular season,,0
+SP2,2025-04-13,Eldense,Sporting Gijón,1,2,A,,,regular season,,0
+SP2,2025-04-13,Mirandés,Deportivo,2,2,D,,,regular season,,0
+SP2,2025-04-13,Racing Santander,Castellón,1,1,D,,,regular season,,0
+SP2,2025-04-14,Huesca,Málaga,1,0,H,,,regular season,,0
+SP2,2025-04-19,Burgos,Cádiz,2,2,D,,,regular season,,0
+SP2,2025-04-19,Huesca,Racing Santander,1,3,A,,,regular season,,0
+SP2,2025-04-19,Levante,Real Zaragoza,5,2,H,,,regular season,,0
+SP2,2025-04-19,Racing Ferrol,Eldense,1,0,H,,,regular season,,0
+SP2,2025-04-20,Córdoba,Real Oviedo,0,0,D,,,regular season,,0
+SP2,2025-04-20,Deportivo,Tenerife,0,0,D,,,regular season,,0
+SP2,2025-04-20,Elche,Albacete,2,2,D,,,regular season,,0
+SP2,2025-04-20,FC Cartagena,Granada,2,3,A,,,regular season,,0
+SP2,2025-04-21,Eibar,Málaga,2,2,D,,,regular season,,0
+SP2,2025-04-26,Albacete,FC Cartagena,3,1,H,,,regular season,,0
+SP2,2025-04-26,Eldense,Córdoba,1,1,D,,,regular season,,0
+SP2,2025-04-26,Granada,Elche,1,1,D,,,regular season,,0
+SP2,2025-04-26,Mirandés,Burgos,2,1,H,,,regular season,,0
+SP2,2025-04-26,Real Oviedo,Levante,1,0,H,,,regular season,,0
+SP2,2025-04-27,Málaga,Castellón,1,0,H,,,regular season,,0
+SP2,2025-04-27,Racing Santander,Deportivo,2,1,H,,,regular season,,0
+SP2,2025-04-27,Real Zaragoza,Huesca,1,1,D,,,regular season,,0
+SP2,2025-04-27,Tenerife,Eibar,1,1,D,,,regular season,,0
+SP2,2025-04-29,Almería,Racing Ferrol,2,1,H,,,regular season,,0
+SP2,2025-05-03,Burgos,Elche,0,1,A,,,regular season,,0
+SP2,2025-05-03,Eibar,Mirandés,0,1,A,,,regular season,,0
+SP2,2025-05-03,Huesca,Real Oviedo,1,2,A,,,regular season,,0
+SP2,2025-05-03,Málaga,Granada,1,0,H,,,regular season,,0
+SP2,2025-05-04,Almería,Eldense,5,0,H,,,regular season,,0
+SP2,2025-05-04,Deportivo,Albacete,5,1,H,,,regular season,,0
+SP2,2025-05-04,FC Cartagena,Racing Santander,1,0,H,,,regular season,,0
+SP2,2025-05-04,Levante,Tenerife,1,1,D,,,regular season,,0
+SP2,2025-05-04,Racing Ferrol,Real Zaragoza,1,2,A,,,regular season,,0
+SP2,2025-05-05,Castellón,Sporting Gijón,4,3,H,,,regular season,,0
+SP2,2025-05-10,Burgos,Córdoba,3,2,H,,,regular season,,0
+SP2,2025-05-10,Elche,Levante,1,3,A,,,regular season,,0
+SP2,2025-05-10,Mirandés,Castellón,3,2,H,,,regular season,,0
+SP2,2025-05-10,Real Zaragoza,FC Cartagena,3,2,H,,,regular season,,0
+SP2,2025-05-10,Sporting Gijón,Deportivo,2,1,H,,,regular season,,0
+SP2,2025-05-11,Albacete,Huesca,3,2,H,,,regular season,,0
+SP2,2025-05-11,Eldense,Málaga,1,0,H,,,regular season,,0
+SP2,2025-05-11,Racing Santander,Real Oviedo,1,1,D,,,regular season,,0
+SP2,2025-05-11,Tenerife,Racing Ferrol,0,0,D,,,regular season,,0
+SP2,2025-05-12,Granada,Eibar,0,2,A,,,regular season,,0
+SP2,2025-05-17,Deportivo,Granada,2,3,A,,,regular season,,0
+SP2,2025-05-17,Eibar,Burgos,1,0,H,,,regular season,,0
+SP2,2025-05-17,FC Cartagena,Tenerife,1,0,H,,,regular season,,0
+SP2,2025-05-17,Huesca,Elche,2,1,H,,,regular season,,0
+SP2,2025-05-17,Málaga,Sporting Gijón,2,1,H,,,regular season,,0
+SP2,2025-05-18,Almería,Racing Santander,2,0,H,,,regular season,,0
+SP2,2025-05-18,Castellón,Eldense,1,1,D,,,regular season,,0
+SP2,2025-05-18,Racing Ferrol,Cádiz,1,0,H,,,regular season,,0
+SP2,2025-05-18,Real Oviedo,Real Zaragoza,1,0,H,,,regular season,,0
+SP2,2025-05-19,Córdoba,Mirandés,1,2,A,,,regular season,,0
+SP2,2025-05-24,Albacete,Racing Ferrol,2,0,H,,,regular season,,0
+SP2,2025-05-25,Burgos,Levante,2,3,A,,,regular season,,0
+SP2,2025-05-25,Cádiz,Huesca,4,0,H,,,regular season,,0
+SP2,2025-05-25,Eibar,Córdoba,4,1,H,,,regular season,,0
+SP2,2025-05-25,Elche,Málaga,2,0,H,,,regular season,,0
+SP2,2025-05-25,Eldense,Racing Santander,3,3,D,,,regular season,,0
+SP2,2025-05-25,Granada,Castellón,2,1,H,,,regular season,,0
+SP2,2025-05-25,Mirandés,Almería,0,0,D,,,regular season,,0
+SP2,2025-05-25,Real Zaragoza,Deportivo,1,0,H,,,regular season,,0
+SP2,2025-05-25,Sporting Gijón,FC Cartagena,3,2,H,,,regular season,,0
+SP2,2025-05-25,Tenerife,Real Oviedo,0,1,A,,,regular season,,0
+SP2,2025-05-31,Málaga,Burgos,2,2,D,,,regular season,,0
+SP2,2025-05-31,Racing Ferrol,Sporting Gijón,0,2,A,,,regular season,,0
+SP2,2025-06-01,Almería,Tenerife,2,0,H,,,regular season,,0
+SP2,2025-06-01,Córdoba,Albacete,1,1,D,,,regular season,,0
+SP2,2025-06-01,Deportivo,Elche,0,4,A,,,regular season,,0
+SP2,2025-06-01,FC Cartagena,Mirandés,1,3,A,,,regular season,,0
+SP2,2025-06-01,Huesca,Eldense,3,2,H,,,regular season,,0
+SP2,2025-06-01,Levante,Eibar,1,0,H,,,regular season,,0
+SP2,2025-06-01,Racing Santander,Granada,2,1,H,,,regular season,,0
+SP2,2025-06-01,Real Oviedo,Cádiz,2,1,H,,,regular season,,0
+SP2,2025-06-07,Almería,Real Oviedo,1,2,A,,,promotion semifinals,,1
+SP2,2025-06-08,Racing Santander,Mirandés,3,3,D,,,promotion semifinals,,1
+SP2,2025-06-11,Real Oviedo,Almería,1,1,D,,,promotion semifinals,,1
+SP2,2025-06-15,Mirandés,Real Oviedo,1,0,H,,,promotion finals,,1
+SP2,2025-06-21,Real Oviedo,Mirandés,3,1,H,,,promotion finals,,1
+SP2,2025-08-16,Granada,Deportivo,1,3,A,,,regular season,,0
+SP2,2025-08-16,Málaga,Eibar,1,1,D,,,regular season,,0
+SP2,2025-08-16,Racing Santander,Castellón,3,1,H,,,regular season,,0
+SP2,2025-08-17,Cádiz,Mirandés,1,0,H,,,regular season,,0
+SP2,2025-08-17,Huesca,Leganés,1,1,D,,,regular season,,0
+SP2,2025-08-17,Las Palmas,FC Andorra,1,1,D,,,regular season,,0
+SP2,2025-08-17,Real Sociedad II,Real Zaragoza,1,0,H,,,regular season,,0
+SP2,2025-08-18,Almería,Albacete,4,4,D,,,regular season,,0
+SP2,2025-08-18,Sporting Gijón,Córdoba,2,1,H,,,regular season,,0
+SP2,2025-08-23,Ceuta,Sporting Gijón,0,1,A,,,regular season,,0
+SP2,2025-08-23,Mirandés,Huesca,0,1,A,,,regular season,,0
+SP2,2025-08-23,Real Zaragoza,FC Andorra,1,3,A,,,regular season,,0
+SP2,2025-08-24,Cultural Leonesa,Almería,0,1,A,,,regular season,,0
+SP2,2025-08-24,Deportivo,Burgos,0,0,D,,,regular season,,0
+SP2,2025-08-24,Málaga,Real Sociedad II,1,0,H,,,regular season,,0
+SP2,2025-08-25,Albacete,Racing Santander,2,3,A,,,regular season,,0
+SP2,2025-08-25,Córdoba,Las Palmas,1,3,A,,,regular season,,0
+SP2,2025-08-30,Castellón,Real Zaragoza,1,1,D,,,regular season,,0
+SP2,2025-08-30,Racing Santander,Ceuta,4,1,H,,,regular season,,0
+SP2,2025-08-30,Real Valladolid,Córdoba,0,0,D,,,regular season,,0
+SP2,2025-08-31,Cádiz,Albacete,2,1,H,,,regular season,,0
+SP2,2025-08-31,FC Andorra,Burgos,2,1,H,,,regular season,,0
+SP2,2025-08-31,Granada,Mirandés,1,2,A,,,regular season,,0
+SP2,2025-08-31,Las Palmas,Málaga,0,1,A,,,regular season,,0
+SP2,2025-09-01,Huesca,Eibar,2,1,H,,,regular season,,0
+SP2,2025-09-01,Leganés,Deportivo,2,2,D,,,regular season,,0
+SP2,2025-09-06,Deportivo,Sporting Gijón,1,0,H,,,regular season,,0
+SP2,2025-09-06,Málaga,Granada,2,2,D,,,regular season,,0
+SP2,2025-09-06,Real Zaragoza,Real Valladolid,1,1,D,,,regular season,,0
+SP2,2025-09-07,Almería,Racing Santander,2,3,A,,,regular season,,0
+SP2,2025-09-07,Burgos,Las Palmas,0,0,D,,,regular season,,0
+SP2,2025-09-07,Ceuta,Huesca,2,1,H,,,regular season,,0
+SP2,2025-09-07,Cultural Leonesa,Leganés,0,0,D,,,regular season,,0
+SP2,2025-09-07,Real Sociedad II,Cádiz,3,3,D,,,regular season,,0
+SP2,2025-09-08,Eibar,FC Andorra,2,0,H,,,regular season,,0
+SP2,2025-09-13,Cádiz,Eibar,1,0,H,,,regular season,,0
+SP2,2025-09-13,Huesca,Málaga,1,0,H,,,regular season,,0
+SP2,2025-09-13,Mirandés,Deportivo,1,5,A,,,regular season,,0
+SP2,2025-09-13,Real Valladolid,Almería,3,1,H,,,regular season,,0
+SP2,2025-09-14,Castellón,Ceuta,3,3,D,,,regular season,,0
+SP2,2025-09-14,FC Andorra,Córdoba,3,1,H,,,regular season,,0
+SP2,2025-09-14,Granada,Leganés,0,2,A,,,regular season,,0
+SP2,2025-09-14,Racing Santander,Cultural Leonesa,2,4,A,,,regular season,,0
+SP2,2025-09-14,Sporting Gijón,Burgos,2,3,A,,,regular season,,0
+SP2,2025-09-15,Real Zaragoza,Albacete,0,0,D,,,regular season,,0
+SP2,2025-09-20,Almería,Sporting Gijón,2,1,H,,,regular season,,0
+SP2,2025-09-20,Cultural Leonesa,Castellón,1,3,A,,,regular season,,0
+SP2,2025-09-20,FC Andorra,Mirandés,1,1,D,,,regular season,,0
+SP2,2025-09-20,Leganés,Las Palmas,0,1,A,,,regular season,,0
+SP2,2025-09-21,Albacete,Real Valladolid,2,0,H,,,regular season,,0
+SP2,2025-09-21,Ceuta,Real Zaragoza,1,0,H,,,regular season,,0
+SP2,2025-09-21,Córdoba,Racing Santander,2,2,D,,,regular season,,0
+SP2,2025-09-21,Eibar,Real Sociedad II,2,1,H,,,regular season,,0
+SP2,2025-09-21,Málaga,Cádiz,0,1,A,,,regular season,,0
+SP2,2025-09-22,Burgos,Granada,1,1,D,,,regular season,,0
+SP2,2025-09-27,Eibar,Deportivo,1,1,D,,,regular season,,0
+SP2,2025-09-27,Las Palmas,Almería,0,1,A,,,regular season,,0
+SP2,2025-09-27,Racing Santander,FC Andorra,1,2,A,,,regular season,,0
+SP2,2025-09-28,Burgos,Málaga,2,1,H,,,regular season,,0
+SP2,2025-09-28,Cádiz,Ceuta,0,0,D,,,regular season,,0
+SP2,2025-09-28,Huesca,Granada,0,1,A,,,regular season,,0
+SP2,2025-09-28,Real Sociedad II,Córdoba,1,1,D,,,regular season,,0
+SP2,2025-09-28,Real Valladolid,Cultural Leonesa,0,1,A,,,regular season,,0
+SP2,2025-09-28,Sporting Gijón,Albacete,3,4,A,,,regular season,,0
+SP2,2025-09-29,Leganés,Castellón,0,1,A,,,regular season,,0
+SP2,2025-10-04,Deportivo,Almería,1,1,D,,,regular season,,0
+SP2,2025-10-04,FC Andorra,Leganés,1,2,A,,,regular season,,0
+SP2,2025-10-04,Granada,Real Sociedad II,5,2,H,,,regular season,,0
+SP2,2025-10-04,Huesca,Burgos,2,1,H,,,regular season,,0
+SP2,2025-10-05,Castellón,Sporting Gijón,3,1,H,,,regular season,,0
+SP2,2025-10-05,Las Palmas,Cádiz,1,0,H,,,regular season,,0
+SP2,2025-10-05,Racing Santander,Málaga,3,0,H,,,regular season,,0
+SP2,2025-10-05,Real Valladolid,Mirandés,1,1,D,,,regular season,,0
+SP2,2025-10-05,Real Zaragoza,Córdoba,0,1,A,,,regular season,,0
+SP2,2025-10-06,Cultural Leonesa,Albacete,0,0,D,,,regular season,,0
+SP2,2025-10-11,Almería,Real Zaragoza,4,2,H,,,regular season,,0
+SP2,2025-10-11,Mirandés,Leganés,0,0,D,,,regular season,,0
+SP2,2025-10-11,Real Sociedad II,FC Andorra,3,0,H,,,regular season,,0
+SP2,2025-10-12,Albacete,Ceuta,0,0,D,,,regular season,,0
+SP2,2025-10-12,Burgos,Real Valladolid,0,1,A,,,regular season,,0
+SP2,2025-10-12,Cádiz,Huesca,1,0,H,,,regular season,,0
+SP2,2025-10-12,Eibar,Castellón,0,0,D,,,regular season,,0
+SP2,2025-10-12,Málaga,Deportivo,3,0,H,,,regular season,,0
+SP2,2025-10-12,Sporting Gijón,Racing Santander,2,1,H,,,regular season,,0
+SP2,2025-10-13,Córdoba,Cultural Leonesa,1,0,H,,,regular season,,0
+SP2,2025-10-18,Ceuta,Mirandés,2,0,H,,,regular season,,0
+SP2,2025-10-18,Real Zaragoza,Cultural Leonesa,0,5,A,,,regular season,,0
+SP2,2025-10-19,Castellón,Albacete,0,1,A,,,regular season,,0
+SP2,2025-10-19,Córdoba,Almería,1,1,D,,,regular season,,0
+SP2,2025-10-19,Las Palmas,Eibar,3,1,H,,,regular season,,0
+SP2,2025-10-19,Leganés,Málaga,2,0,H,,,regular season,,0
+SP2,2025-10-19,Racing Santander,Deportivo,2,1,H,,,regular season,,0
+SP2,2025-10-19,Real Valladolid,Sporting Gijón,2,3,A,,,regular season,,0
+SP2,2025-10-20,Cádiz,Burgos,1,3,A,,,regular season,,0
+SP2,2025-10-25,Albacete,Córdoba,1,3,A,,,regular season,,0
+SP2,2025-10-25,Burgos,Real Sociedad II,1,0,H,,,regular season,,0
+SP2,2025-10-25,Cultural Leonesa,Ceuta,0,1,A,,,regular season,,0
+SP2,2025-10-25,Eibar,Leganés,0,0,D,,,regular season,,0
+SP2,2025-10-25,Granada,Cádiz,0,0,D,,,regular season,,0
+SP2,2025-10-25,Mirandés,Racing Santander,1,3,A,,,regular season,,0
+SP2,2025-10-26,Almería,Castellón,1,0,H,,,regular season,,0
+SP2,2025-10-26,Deportivo,Real Valladolid,1,1,D,,,regular season,,0
+SP2,2025-10-26,Málaga,FC Andorra,4,1,H,,,regular season,,0
+SP2,2025-10-26,Sporting Gijón,Real Zaragoza,1,0,H,,,regular season,,0
+SP2,2025-11-01,Albacete,Huesca,2,1,H,,,regular season,,0
+SP2,2025-11-01,Almería,Eibar,3,1,H,,,regular season,,0
+SP2,2025-11-01,Cultural Leonesa,Mirandés,3,2,H,,,regular season,,0
+SP2,2025-11-01,Leganés,Burgos,1,2,A,,,regular season,,0
+SP2,2025-11-02,Castellón,Málaga,2,1,H,,,regular season,,0
+SP2,2025-11-02,Córdoba,Ceuta,2,0,H,,,regular season,,0
+SP2,2025-11-02,FC Andorra,Cádiz,0,0,D,,,regular season,,0
+SP2,2025-11-02,Real Zaragoza,Deportivo,0,2,A,,,regular season,,0
+SP2,2025-11-02,Sporting Gijón,Las Palmas,0,0,D,,,regular season,,0
+SP2,2025-11-03,Real Valladolid,Granada,2,1,H,,,regular season,,0
+SP2,2025-11-05,Real Sociedad II,Huesca,2,0,H,,,regular season,,0
+SP2,2025-11-08,Deportivo,Cultural Leonesa,3,0,H,,,regular season,,0
+SP2,2025-11-08,Eibar,Albacete,3,2,H,,,regular season,,0
+SP2,2025-11-08,Huesca,FC Andorra,2,2,D,,,regular season,,0
+SP2,2025-11-08,Málaga,Córdoba,2,2,D,,,regular season,,0
+SP2,2025-11-08,Real Sociedad II,Leganés,2,1,H,,,regular season,,0
+SP2,2025-11-09,Cádiz,Real Valladolid,0,0,D,,,regular season,,0
+SP2,2025-11-09,Granada,Real Zaragoza,3,1,H,,,regular season,,0
+SP2,2025-11-09,Las Palmas,Racing Santander,3,1,H,,,regular season,,0
+SP2,2025-11-10,Burgos,Castellón,0,0,D,,,regular season,,0
+SP2,2025-11-15,Albacete,FC Andorra,1,0,H,,,regular season,,0
+SP2,2025-11-15,Castellón,Real Sociedad II,5,4,H,,,regular season,,0
+SP2,2025-11-15,Racing Santander,Granada,2,2,D,,,regular season,,0
+SP2,2025-11-16,Almería,Cádiz,3,0,H,,,regular season,,0
+SP2,2025-11-16,Ceuta,Leganés,1,2,A,,,regular season,,0
+SP2,2025-11-16,Córdoba,Deportivo,1,3,A,,,regular season,,0
+SP2,2025-11-16,Mirandés,Burgos,0,2,A,,,regular season,,0
+SP2,2025-11-16,Real Zaragoza,Huesca,1,0,H,,,regular season,,0
+SP2,2025-11-16,Sporting Gijón,Eibar,1,1,D,,,regular season,,0
+SP2,2025-11-17,Cultural Leonesa,Málaga,1,0,H,,,regular season,,0
+SP2,2025-11-22,Eibar,Real Zaragoza,1,2,A,,,regular season,,0
+SP2,2025-11-22,FC Andorra,Castellón,1,3,A,,,regular season,,0
+SP2,2025-11-22,Granada,Córdoba,1,1,D,,,regular season,,0
+SP2,2025-11-22,Leganés,Almería,0,3,A,,,regular season,,0
+SP2,2025-11-23,Burgos,Racing Santander,0,2,A,,,regular season,,0
+SP2,2025-11-23,Cádiz,Cultural Leonesa,1,2,A,,,regular season,,0
+SP2,2025-11-23,Deportivo,Ceuta,2,1,H,,,regular season,,0
+SP2,2025-11-23,Huesca,Sporting Gijón,2,0,H,,,regular season,,0
+SP2,2025-11-23,Málaga,Mirandés,3,2,H,,,regular season,,0
+SP2,2025-11-24,Real Sociedad II,Real Valladolid,1,0,H,,,regular season,,0
+SP2,2025-11-26,Ceuta,Almería,3,2,H,,,regular season,,0
+SP2,2025-11-29,Albacete,Deportivo,0,2,A,,,regular season,,0
+SP2,2025-11-29,Almería,Huesca,0,0,D,,,regular season,,0
+SP2,2025-11-29,Ceuta,Burgos,1,0,H,,,regular season,,0
+SP2,2025-11-29,Cultural Leonesa,Granada,0,1,A,,,regular season,,0
+SP2,2025-11-29,Real Valladolid,Málaga,1,1,D,,,regular season,,0
+SP2,2025-11-30,Castellón,Las Palmas,1,0,H,,,regular season,,0
+SP2,2025-11-30,Córdoba,Cádiz,1,2,A,,,regular season,,0
+SP2,2025-11-30,Mirandés,Real Sociedad II,1,0,H,,,regular season,,0
+SP2,2025-11-30,Racing Santander,Eibar,4,0,H,,,regular season,,0
+SP2,2025-11-30,Real Zaragoza,Leganés,3,2,H,,,regular season,,0
+SP2,2025-12-06,FC Andorra,Almería,1,2,A,,,regular season,,0
+SP2,2025-12-06,Huesca,Real Valladolid,1,4,A,,,regular season,,0
+SP2,2025-12-06,Real Sociedad II,Sporting Gijón,0,1,A,,,regular season,,0
+SP2,2025-12-07,Cádiz,Racing Santander,2,3,A,,,regular season,,0
+SP2,2025-12-07,Deportivo,Castellón,1,3,A,,,regular season,,0
+SP2,2025-12-07,Eibar,Cultural Leonesa,1,2,A,,,regular season,,0
+SP2,2025-12-07,Granada,Ceuta,1,1,D,,,regular season,,0
+SP2,2025-12-07,Leganés,Córdoba,0,0,D,,,regular season,,0
+SP2,2025-12-08,Burgos,Albacete,0,1,A,,,regular season,,0
+SP2,2025-12-08,Las Palmas,Mirandés,0,0,D,,,regular season,,0
+SP2,2025-12-08,Málaga,Real Zaragoza,1,1,D,,,regular season,,0
+SP2,2025-12-13,Córdoba,Eibar,0,0,D,,,regular season,,0
+SP2,2025-12-13,Deportivo,Real Sociedad II,0,3,A,,,regular season,,0
+SP2,2025-12-13,Racing Santander,Leganés,1,1,D,,,regular season,,0
+SP2,2025-12-13,Real Valladolid,FC Andorra,0,1,A,,,regular season,,0
+SP2,2025-12-13,Real Zaragoza,Cádiz,1,2,A,,,regular season,,0
+SP2,2025-12-13,Sporting Gijón,Granada,1,0,H,,,regular season,,0
+SP2,2025-12-14,Albacete,Málaga,1,3,A,,,regular season,,0
+SP2,2025-12-14,Almería,Burgos,1,2,A,,,regular season,,0
+SP2,2025-12-14,Ceuta,Las Palmas,1,1,D,,,regular season,,0
+SP2,2025-12-15,Castellón,Mirandés,3,1,H,,,regular season,,0
+SP2,2025-12-20,FC Andorra,Deportivo,1,0,H,,,regular season,,0
+SP2,2025-12-20,Huesca,Racing Santander,1,1,D,,,regular season,,0
+SP2,2025-12-20,Las Palmas,Cultural Leonesa,4,0,H,,,regular season,,0
+SP2,2025-12-20,Leganés,Sporting Gijón,0,1,A,,,regular season,,0
+SP2,2025-12-21,Burgos,Real Zaragoza,1,1,D,,,regular season,,0
+SP2,2025-12-21,Cádiz,Castellón,2,0,H,,,regular season,,0
+SP2,2025-12-21,Granada,Albacete,1,1,D,,,regular season,,0
+SP2,2025-12-21,Mirandés,Córdoba,1,2,A,,,regular season,,0
+SP2,2025-12-21,Málaga,Almería,2,1,H,,,regular season,,0
+SP2,2025-12-21,Real Sociedad II,Ceuta,1,3,A,,,regular season,,0
+SP2,2026-01-03,Almería,Granada,3,2,H,,,regular season,,0
+SP2,2026-01-03,Castellón,Huesca,4,1,H,,,regular season,,0
+SP2,2026-01-03,Cultural Leonesa,Real Sociedad II,1,1,D,,,regular season,,0
+SP2,2026-01-03,Córdoba,Burgos,2,0,H,,,regular season,,0
+SP2,2026-01-03,Real Valladolid,Racing Santander,1,1,D,,,regular season,,0
+SP2,2026-01-04,Albacete,Leganés,1,3,A,,,regular season,,0
+SP2,2026-01-04,Ceuta,FC Andorra,2,1,H,,,regular season,,0
+SP2,2026-01-04,Deportivo,Cádiz,2,2,D,,,regular season,,0
+SP2,2026-01-04,Real Zaragoza,Las Palmas,1,2,A,,,regular season,,0
+SP2,2026-01-04,Sporting Gijón,Málaga,1,3,A,,,regular season,,0
+SP2,2026-01-10,Burgos,Eibar,1,0,H,,,regular season,,0
+SP2,2026-01-10,FC Andorra,Cultural Leonesa,1,1,D,,,regular season,,0
+SP2,2026-01-10,Las Palmas,Deportivo,1,1,D,,,regular season,,0
+SP2,2026-01-10,Mirandés,Almería,2,2,D,,,regular season,,0
+SP2,2026-01-10,Racing Santander,Real Zaragoza,2,3,A,,,regular season,,0
+SP2,2026-01-10,Real Sociedad II,Albacete,0,0,D,,,regular season,,0
+SP2,2026-01-11,Granada,Castellón,0,0,D,,,regular season,,0
+SP2,2026-01-11,Leganés,Real Valladolid,3,0,H,,,regular season,,0
+SP2,2026-01-11,Málaga,Ceuta,2,1,H,,,regular season,,0
+SP2,2026-01-12,Huesca,Córdoba,1,2,A,,,regular season,,0
+SP2,2026-01-17,Almería,Deportivo,1,2,A,,,regular season,,0
+SP2,2026-01-17,Ceuta,Real Valladolid,0,3,A,,,regular season,,0
+SP2,2026-01-17,Cultural Leonesa,Sporting Gijón,2,4,A,,,regular season,,0
+SP2,2026-01-17,Real Zaragoza,Real Sociedad II,1,1,D,,,regular season,,0
+SP2,2026-01-18,Albacete,Cádiz,1,0,H,,,regular season,,0
+SP2,2026-01-18,Burgos,Huesca,1,0,H,,,regular season,,0
+SP2,2026-01-18,Córdoba,Málaga,0,1,A,,,regular season,,0
+SP2,2026-01-18,Mirandés,FC Andorra,1,2,A,,,regular season,,0
+SP2,2026-01-18,Racing Santander,Las Palmas,4,1,H,,,regular season,,0
+SP2,2026-01-19,Granada,Eibar,0,0,D,,,regular season,,0
+SP2,2026-01-24,Cádiz,Granada,1,2,A,,,regular season,,0
+SP2,2026-01-24,Las Palmas,Córdoba,1,2,A,,,regular season,,0
+SP2,2026-01-24,Leganés,Real Sociedad II,2,0,H,,,regular season,,0
+SP2,2026-01-24,Real Valladolid,Albacete,0,1,A,,,regular season,,0
+SP2,2026-01-24,Sporting Gijón,Mirandés,3,0,H,,,regular season,,0
+SP2,2026-01-25,Deportivo,Racing Santander,0,1,A,,,regular season,,0
+SP2,2026-01-25,Eibar,Almería,1,0,H,,,regular season,,0
+SP2,2026-01-25,FC Andorra,Huesca,1,1,D,,,regular season,,0
+SP2,2026-01-25,Real Zaragoza,Castellón,0,0,D,,,regular season,,0
+SP2,2026-01-26,Ceuta,Cultural Leonesa,3,1,H,,,regular season,,0
+SP2,2026-01-31,Albacete,Real Zaragoza,2,0,H,,,regular season,,0
+SP2,2026-01-31,Burgos,Leganés,2,1,H,,,regular season,,0
+SP2,2026-01-31,Cultural Leonesa,Deportivo,0,1,A,,,regular season,,0
+SP2,2026-01-31,Córdoba,Real Valladolid,3,1,H,,,regular season,,0
+SP2,2026-02-01,Almería,Ceuta,4,2,H,,,regular season,,0
+SP2,2026-02-01,Castellón,FC Andorra,2,0,H,,,regular season,,0
+SP2,2026-02-01,Eibar,Sporting Gijón,1,0,H,,,regular season,,0
+SP2,2026-02-01,Granada,Racing Santander,1,0,H,,,regular season,,0
+SP2,2026-02-01,Huesca,Cádiz,1,0,H,,,regular season,,0
+SP2,2026-02-02,Mirandés,Málaga,2,1,H,,,regular season,,0
+SP2,2026-02-07,FC Andorra,Real Sociedad II,1,2,A,,,regular season,,0
+SP2,2026-02-07,Las Palmas,Burgos,0,0,D,,,regular season,,0
+SP2,2026-02-07,Real Zaragoza,Eibar,1,1,D,,,regular season,,0
+SP2,2026-02-08,Cádiz,Almería,1,2,A,,,regular season,,0
+SP2,2026-02-08,Deportivo,Albacete,2,1,H,,,regular season,,0
+SP2,2026-02-08,Málaga,Cultural Leonesa,2,1,H,,,regular season,,0
+SP2,2026-02-08,Real Valladolid,Castellón,0,4,A,,,regular season,,0
+SP2,2026-02-08,Sporting Gijón,Huesca,2,1,H,,,regular season,,0
+SP2,2026-02-09,Racing Santander,Mirandés,1,0,H,,,regular season,,0
+SP2,2026-02-14,Burgos,Cádiz,1,1,D,,,regular season,,0
+SP2,2026-02-14,Cultural Leonesa,Real Zaragoza,0,0,D,,,regular season,,0
+SP2,2026-02-14,Córdoba,Leganés,2,1,H,,,regular season,,0
+SP2,2026-02-14,Granada,Real Valladolid,5,1,H,,,regular season,,0
+SP2,2026-02-15,Albacete,Sporting Gijón,1,1,D,,,regular season,,0
+SP2,2026-02-15,Castellón,Deportivo,2,0,H,,,regular season,,0
+SP2,2026-02-15,Eibar,Racing Santander,2,1,H,,,regular season,,0
+SP2,2026-02-15,Huesca,Ceuta,2,0,H,,,regular season,,0
+SP2,2026-02-15,Mirandés,Las Palmas,1,1,D,,,regular season,,0
+SP2,2026-02-16,Real Sociedad II,Málaga,2,1,H,,,regular season,,0
+SP2,2026-02-21,Almería,Córdoba,2,1,H,,,regular season,,0
+SP2,2026-02-21,Deportivo,Eibar,1,0,H,,,regular season,,0
+SP2,2026-02-21,Huesca,Mirandés,1,2,A,,,regular season,,0
+SP2,2026-02-21,Las Palmas,Castellón,1,1,D,,,regular season,,0
+SP2,2026-02-21,Leganés,Cultural Leonesa,1,1,D,,,regular season,,0
+SP2,2026-02-22,FC Andorra,Real Zaragoza,2,1,H,,,regular season,,0
+SP2,2026-02-22,Málaga,Albacete,1,0,H,,,regular season,,0
+SP2,2026-02-22,Racing Santander,Burgos,1,0,H,,,regular season,,0
+SP2,2026-02-22,Sporting Gijón,Real Valladolid,2,2,D,,,regular season,,0
+SP2,2026-02-23,Cádiz,Real Sociedad II,0,2,A,,,regular season,,0
+SP2,2026-02-25,Ceuta,Córdoba,3,2,H,,,regular season,,0
+SP2,2026-02-28,Castellón,Racing Santander,1,3,A,,,regular season,,0
+SP2,2026-02-28,Granada,Málaga,0,1,A,,,regular season,,0
+SP2,2026-02-28,Real Valladolid,Huesca,1,0,H,,,regular season,,0
+SP2,2026-02-28,Real Zaragoza,Burgos,0,1,A,,,regular season,,0
+SP2,2026-03-01,Cultural Leonesa,Las Palmas,0,3,A,,,regular season,,0
+SP2,2026-03-01,Eibar,Cádiz,3,1,H,,,regular season,,0
+SP2,2026-03-01,Mirandés,Ceuta,0,1,A,,,regular season,,0
+SP2,2026-03-01,Real Sociedad II,Deportivo,2,3,A,,,regular season,,0
+SP2,2026-03-02,Córdoba,FC Andorra,1,4,A,,,regular season,,0
+SP2,2026-03-02,Sporting Gijón,Leganés,0,0,D,,,regular season,,0
+SP2,2026-03-07,Burgos,Mirandés,2,0,H,,,regular season,,0
+SP2,2026-03-07,Huesca,Albacete,0,0,D,,,regular season,,0
+SP2,2026-03-07,Málaga,Real Valladolid,3,3,D,,,regular season,,0
+SP2,2026-03-07,Real Sociedad II,Castellón,4,2,H,,,regular season,,0
+SP2,2026-03-08,Deportivo,Granada,0,2,A,,,regular season,,0
+SP2,2026-03-08,FC Andorra,Sporting Gijón,1,0,H,,,regular season,,0
+SP2,2026-03-08,Las Palmas,Ceuta,4,0,H,,,regular season,,0
+SP2,2026-03-08,Leganés,Eibar,0,1,A,,,regular season,,0
+SP2,2026-03-08,Racing Santander,Córdoba,4,3,H,,,regular season,,0
+SP2,2026-03-09,Almería,Cultural Leonesa,3,0,H,,,regular season,,0
+SP2,2026-03-14,Ceuta,Deportivo,1,2,A,,,regular season,,0
+SP2,2026-03-14,Cultural Leonesa,Racing Santander,1,2,A,,,regular season,,0
+SP2,2026-03-14,Real Valladolid,Leganés,3,2,H,,,regular season,,0
+SP2,2026-03-14,Real Zaragoza,Almería,2,0,H,,,regular season,,0
+SP2,2026-03-15,Córdoba,Real Sociedad II,0,2,A,,,regular season,,0
+SP2,2026-03-15,Eibar,Burgos,0,0,D,,,regular season,,0
+SP2,2026-03-15,Granada,FC Andorra,1,1,D,,,regular season,,0
+SP2,2026-03-15,Málaga,Huesca,5,3,H,,,regular season,,0
+SP2,2026-03-15,Sporting Gijón,Castellón,4,1,H,,,regular season,,0
+SP2,2026-03-16,Albacete,Las Palmas,2,1,H,,,regular season,,0
+SP2,2026-03-21,Cádiz,Málaga,0,3,A,,,regular season,,0
+SP2,2026-03-21,Deportivo,Real Zaragoza,2,1,H,,,regular season,,0
+SP2,2026-03-21,FC Andorra,Eibar,0,1,A,,,regular season,,0
+SP2,2026-03-21,Leganés,Ceuta,5,2,H,,,regular season,,0
+SP2,2026-03-21,Racing Santander,Albacete,0,4,A,,,regular season,,0
+SP2,2026-03-22,Burgos,Córdoba,4,0,H,,,regular season,,0
+SP2,2026-03-22,Las Palmas,Sporting Gijón,1,0,H,,,regular season,,0
+SP2,2026-03-22,Mirandés,Real Valladolid,2,1,H,,,regular season,,0
+SP2,2026-03-22,Real Sociedad II,Granada,0,2,A,,,regular season,,0
+SP2,2026-03-23,Castellón,Cultural Leonesa,1,1,D,,,regular season,,0
+SP2,2026-03-28,Albacete,Castellón,1,1,D,,,regular season,,0
+SP2,2026-03-28,Ceuta,Cádiz,2,1,H,,,regular season,,0
+SP2,2026-03-28,Granada,Huesca,4,2,H,,,regular season,,0
+SP2,2026-03-28,Málaga,Leganés,0,0,D,,,regular season,,0
+SP2,2026-03-28,Real Valladolid,Burgos,0,1,A,,,regular season,,0
+SP2,2026-03-28,Sporting Gijón,Deportivo,1,1,D,,,regular season,,0
+SP2,2026-03-29,Almería,Real Sociedad II,5,1,H,,,regular season,,0
+SP2,2026-03-29,Cultural Leonesa,FC Andorra,0,4,A,,,regular season,,0
+SP2,2026-03-29,Eibar,Las Palmas,3,1,H,,,regular season,,0
+SP2,2026-03-29,Real Zaragoza,Racing Santander,2,0,H,,,regular season,,0
+SP2,2026-03-31,Deportivo,Córdoba,2,0,H,,,regular season,,0
+SP2,2026-03-31,Mirandés,Albacete,1,1,D,,,regular season,,0
+SP2,2026-03-31,Real Valladolid,Cádiz,3,0,H,,,regular season,,0
+SP2,2026-04-01,Burgos,Ceuta,1,1,D,,,regular season,,0
+SP2,2026-04-01,FC Andorra,Málaga,3,3,D,,,regular season,,0
+SP2,2026-04-01,Huesca,Cultural Leonesa,1,1,D,,,regular season,,0
+SP2,2026-04-01,Racing Santander,Sporting Gijón,3,1,H,,,regular season,,0
+SP2,2026-04-04,Albacete,Burgos,2,3,A,,,regular season,,0
+SP2,2026-04-04,Cultural Leonesa,Real Valladolid,1,0,H,,,regular season,,0
+SP2,2026-04-04,Cádiz,Córdoba,1,3,A,,,regular season,,0
+SP2,2026-04-04,Deportivo,Málaga,1,1,D,,,regular season,,0
+SP2,2026-04-05,Almería,Leganés,2,1,H,,,regular season,,0
+SP2,2026-04-05,Eibar,Ceuta,3,0,H,,,regular season,,0
+SP2,2026-04-05,FC Andorra,Racing Santander,6,2,H,,,regular season,,0
+SP2,2026-04-05,Las Palmas,Huesca,2,1,H,,,regular season,,0
+SP2,2026-04-05,Real Zaragoza,Mirandés,1,2,A,,,regular season,,0
+SP2,2026-04-06,Castellón,Granada,3,2,H,,,regular season,,0
+SP2,2026-04-06,Sporting Gijón,Real Sociedad II,1,0,H,,,regular season,,0
+SP2,2026-04-11,Burgos,Sporting Gijón,1,0,H,,,regular season,,0
+SP2,2026-04-11,Córdoba,Real Zaragoza,1,0,H,,,regular season,,0
+SP2,2026-04-11,Leganés,Albacete,2,1,H,,,regular season,,0
+SP2,2026-04-11,Málaga,Las Palmas,2,0,H,,,regular season,,0
+SP2,2026-04-12,Cádiz,FC Andorra,0,1,A,,,regular season,,0
+SP2,2026-04-12,Granada,Cultural Leonesa,1,0,H,,,regular season,,0
+SP2,2026-04-12,Huesca,Deportivo,1,1,D,,,regular season,,0
+SP2,2026-04-12,Mirandés,Castellón,2,2,D,,,regular season,,0
+SP2,2026-04-12,Racing Santander,Almería,5,1,H,,,regular season,,0
+SP2,2026-04-13,Real Valladolid,Eibar,0,0,D,,,regular season,,0
+SP2,2026-04-18,Castellón,Burgos,3,1,H,,,regular season,,0
+SP2,2026-04-18,Cultural Leonesa,Córdoba,1,2,A,,,regular season,,0
+SP2,2026-04-18,Real Zaragoza,Ceuta,2,2,D,,,regular season,,0
+SP2,2026-04-19,Albacete,Granada,4,1,H,,,regular season,,0
+SP2,2026-04-19,Almería,Málaga,3,2,H,,,regular season,,0
+SP2,2026-04-19,Eibar,Huesca,2,1,H,,,regular season,,0
+SP2,2026-04-19,FC Andorra,Real Valladolid,1,0,H,,,regular season,,0
+SP2,2026-04-19,Sporting Gijón,Cádiz,3,0,H,,,regular season,,0
+SP2,2026-04-20,Deportivo,Mirandés,3,1,H,,,regular season,,0
+SP2,2026-04-25,Burgos,Deportivo,1,1,D,,,regular season,,0
+SP2,2026-04-25,Málaga,Castellón,2,3,A,,,regular season,,0
+SP2,2026-04-25,Real Valladolid,Real Sociedad II,1,0,H,,,regular season,,0
+SP2,2026-04-26,Ceuta,Racing Santander,0,0,D,,,regular season,,0
+SP2,2026-04-26,Córdoba,Sporting Gijón,3,2,H,,,regular season,,0
+SP2,2026-04-26,Granada,Almería,2,4,A,,,regular season,,0
+SP2,2026-04-26,Huesca,Real Zaragoza,1,0,H,,,regular season,,0
+SP2,2026-04-26,Leganés,FC Andorra,0,4,A,,,regular season,,0
+SP2,2026-04-26,Mirandés,Cultural Leonesa,2,1,H,,,regular season,,0
+SP2,2026-04-27,Cádiz,Las Palmas,1,2,A,,,regular season,,0
+SP2,2026-05-02,Castellón,Córdoba,1,2,A,,,regular season,,0
+SP2,2026-05-02,Cultural Leonesa,Cádiz,2,2,D,,,regular season,,0
+SP2,2026-05-02,Eibar,Málaga,2,4,A,,,regular season,,0
+SP2,2026-05-03,Las Palmas,Real Valladolid,2,1,H,,,regular season,,0
+SP2,2026-05-03,Racing Santander,Huesca,4,2,H,,,regular season,,0
+SP2,2026-05-03,Real Sociedad II,Burgos,0,0,D,,,regular season,,0
+SP2,2026-05-03,Sporting Gijón,Ceuta,1,2,A,,,regular season,,0
+SP2,2026-05-04,Almería,Mirandés,4,2,H,,,regular season,,0
+SP2,2026-05-09,Albacete,Cultural Leonesa,2,1,H,,,regular season,,0
+SP2,2026-05-09,Burgos,Almería,0,0,D,,,regular season,,0
+SP2,2026-05-09,Ceuta,Castellón,1,1,D,,,regular season,,0
+SP2,2026-05-09,Málaga,Sporting Gijón,2,1,H,,,regular season,,0
+SP2,2026-05-09,Real Valladolid,Real Zaragoza,2,0,H,,,regular season,,0
+SP2,2026-05-10,Córdoba,Granada,1,0,H,,,regular season,,0
+SP2,2026-05-10,FC Andorra,Las Palmas,5,1,H,,,regular season,,0
+SP2,2026-05-10,Leganés,Racing Santander,1,2,A,,,regular season,,0
+SP2,2026-05-10,Mirandés,Eibar,0,1,A,,,regular season,,0
+SP2,2026-05-11,Huesca,Real Sociedad II,1,2,A,,,regular season,,0
+SP2,2026-05-16,Almería,Las Palmas,1,2,A,,,regular season,,0
+SP2,2026-05-16,Ceuta,Málaga,1,4,A,,,regular season,,0
+SP2,2026-05-16,Cultural Leonesa,Eibar,2,1,H,,,regular season,,0
+SP2,2026-05-16,Granada,Burgos,0,1,A,,,regular season,,0
+SP2,2026-05-16,Racing Santander,Real Valladolid,4,1,H,,,regular season,,0
+SP2,2026-05-16,Real Sociedad II,Mirandés,2,2,D,,,regular season,,0
+SP2,2026-05-17,Deportivo,FC Andorra,2,1,H,,,regular season,,0
+SP2,2026-05-17,Real Zaragoza,Sporting Gijón,1,3,A,,,regular season,,0
+SP2,2026-05-18,Leganés,Huesca,0,0,D,,,regular season,,0
+SP2,2026-05-24,Albacete,Real Sociedad II,3,1,H,,,regular season,,0
+SP2,2026-05-24,Cultural Leonesa,Burgos,0,2,A,,,regular season,,0
+SP2,2026-05-24,Cádiz,Leganés,3,0,H,,,regular season,,0
+SP2,2026-05-24,Eibar,Córdoba,2,0,H,,,regular season,,0
+SP2,2026-05-24,FC Andorra,Ceuta,0,2,A,,,regular season,,0
+SP2,2026-05-24,Huesca,Castellón,0,1,A,,,regular season,,0
+SP2,2026-05-24,Las Palmas,Real Zaragoza,1,1,D,,,regular season,,0
+SP2,2026-05-24,Mirandés,Granada,3,1,H,,,regular season,,0
+SP2,2026-05-24,Málaga,Racing Santander,1,1,D,,,regular season,,0
+SP2,2026-05-24,Real Valladolid,Deportivo,0,2,A,,,regular season,,0
+SP2,2026-05-24,Sporting Gijón,Almería,3,1,H,,,regular season,,0
+SP2,2026-05-30,Ceuta,Albacete,1,0,H,,,regular season,,0
+SP2,2026-05-30,Granada,Sporting Gijón,1,2,A,,,regular season,,0
+SP2,2026-05-30,Real Sociedad II,Cultural Leonesa,1,1,D,,,regular season,,0
+SP2,2026-05-31,Almería,Real Valladolid,1,0,H,,,regular season,,0
+SP2,2026-05-31,Burgos,FC Andorra,1,0,H,,,regular season,,0
+SP2,2026-05-31,Castellón,Eibar,2,1,H,,,regular season,,0
+SP2,2026-05-31,Córdoba,Huesca,1,1,D,,,regular season,,0
+SP2,2026-05-31,Deportivo,Las Palmas,1,2,A,,,regular season,,0
+SP2,2026-05-31,Leganés,Mirandés,1,0,H,,,regular season,,0
+SP2,2026-05-31,Racing Santander,Cádiz,4,1,H,,,regular season,,0
+SP2,2026-05-31,Real Zaragoza,Málaga,0,2,A,,,regular season,,0
+SP2,2026-06-06,Castellón,Almería,1,1,D,,,promotion semifinals,,1
+SP2,2026-06-07,Las Palmas,Málaga,0,1,A,,,promotion semifinals,,1
+SP2,2026-06-09,Almería,Castellón,3,2,H,,,promotion semifinals,,1
+SP2,2026-06-10,Málaga,Las Palmas,1,1,D,,,promotion semifinals,,1
+SP2,2026-06-14,Málaga,Almería,0,0,D,,,promotion finals,,1
+SP2,2026-06-20,Almería,Málaga,1,2,A,,,promotion finals,,1
+SP2,2026-08-15,Cádiz,RC Celta Fortuna,0,0,D,,,regular season,,0
+SP2,2026-08-15,FC Andorra,Ceuta,5,1,H,,,regular season,,0
+SP2,2026-08-15,Mallorca,Real Valladolid,2,0,H,,,regular season,,0
+SP2,2026-08-15,Real Oviedo,Granada,0,0,D,,,regular season,,0
+SP2,2026-08-16,Burgos,Córdoba,3,2,H,,,regular season,,0
+SP2,2026-08-16,Eibar,Tenerife,1,3,A,,,regular season,,0
+SP2,2026-08-16,Girona,Leganés,1,1,D,,,regular season,,0
+SP2,2026-08-16,Las Palmas,Albacete,2,1,H,,,regular season,,0
+SP2,2026-08-17,Almería,Eldense,3,0,H,,,regular season,,0
+SP2,2026-08-17,Sporting Gijón,CD Sabadell,0,0,D,,,regular season,,0
+SP2,2026-08-22,Albacete,Real Sociedad II,1,2,A,,,regular season,,0
+SP2,2026-08-22,Ceuta,Las Palmas,0,2,A,,,regular season,,0
+SP2,2026-08-22,Eldense,Cádiz,2,2,D,,,regular season,,0
+SP2,2026-08-22,Real Oviedo,Leganés,0,1,A,,,regular season,,0
+SP2,2026-08-23,Castellón,CD Sabadell,0,0,D,,,regular season,,0
+SP2,2026-08-23,Eibar,Real Valladolid,1,0,H,,,regular season,,0
+SP2,2026-08-23,Sporting Gijón,Burgos,1,0,H,,,regular season,,0
+SP2,2026-08-23,Tenerife,Almería,1,0,H,,,regular season,,0
+SP2,2026-08-24,Granada,Mallorca,2,0,H,,,regular season,,0
+SP2,2026-08-24,RC Celta Fortuna,FC Andorra,4,2,H,,,regular season,,0
+SP2,2026-08-29,Albacete,Real Oviedo,0,1,A,,,regular season,,0
+SP2,2026-08-29,CD Sabadell,Almería,1,0,H,,,regular season,,0
+SP2,2026-08-29,Girona,Las Palmas,5,2,H,,,regular season,,0
+SP2,2026-08-29,Leganés,Eldense,1,0,H,,,regular season,,0
+SP2,2026-08-30,Cádiz,Real Valladolid,1,1,D,,,regular season,,0
+SP2,2026-08-30,Córdoba,Granada,1,3,A,,,regular season,,0
+SP2,2026-08-30,FC Andorra,Eibar,0,1,A,,,regular season,,0
+SP2,2026-08-30,Mallorca,Ceuta,3,0,H,,,regular season,,0
+SP2,2026-08-31,Burgos,Real Sociedad II,2,2,D,,,regular season,,0
+SP2,2026-08-31,RC Celta Fortuna,Castellón,1,2,A,,,regular season,,0
+SP2,2026-09-05,Ceuta,RC Celta Fortuna,0,2,A,,,regular season,,0
+SP2,2026-09-05,Eldense,Mallorca,0,0,D,,,regular season,,0
+SP2,2026-09-05,Real Sociedad II,Tenerife,1,1,D,,,regular season,,0
+SP2,2026-09-05,Real Valladolid,FC Andorra,1,0,H,,,regular season,,0
+SP2,2026-09-05,Sporting Gijón,Girona,0,2,A,,,regular season,,0
+SP2,2026-09-06,Almería,Cádiz,3,2,H,,,regular season,,0
+SP2,2026-09-06,Castellón,Albacete,2,0,H,,,regular season,,0
+SP2,2026-09-06,Eibar,Granada,3,0,H,,,regular season,,0
+SP2,2026-09-06,Real Oviedo,Burgos,0,0,D,,,regular season,,0
+SP2,2026-09-07,CD Sabadell,Córdoba,3,2,H,,,regular season,,0
+SP2,2026-09-12,Cádiz,Las Palmas,0,1,A,,,regular season,,0
+SP2,2026-09-12,Córdoba,Almería,0,2,A,,,regular season,,0
+SP2,2026-09-12,FC Andorra,Real Sociedad II,1,3,A,,,regular season,,0
+SP2,2026-09-12,Girona,Castellón,1,2,A,,,regular season,,0
+SP2,2026-09-12,Granada,Albacete,1,1,D,,,regular season,,0
+SP2,2026-09-13,Mallorca,CD Sabadell,2,0,H,,,regular season,,0
+SP2,2026-09-13,Real Valladolid,Real Oviedo,0,3,A,,,regular season,,0
+SP2,2026-09-13,Sporting Gijón,Eldense,0,1,A,,,regular season,,0
+SP2,2026-09-13,Tenerife,Leganés,2,0,H,,,regular season,,0
+SP2,2026-09-14,RC Celta Fortuna,Eibar,0,4,A,,,regular season,,0
+SP2,2026-09-19,Castellón,Tenerife,5,0,H,,,regular season,,0
+SP2,2026-09-19,Cádiz,Girona,1,2,A,,,regular season,,0
+SP2,2026-09-19,Eldense,Eibar,1,2,A,,,regular season,,0
+SP2,2026-09-19,FC Andorra,Sporting Gijón,1,3,A,,,regular season,,0
+SP2,2026-09-19,Real Sociedad II,Mallorca,0,1,A,,,regular season,,0
+SP2,2026-09-20,Almería,RC Celta Fortuna,2,0,H,,,regular season,,0
+SP2,2026-09-20,CD Sabadell,Real Oviedo,3,1,H,,,regular season,,0
+SP2,2026-09-20,Ceuta,Real Valladolid,1,1,D,,,regular season,,0
+SP2,2026-09-20,Las Palmas,Burgos,1,2,A,,,regular season,,0
+SP2,2026-09-20,Leganés,Granada,3,2,H,,,regular season,,0
+SP2,2026-09-26,Ceuta,Real Sociedad II,3,1,H,,,regular season,,0
+SP2,2026-09-26,Granada,FC Andorra,2,3,A,,,regular season,,0
+SP2,2026-09-26,RC Celta Fortuna,CD Sabadell,1,1,D,,,regular season,,0
+SP2,2026-09-26,Tenerife,Cádiz,1,1,D,,,regular season,,0
+SP2,2026-09-27,Burgos,Eldense,1,0,H,,,regular season,,0
+SP2,2026-09-27,Eibar,Las Palmas,3,2,H,,,regular season,,0
+SP2,2026-09-27,Mallorca,Almería,0,1,A,,,regular season,,0
+SP2,2026-09-27,Real Oviedo,Sporting Gijón,2,0,H,,,regular season,,0
+SP2,2026-09-27,Real Valladolid,Córdoba,3,1,H,,,regular season,,0
+SP2,2026-09-28,Leganés,Castellón,0,2,A,,,regular season,,0
+SP2,2026-10-03,Albacete,Eibar,1,3,A,,,regular season,,0
+SP2,2026-10-03,Almería,Burgos,2,1,H,,,regular season,,0
+SP2,2026-10-03,Cádiz,Leganés,4,0,H,,,regular season,,0
+SP2,2026-10-04,CD Sabadell,FC Andorra,0,0,D,,,regular season,,0
+SP2,2026-10-04,Castellón,Ceuta,1,1,D,,,regular season,,0
+SP2,2026-10-04,Girona,Mallorca,0,0,D,,,regular season,,0
+SP2,2026-10-04,Las Palmas,Real Valladolid,2,2,D,,,regular season,,0
+SP2,2026-10-04,Real Sociedad II,Granada,2,3,A,,,regular season,,0
+SP2,2026-10-04,Sporting Gijón,RC Celta Fortuna,3,2,H,,,regular season,,0
+SP2,2026-10-05,Córdoba,Tenerife,3,2,H,,,regular season,,0
+SP2,2026-10-10,Ceuta,CD Sabadell,1,2,A,,,regular season,,0
+SP2,2026-10-10,Eldense,Córdoba,2,1,H,,,regular season,,0
+SP2,2026-10-10,RC Celta Fortuna,Real Sociedad II,4,1,H,,,regular season,,0
+SP2,2026-10-11,Almería,Leganés,3,0,H,,,regular season,,0
+SP2,2026-10-11,Cádiz,Sporting Gijón,0,1,A,,,regular season,,0
+SP2,2026-10-11,FC Andorra,Castellón,1,0,H,,,regular season,,0
+SP2,2026-10-11,Mallorca,Las Palmas,3,1,H,,,regular season,,0
+SP2,2026-10-12,Burgos,Granada,0,1,A,,,regular season,,0
+SP2,2026-10-12,Real Oviedo,Eibar,3,1,H,,,regular season,,0
+SP2,2026-10-12,Real Valladolid,Albacete,5,0,H,,,regular season,,0
+SP2,2026-10-12,Tenerife,Girona,1,1,D,,,regular season,,0
+SP2,2026-10-17,Eibar,Mallorca,1,1,D,,,regular season,,0
+SP2,2026-10-17,Las Palmas,Castellón,0,3,A,,,regular season,,0
+SP2,2026-10-17,Real Sociedad II,Almería,2,4,A,,,regular season,,0
+SP2,2026-10-17,Sporting Gijón,Albacete,2,1,H,,,regular season,,0
+SP2,2026-10-18,Burgos,CD Sabadell,1,0,H,,,regular season,,0
+SP2,2026-10-18,Ceuta,Real Oviedo,1,2,A,,,regular season,,0
+SP2,2026-10-18,Girona,FC Andorra,2,0,H,,,regular season,,0
+SP2,2026-10-18,Granada,Cádiz,2,0,H,,,regular season,,0
+SP2,2026-10-18,Real Valladolid,Eldense,2,3,A,,,regular season,,0
+SP2,2026-10-19,RC Celta Fortuna,Tenerife,1,1,D,,,regular season,,0
+SP2,2026-10-24,Almería,Real Oviedo,2,2,D,,,regular season,,0
+SP2,2026-10-24,Córdoba,Eibar,2,0,H,,,regular season,,0
+SP2,2026-10-24,Girona,RC Celta Fortuna,5,1,H,,,regular season,,0
+SP2,2026-10-24,Las Palmas,Real Sociedad II,1,0,H,,,regular season,,0
+SP2,2026-10-24,Leganés,Mallorca,1,1,D,,,regular season,,0
+SP2,2026-10-25,Albacete,Eldense,2,0,H,,,regular season,,0
+SP2,2026-10-25,CD Sabadell,Tenerife,1,1,D,,,regular season,,0
+SP2,2026-10-25,Castellón,Sporting Gijón,4,0,H,,,regular season,,0
+SP2,2026-10-25,Cádiz,Ceuta,3,1,H,,,regular season,,0
+SP2,2026-10-26,FC Andorra,Burgos,2,3,A,,,regular season,,0
+SP2,2026-10-31,Albacete,CD Sabadell,2,1,H,,,regular season,,0
+SP2,2026-10-31,Eibar,Almería,1,1,D,,,regular season,,0
+SP2,2026-10-31,RC Celta Fortuna,Córdoba,2,2,D,,,regular season,,0
+SP2,2026-10-31,Real Sociedad II,Girona,1,0,H,,,regular season,,0
+SP2,2026-11-01,Burgos,Castellón,1,1,D,,,regular season,,0
+SP2,2026-11-01,Ceuta,Sporting Gijón,0,2,A,,,regular season,,0
+SP2,2026-11-01,Eldense,Granada,0,2,A,,,regular season,,0
+SP2,2026-11-02,Mallorca,Cádiz,2,1,H,,,regular season,,0
+SP2,2026-11-02,Real Oviedo,Las Palmas,2,3,A,,,regular season,,0
+SP2,2026-11-02,Real Valladolid,Leganés,4,3,H,,,regular season,,0
+SP2,2026-11-02,Tenerife,FC Andorra,2,2,D,,,regular season,,0
+SP2,2026-11-07,Burgos,RC Celta Fortuna,2,1,H,,,regular season,,0
+SP2,2026-11-07,Cádiz,Real Oviedo,1,2,A,,,regular season,,0
+SP2,2026-11-07,Córdoba,Ceuta,3,0,H,,,regular season,,0
+SP2,2026-11-07,Leganés,Albacete,1,3,A,,,regular season,,0
+SP2,2026-11-08,Girona,Almería,0,1,A,,,regular season,,0
+SP2,2026-11-08,Sporting Gijón,Real Valladolid,1,2,A,,,regular season,,0
+SP2,2026-11-09,CD Sabadell,Real Sociedad II,0,0,D,,,regular season,,0
+SP2,2026-11-09,Las Palmas,Eldense,2,0,H,,,regular season,,0
+SP2,2026-11-14,Almería,FC Andorra,2,1,H,,,regular season,,0
+SP2,2026-11-14,Mallorca,Córdoba,3,3,D,,,regular season,,0
+SP2,2026-11-14,Real Oviedo,Girona,1,2,A,,,regular season,,0
+SP2,2026-11-14,Real Sociedad II,Sporting Gijón,2,2,D,,,regular season,,0
+SP2,2026-11-14,Real Valladolid,Castellón,0,1,A,,,regular season,,0
+SP2,2026-11-15,Eibar,Cádiz,1,1,D,,,regular season,,0
+SP2,2026-11-15,Eldense,CD Sabadell,2,0,H,,,regular season,,0
+SP2,2026-11-15,Granada,Las Palmas,1,0,H,,,regular season,,0
+SP2,2026-11-15,Tenerife,Ceuta,2,0,H,,,regular season,,0
+SP2,2026-11-16,Albacete,RC Celta Fortuna,1,0,H,,,regular season,,0
+SP2,2026-11-21,CD Sabadell,Granada,1,1,D,,,regular season,,0
+SP2,2026-11-21,Castellón,Eldense,2,0,H,,,regular season,,0
+SP2,2026-11-21,Real Sociedad II,Cádiz,0,3,A,,,regular season,,0
+SP2,2026-11-21,Tenerife,Mallorca,0,0,D,,,regular season,,0
+SP2,2026-11-22,Burgos,Albacete,1,0,H,,,regular season,,0
+SP2,2026-11-22,Córdoba,Real Oviedo,3,0,H,,,regular season,,0
+SP2,2026-11-22,Girona,Eibar,2,1,H,,,regular season,,0
+SP2,2026-11-22,RC Celta Fortuna,Real Valladolid,1,1,D,,,regular season,,0
+SP2,2026-11-22,Sporting Gijón,Las Palmas,0,2,A,,,regular season,,0
+SP2,2026-11-23,Ceuta,Almería,2,3,A,,,regular season,,0
+SP2,2026-11-28,Albacete,Tenerife,4,0,H,,,regular season,,0
+SP2,2026-11-28,Eibar,Burgos,3,0,H,,,regular season,,0
+SP2,2026-11-28,Eldense,Girona,3,2,H,,,regular season,,0
+SP2,2026-11-28,Las Palmas,FC Andorra,4,1,H,,,regular season,,0
+SP2,2026-11-28,Real Valladolid,Real Sociedad II,3,1,H,,,regular season,,0
+SP2,2026-11-29,Almería,Sporting Gijón,1,0,H,,,regular season,,0
+SP2,2026-11-29,Cádiz,Córdoba,1,3,A,,,regular season,,0
+SP2,2026-11-29,Granada,Ceuta,3,1,H,,,regular season,,0
+SP2,2026-11-29,Mallorca,Castellón,0,0,D,,,regular season,,0
+SP2,2026-11-30,Real Oviedo,RC Celta Fortuna,2,2,D,,,regular season,,0

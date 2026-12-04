@@ -1,0 +1,201 @@
+{
+  "version": 4,
+  "trainedAt": "2026-12-04T03:43:55.282Z",
+  "config": {
+    "halfLifeDays": 730,
+    "regularization": 0.03,
+    "iterations": 900,
+    "learningRate": 0.04,
+    "xgWeight": 0,
+    "maxGoals": 10,
+    "marketWeight": 0
+  },
+  "league": {
+    "mu": 0.14538627595119039,
+    "homeAdvantage": 0.23261578640149616,
+    "rho": -0.034999999999999934,
+    "restCoefficient": -0.028964575327928465,
+    "averageRestDays": 6.3250811688311686,
+    "averageGoalsPerMatch": 2.5708566853482786,
+    "firstMatchDate": "2024-08-09",
+    "lastMatchDate": "2026-11-29",
+    "matches": 1249,
+    "teams": 34,
+    "xgMatches": 0,
+    "xgCoverage": 0,
+    "xgWeight": 0,
+    "neutralMatches": 7,
+    "marketWeight": 0
+  },
+  "teams": {
+    "Birmingham City": {
+      "attack": 0.07500640138094837,
+      "defense": 0.12080863478672016
+    },
+    "Blackburn Rovers": {
+      "attack": -0.10762998223213133,
+      "defense": 0.052547909192546205
+    },
+    "Bolton Wanderers": {
+      "attack": 0.050229414655086534,
+      "defense": -0.2045579387807699
+    },
+    "Bristol City": {
+      "attack": -0.07974774829190057,
+      "defense": -0.006942076023596944
+    },
+    "Burnley": {
+      "attack": 0.06305033111218811,
+      "defense": 0.1207799742579568
+    },
+    "Cardiff City": {
+      "attack": -0.019948205961035727,
+      "defense": -0.2195547594640852
+    },
+    "Charlton Athletic": {
+      "attack": -0.20091319934079077,
+      "defense": -0.009383876832796798
+    },
+    "Coventry City": {
+      "attack": 0.27177417592906766,
+      "defense": 0.11019668030424276
+    },
+    "Derby County": {
+      "attack": -0.11435941032766017,
+      "defense": -0.08513661140337597
+    },
+    "Hull City": {
+      "attack": 0.003489393151252547,
+      "defense": -0.022078541550521462
+    },
+    "Ipswich Town": {
+      "attack": 0.18486698611725888,
+      "defense": 0.1215554958947481
+    },
+    "Leeds United": {
+      "attack": 0.22255624897072596,
+      "defense": 0.23931352183367227
+    },
+    "Leicester City": {
+      "attack": -0.028809062243123133,
+      "defense": -0.07529252184868962
+    },
+    "Lincoln City": {
+      "attack": -0.17310911790804231,
+      "defense": -0.1379677885850204
+    },
+    "Luton Town": {
+      "attack": -0.15227058016212922,
+      "defense": -0.06005486622378421
+    },
+    "Middlesbrough": {
+      "attack": 0.13132273903796815,
+      "defense": 0.14187869136996556
+    },
+    "Millwall": {
+      "attack": -0.03397037292168562,
+      "defense": 0.056422915934841944
+    },
+    "Norwich City": {
+      "attack": 0.15388250886803004,
+      "defense": -0.04663502057545655
+    },
+    "Oxford United": {
+      "attack": -0.18676114186676052,
+      "defense": -0.005274201187880312
+    },
+    "Plymouth Argyle": {
+      "attack": -0.0881123297433553,
+      "defense": -0.2383643698970687
+    },
+    "Portsmouth": {
+      "attack": -0.0761837278458173,
+      "defense": -0.010034916735071061
+    },
+    "Preston North End": {
+      "attack": -0.12407236541159468,
+      "defense": -0.08129055086295693
+    },
+    "Queens Park Rangers": {
+      "attack": 0.013498861660853912,
+      "defense": -0.049347369049545425
+    },
+    "Sheffield United": {
+      "attack": 0.07481960785422066,
+      "defense": 0.088843269753672
+    },
+    "Sheffield Wednesday": {
+      "attack": -0.2307556806350372,
+      "defense": -0.2195181630116024
+    },
+    "Southampton": {
+      "attack": 0.26962692155256945,
+      "defense": 0.11987909195577622
+    },
+    "Stoke City": {
+      "attack": -0.08225842335920064,
+      "defense": 0.06378044685804726
+    },
+    "Sunderland": {
+      "attack": -0.03412838228957095,
+      "defense": 0.16820128539439616
+    },
+    "Swansea City": {
+      "attack": -0.028246242336141706,
+      "defense": 0.015536650937308744
+    },
+    "Watford": {
+      "attack": -0.17685493406172462,
+      "defense": -0.09015343450961621
+    },
+    "West Bromwich Albion": {
+      "attack": -0.023091576746142786,
+      "defense": 0.11998319547339648
+    },
+    "West Ham United": {
+      "attack": 0.2707118387184158,
+      "defense": -0.04168864918481283
+    },
+    "Wolverhampton Wanderers": {
+      "attack": 0.12777011269814925,
+      "defense": 0.0926927131251915
+    },
+    "Wrexham": {
+      "attack": 0.04861694197710355,
+      "defense": -0.029144821345826973
+    }
+  },
+  "calibration": null,
+  "marketBlend": {
+    "method": "market-prior-holdout",
+    "status": "insufficient-samples",
+    "weight": 0,
+    "samples": 0,
+    "oddsSource": "pre-match",
+    "validationFrom": "2026-05-02",
+    "validationTo": "2026-11-29"
+  },
+  "xgSelection": {
+    "method": "time-holdout",
+    "samples": 1249,
+    "xgMatches": 0,
+    "xgCoverage": 0,
+    "minimumMatches": 80,
+    "minimumCoverage": 0.2,
+    "status": "insufficient-coverage",
+    "weight": 0,
+    "reason": "xG 覆盖 0.0%，低于自动启用阈值 20%"
+  },
+  "meta": {
+    "leagueId": "eng2",
+    "leagueName": "英冠",
+    "englishName": "EFL Championship",
+    "country": "英格兰",
+    "code": "E1",
+    "type": "cup",
+    "source": "local",
+    "dataSha256": null,
+    "dataAsOf": null,
+    "resultCutoff": null
+  }
+}

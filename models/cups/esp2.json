@@ -1,0 +1,212 @@
+{
+  "version": 4,
+  "trainedAt": "2026-12-04T03:50:32.157Z",
+  "config": {
+    "halfLifeDays": 730,
+    "regularization": 0.03,
+    "iterations": 900,
+    "learningRate": 0.04,
+    "xgWeight": 0,
+    "maxGoals": 10,
+    "marketWeight": 0
+  },
+  "league": {
+    "mu": 0.10454055339800986,
+    "homeAdvantage": 0.25846336824900373,
+    "rho": -0.009999999999999929,
+    "restCoefficient": -0.055102918867879616,
+    "averageRestDays": 7.6695652173913045,
+    "averageGoalsPerMatch": 2.606639839034205,
+    "firstMatchDate": "2024-08-17",
+    "lastMatchDate": "2026-11-30",
+    "matches": 994,
+    "teams": 33,
+    "xgMatches": 0,
+    "xgCoverage": 0,
+    "xgWeight": 0,
+    "neutralMatches": 11,
+    "marketWeight": 0
+  },
+  "teams": {
+    "Albacete": {
+      "attack": 0.0435230029904602,
+      "defense": -0.005701304304329315
+    },
+    "Almería": {
+      "attack": 0.30842752438301635,
+      "defense": 0.0190306069077773
+    },
+    "Burgos": {
+      "attack": -0.15400889710185878,
+      "defense": 0.25137685868566134
+    },
+    "CD Sabadell": {
+      "attack": -0.16696600190688243,
+      "defense": 0.14518407377588885
+    },
+    "Castellón": {
+      "attack": 0.2137879333852525,
+      "defense": 0.10063687019525584
+    },
+    "Ceuta": {
+      "attack": -0.10096729494449039,
+      "defense": -0.24296563164885293
+    },
+    "Cultural Leonesa": {
+      "attack": -0.18320050502383542,
+      "defense": -0.10300461876084124
+    },
+    "Cádiz": {
+      "attack": -0.08462907133963672,
+      "defense": -0.03400241149469129
+    },
+    "Córdoba": {
+      "attack": 0.13165814942996212,
+      "defense": -0.14805770203334903
+    },
+    "Deportivo": {
+      "attack": 0.04673855620734193,
+      "defense": 0.08917370757210244
+    },
+    "Eibar": {
+      "attack": -0.028710314201883046,
+      "defense": 0.1731154517145909
+    },
+    "Elche": {
+      "attack": 0.05161140171851869,
+      "defense": 0.21730615183028043
+    },
+    "Eldense": {
+      "attack": -0.12236621730761334,
+      "defense": -0.0721581037538112
+    },
+    "FC Andorra": {
+      "attack": 0.12048315303018324,
+      "defense": -0.10385658242981316
+    },
+    "FC Cartagena": {
+      "attack": -0.1762160796842538,
+      "defense": -0.23828434846053648
+    },
+    "Girona": {
+      "attack": 0.16615265063807577,
+      "defense": 0.07473355666873112
+    },
+    "Granada": {
+      "attack": 0.12683610748168525,
+      "defense": 0.020048618953157134
+    },
+    "Huesca": {
+      "attack": -0.11976066562325191,
+      "defense": -0.03230454658403813
+    },
+    "Las Palmas": {
+      "attack": 0.09399559763016949,
+      "defense": 0.04066829562486027
+    },
+    "Leganés": {
+      "attack": -0.12421629341041783,
+      "defense": -0.060369258200661566
+    },
+    "Levante": {
+      "attack": 0.18570147647031054,
+      "defense": 0.13010972756135025
+    },
+    "Mallorca": {
+      "attack": -0.04312654328459884,
+      "defense": 0.23765966377993106
+    },
+    "Mirandés": {
+      "attack": -0.02231149839207244,
+      "defense": -0.03322656024728235
+    },
+    "Málaga": {
+      "attack": 0.09257501855575638,
+      "defense": 0.0897761001364328
+    },
+    "RC Celta Fortuna": {
+      "attack": 0.0347260072791385,
+      "defense": -0.1792782391932086
+    },
+    "Racing Ferrol": {
+      "attack": -0.37062910509344527,
+      "defense": -0.08180939361563765
+    },
+    "Racing Santander": {
+      "attack": 0.3308263606216148,
+      "defense": -0.0655392492344559
+    },
+    "Real Oviedo": {
+      "attack": 0.07785533939350624,
+      "defense": 0.13679368526546204
+    },
+    "Real Sociedad II": {
+      "attack": 0.004304725085831785,
+      "defense": -0.17365886567868144
+    },
+    "Real Valladolid": {
+      "attack": -0.028865683860322122,
+      "defense": -0.055282916400525385
+    },
+    "Real Zaragoza": {
+      "attack": -0.17657022877647888,
+      "defense": -0.09080018605414855
+    },
+    "Sporting Gijón": {
+      "attack": 0.01981441463540194,
+      "defense": 0.016454730408891362
+    },
+    "Tenerife": {
+      "attack": -0.14763995673085617,
+      "defense": -0.02057302432473714
+    }
+  },
+  "calibration": {
+    "method": "temperature",
+    "temperature": 0.925,
+    "samples": 188,
+    "logLossBefore": 1.033455141387568,
+    "logLossAfter": 1.0312691062575081,
+    "improvement": 0.0021860351300599934,
+    "validationFrom": "2026-05-24",
+    "validationTo": "2026-11-30",
+    "holdoutCheck": {
+      "samples": 75,
+      "logLossBefore": 1.0151423056400466,
+      "logLossAfter": 1.0128140231715583,
+      "improvement": 0.002328282468488263
+    }
+  },
+  "marketBlend": {
+    "method": "market-prior-holdout",
+    "status": "insufficient-samples",
+    "weight": 0,
+    "samples": 0,
+    "oddsSource": "pre-match",
+    "validationFrom": "2026-05-24",
+    "validationTo": "2026-11-30"
+  },
+  "xgSelection": {
+    "method": "time-holdout",
+    "samples": 994,
+    "xgMatches": 0,
+    "xgCoverage": 0,
+    "minimumMatches": 80,
+    "minimumCoverage": 0.2,
+    "status": "insufficient-coverage",
+    "weight": 0,
+    "reason": "xG 覆盖 0.0%，低于自动启用阈值 20%"
+  },
+  "meta": {
+    "leagueId": "esp2",
+    "leagueName": "西乙",
+    "englishName": "Spanish Segunda División",
+    "country": "西班牙",
+    "code": "SP2",
+    "type": "cup",
+    "source": "local",
+    "dataSha256": null,
+    "dataAsOf": null,
+    "resultCutoff": null
+  }
+}

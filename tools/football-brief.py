@@ -265,7 +265,15 @@ def fixtures(conf, days=2, now=None):
 CUP_SOURCES = [
     ("欧冠", "uefa.champions", "ucl"),
     ("欧联杯", "uefa.europa", "europa"),
+    ("英冠", "eng.2", "eng2"),
+    ("西乙", "esp.2", "esp2"),
 ]
+CUP_CALIBER = {
+    "ucl": {"kind": "杯赛", "sample": "欧冠近三季 502 场", "full": "近三季欧冠 502 场真实比分训练"},
+    "europa": {"kind": "杯赛", "sample": "欧联杯近两季 378 场", "full": "近两季欧联杯 378 场真实比分训练"},
+    "eng2": {"kind": "次级联赛", "sample": "英冠近三季 1249 场", "full": "近三季英冠 1249 场真实比分训练"},
+    "esp2": {"kind": "次级联赛", "sample": "西乙近三季 994 场", "full": "近三季西乙 994 场真实比分训练"},
+}
 _CUP_TEAMS = {}
 _CUP_MODELS = {}
 _LEAGUE_TEAMS = None
@@ -543,8 +551,11 @@ def brief_input(game, prediction):
             "市场去水": {"主胜": pct(market.get("home")), "平局": pct(market.get("draw")), "客胜": pct(market.get("away"))},
             "市场权重": pct(blend.get("weight")),
         }
-    caliber = ("杯赛｜近三季欧冠 502 场真实比分训练，无市场赔率源" if game.get("isCup")
-               else "联赛｜联赛历史数据训练，含市场赔率校正")
+    if game.get("isCup"):
+        info = CUP_CALIBER.get(game.get("cupId"), {})
+        caliber = "%s｜%s，无市场赔率源" % (info.get("kind", "杯赛"), info.get("full", "本赛事历史比分训练"))
+    else:
+        caliber = "联赛｜联赛历史数据训练，含市场赔率校正"
     if game.get("priorInfo"):
         parts = ["%s 无本赛事样本，按%s数据估计" % (name, info.get("sourceLabel") or info.get("league", ""))
                  for name, info in game["priorInfo"].items()]
@@ -688,7 +699,8 @@ def main():
               % (day, label))
     md = header + body.strip() + "\n\n---\n\n**本场次清单**\n\n"
     for game, _item in payloads:
-        tag = ("｜杯赛，无市场价" if game.get("isCup")
+        tag = (("｜%s，无市场价" % CUP_CALIBER.get(game.get("cupId"), {}).get("kind", "杯赛"))
+               if game.get("isCup")
                else ("｜含市场价" if game.get("odds") else "｜无市场价"))
         md += "- %s %s vs %s（北京时间 %s）%s\n" % (
             game["league"], game["home"], game["away"], game["startCst"], tag)
@@ -705,13 +717,12 @@ def main():
                % (covered, len(league_payloads),
                   "、".join("%s %d/%d" % (k, v[0], v[1]) for k, v in by_league.items())))
     cup_samples = []
-    if any(g.get("cupId") == "ucl" for g, _i in payloads):
-        cup_samples.append("欧冠近三季 502 场")
-    if any(g.get("cupId") == "europa" for g, _i in payloads):
-        cup_samples.append("欧联杯近两季 378 场")
+    for cid, info in CUP_CALIBER.items():
+        if any(g.get("cupId") == cid for g, _i in payloads):
+            cup_samples.append(info["sample"])
     if cup_samples:
-        md += ("\n**杯赛口径**：样本为 %s 真实比分；欧战没有公开赔率可用，概率为纯模型输出，"
-               "不与联赛概率横向比较。\n" % "、".join(cup_samples))
+        md += ("\n**附加赛事口径**：样本为%s真实比分；这些赛事没有公开赔率可用，概率为纯模型输出，"
+               "不与五大联赛概率横向比较。\n" % "、".join(cup_samples))
     pending = list(failed) + list(cup_skipped)
     if pending:
         md += "\n**未生成**\n\n" + "\n".join("- %s" % item for item in pending) + "\n"

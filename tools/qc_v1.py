@@ -15,6 +15,7 @@
 import argparse
 import collections
 import datetime as dt
+import glob
 import difflib
 import json
 import math
@@ -586,35 +587,106 @@ def r7_diff(seed, prev, cfg, rule):
 
 # ---------------------------------------------------------------- R8 简报
 
+_CUP_TEAM_CACHE = {}
+
+
+def cup_teams(cfg):
+    """杯赛队伍名单：杯赛不进伤停 seed，队名只能从杯赛模型里取，否则 R8 会误判成「队名不可识别」。"""
+    if "v" in _CUP_TEAM_CACHE:
+        return _CUP_TEAM_CACHE["v"]
+    out = set()
+    d = cfg.get("cup_model_dir")
+    for f in cfg.get("cup_team_files") or []:
+        path = os.path.join(d, f) if d else ""
+        if path and os.path.exists(path):
+            try:
+                out |= set(load_json(path).get("teams") or {})
+            except Exception:  # noqa: BLE001
+                continue
+    _CUP_TEAM_CACHE["v"] = out
+    return out
+
+
+def team_known(name, known):
+    """队名可比对：先全等，再容忍 AFC/FC/CF 这类前后缀（AFC Bournemouth = Bournemouth）。"""
+    if name in known:
+        return True
+    n = re.sub(r"^(AFC|FC|CF|SC|AS|AC|SV|VfB|VfL|1\.)\s+", "", name).strip()
+    if n in known:
+        return True
+    for k in known:
+        if len(k) >= 4 and (name.endswith(" " + k) or k.endswith(" " + name)) and abs(len(k) - len(name)) <= 6:
+            return True
+    return False
+
+
 def r8_brief(brief_path, seed, cfg, rule):
-    issues = []
+    """R8：简报场次与赛程一致、概率和、无占位。
+
+    brief_path 可以是单个文件，也可以是简报目录——杯赛简报常常提前一周写好，
+    只查 latest.md 会漏掉它们，所以目录模式下逐份查。
+    """
     if not brief_path or not os.path.exists(brief_path):
         rule.add("R8", "简报场次与赛程一致", False, [], pending=True, note="无简报文件")
         return
+    if os.path.isdir(brief_path):
+        skip = [s.lower() for s in cfg.get("brief_skip_patterns") or []]
+        files = [f for f in sorted(glob.glob(os.path.join(brief_path, "*.md")))
+                 if not any(s in os.path.basename(f).lower() for s in skip)]
+        skipped = [os.path.basename(f) for f in sorted(glob.glob(os.path.join(brief_path, "*.md")))
+                   if any(s in os.path.basename(f).lower() for s in skip)]
+        if not files:
+            rule.add("R8", "简报场次与赛程一致", False, [], pending=True, note="简报目录为空")
+            return
+        ok_all, issues, notes, total = True, [], [], 0
+        for f in files:
+            sub = Rules()
+            r8_one(f, seed, cfg, sub)
+            got = sub.data["R8"]
+            total += len(re.findall(r"^##\s+.+?vs", open(f, encoding="utf-8").read(), re.M))
+            if not got["pass"]:
+                ok_all = False
+                for i in got["issues"]:
+                    i["file"] = os.path.basename(f)
+                issues.extend(got["issues"])
+            notes.append("%s %s" % (os.path.basename(f), got["note"]))
+        rule.add("R8", "简报场次与赛程一致", ok_all, issues,
+                 note="%d 份简报 / %d 场；%s%s" % (len(files), total, "；".join(notes),
+                                                 ("；跳过样例：%s" % ",".join(skipped)) if skipped else ""))
+        return
+    return r8_one(brief_path, seed, cfg, rule)
+
+
+def r8_one(brief_path, seed, cfg, rule):
+    issues = []
     text = open(brief_path, encoding="utf-8").read()
     matches = re.findall(r"^##\s+(.+?)\s+vs\s+(.+?)（(.+?)，北京时间\s*(\d{2})-(\d{2})\s+(\d{2}:\d{2})）", text, re.M)
     if not matches:
         issues.append({"field": "matches", "actual": "解析不到场次", "expected": "至少 1 场", "cause": "文本抽取错误"})
     today = now_cst()
-    known = set(cfg["known_teams"])
+    known = set(cfg["known_teams"]) | cup_teams(cfg)
     for home, away, league, mm, dd, hhmm in matches:
         for t in (home.strip(), away.strip()):
-            if t not in known and t not in {i["team"] for i in seed.get("items") or []}:
+            seed_teams = {i["team"] for i in seed.get("items") or []}
+            if not team_known(t, known) and not team_known(t, seed_teams):
                 issues.append({"team": t, "field": "team", "actual": t, "expected": "可识别队名", "cause": "队名不可识别"})
         try:
             kd = dt.datetime(today.year, int(mm), int(dd), int(hhmm[:2]), int(hhmm[3:]), tzinfo=CST)
         except ValueError:
             issues.append({"field": "kickoff", "actual": "%s-%s %s" % (mm, dd, hhmm), "expected": "合法时间", "cause": "赛程抓取错误"})
             continue
-        if (kd.date() - today.date()).days > cfg["brief_window_days"] or (kd.date() - today.date()).days < 0:
-            issues.append({"field": "kickoff", "actual": str(kd.date()), "expected": "未来 %d 天内" % cfg["brief_window_days"],
+        is_cup = any(k.lower() in league.lower() for k in cfg.get("cup_keywords") or [])
+        win = cfg.get("cup_window_days", cfg["brief_window_days"]) if is_cup else cfg["brief_window_days"]
+        if (kd.date() - today.date()).days > win or (kd.date() - today.date()).days < 0:
+            issues.append({"field": "kickoff", "actual": str(kd.date()), "expected": "未来 %d 天内（%s）" % (win, "杯赛" if is_cup else "联赛"),
                            "cause": "赛程抓取错误"})
     blocks = re.split(r"^##\s+", text, flags=re.M)[1:]
     for blk in blocks:
         title = blk.splitlines()[0]
         vals = []
         for key in ("主胜", "平局", "客胜"):
-            m = re.search(key + r"\s*([\d.]+)%", blk)
+            # 允许「主胜，概率为 42.7%」这类换写法：键与数字之间最多隔 12 个非数字字符
+            m = re.search(key + r"[^%\d]{0,12}([\d.]+)%", blk)
             vals.append(float(m.group(1)) if m else None)
         if None in vals:
             issues.append({"field": "prob", "actual": "缺 " + "/".join(k for k, v in zip(("主胜", "平局", "客胜"), vals) if v is None),
@@ -701,6 +773,9 @@ def main(argv=None):
                                   i.get("actual", "-"), i.get("expected", "-"), i.get("cause", "-")))
                 if len(r["issues"]) > 8:
                     lines.append("  …… %s 另有 %d 条" % (rid, len(r["issues"]) - 8))
+    if report["trust"] == "trusted":
+        for rid, r in sorted(rules.data.items()):
+            lines.append("  · %s %s：%s" % (rid, r["name"], r["note"] or "通过"))
     nm = obs.get("note_missing") or []
     if nm:
         total = sum(len(x["players"]) for x in nm)

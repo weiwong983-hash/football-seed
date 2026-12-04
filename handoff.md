@@ -17,6 +17,18 @@
 
 ## 2026-12-04
 
+### 11:20 主导（推送权收回：发布闸门脚本上线）
+
+- 分工落地：抓取侧从今天起只跑 `refresh.py --dry` 与 `football-brief.py --dry`（只在本地产出），**推送统一由质检侧执行**；08:30 那条「每日战报」任务已改成三段：伤停 `--dry` → 简报 `--dry` → `tools/daily_publish.py`
+- 新增 `tools/daily_publish.py`（发布闸门）：
+  1. 先 `git fetch` 取远端上一版，作为 R7 的对比基准
+  2. 跑 `qc_v1.py`（P0 三闸 + R1~R8），目录模式查全部简报
+  3. 只有 `trust=trusted` 才把 `lineup_seed.json`、`briefs/*.md`、`qc/qc_report_<ver>.json`、handoff 一起 commit & push；不通过退出码 1、P0 拦截退出码 2，都不推
+  4. 支持 `--no-push` 演练；远端已同版时直接报「无需推送」
+- 演练结果：`--no-push` 跑通，trust=trusted，识别出应入库的简报 3 份、种子同版未重复入库
+- 顺带同步：`briefs/2026-12-03.md` 更新到最新版本，`briefs/2026-12-08.md`、`briefs/2026-12-09.md` 两份杯赛简报首次入库（此前只在云主机，App 侧拿不到）；不想让 App 展示杯赛的话说一声，我从仓库撤掉
+- 质检器补一个小坑：`cache/` 目录不存在时直接崩，改为自动创建（`tools/qc_v1.py`）
+
 ### 10:35 主导（401 放行 + 杯赛质检口径）
 
 - 本轮数据（已在线）：seed `2026120401` / 73 队 / 13,193 B，`availability.json` 同步；**与 307 逐字段完全相同（0 差异）**，只有 version 与 updatedAt 变了——今天的抓取结论和昨天一致，R7 报「新增 0、消失 0、变动 0」是对的，不是漏检

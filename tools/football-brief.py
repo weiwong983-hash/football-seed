@@ -265,10 +265,6 @@ def fixtures(conf, days=2, now=None):
 CUP_SOURCES = [
     ("欧冠", "uefa.champions", "ucl"),
     ("欧联杯", "uefa.europa", "europa"),
-    ("英冠", "eng.2", "eng2"),
-    ("西乙", "esp.2", "esp2"),
-    ("日职", "jpn.1", "jpn1"),
-    ("巴西甲", "bra.1", "bra1"),
 ]
 CUP_CALIBER = {
     "ucl": {"kind": "杯赛", "sample": "欧冠近三季 502 场", "full": "近三季欧冠 502 场真实比分训练"},

@@ -1,6 +1,6 @@
 {
-  "version": 2026120307,
-  "updatedAt": "2026-12-03T09:07:06.000Z",
+  "version": 2026120401,
+  "updatedAt": "2026-12-04T00:38:50.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [

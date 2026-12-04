@@ -680,9 +680,9 @@ def injury_block(availability, home_label, away_label):
         out[side] = {
             "队名": label,
             "进攻": (("%+.1f%%" % (attack * 100)) if abs(attack) > 1e-9 else "无调整"),
-            "进攻方向": ("进球预期上升" if attack > 0.01 else ("进球预期下降" if attack < -0.01 else "")),
+            "进攻方向": ("进球预期上升" if attack > 1e-6 else ("进球预期下降" if attack < -1e-6 else "")),
             "防守": (("%+.1f%%" % (defense * 100)) if abs(defense) > 1e-9 else "无调整"),
-            "防守方向": ("失球预期上升" if defense > 0.01 else ("失球预期下降" if defense < -0.01 else "")),
+            "防守方向": ("失球预期上升" if defense > 1e-6 else ("失球预期下降" if defense < -1e-6 else "")),
             "综合": lean,
         }
     return out

@@ -1,0 +1,173 @@
+{
+  "version": 4,
+  "trainedAt": "2026-12-04T04:15:51.684Z",
+  "config": {
+    "halfLifeDays": 730,
+    "regularization": 0.03,
+    "iterations": 900,
+    "learningRate": 0.04,
+    "xgWeight": 0,
+    "maxGoals": 10,
+    "marketWeight": 0
+  },
+  "league": {
+    "mu": 0.04822021628034825,
+    "homeAdvantage": 0.33140143971677377,
+    "rho": -0.01499999999999993,
+    "restCoefficient": -0.07709940573791053,
+    "averageRestDays": 7.733919736118747,
+    "averageGoalsPerMatch": 2.5373781148429035,
+    "firstMatchDate": "2024-04-13",
+    "lastMatchDate": "2026-11-29",
+    "matches": 923,
+    "teams": 27,
+    "xgMatches": 0,
+    "xgCoverage": 0,
+    "xgWeight": 0,
+    "neutralMatches": 0,
+    "marketWeight": 0
+  },
+  "teams": {
+    "Athletico-PR": {
+      "attack": 0.10363834155372008,
+      "defense": 0.017070719921687356
+    },
+    "Atlético Goianiense": {
+      "attack": -0.18273149287829762,
+      "defense": -0.08514889818720205
+    },
+    "Atlético-MG": {
+      "attack": -0.023112223824479982,
+      "defense": 0.08144858083957676
+    },
+    "Bahia": {
+      "attack": 0.07590466519436466,
+      "defense": -0.007039019638095458
+    },
+    "Botafogo": {
+      "attack": 0.09226502877291654,
+      "defense": 0.14726913511869652
+    },
+    "Ceará": {
+      "attack": -0.14462522670676103,
+      "defense": 0.14561976605108845
+    },
+    "Chapecoense": {
+      "attack": -0.12169026692336404,
+      "defense": -0.22834230369977881
+    },
+    "Corinthians": {
+      "attack": 0.03823679326947656,
+      "defense": 0.08597678381986208
+    },
+    "Coritiba": {
+      "attack": -0.013611301598729773,
+      "defense": -0.09513910245715759
+    },
+    "Criciúma": {
+      "attack": -0.03819359489492663,
+      "defense": -0.16489032366078193
+    },
+    "Cruzeiro": {
+      "attack": 0.15351372043235764,
+      "defense": 0.0891764410768448
+    },
+    "Cuiabá": {
+      "attack": -0.21592671862403176,
+      "defense": 0.0006710350394029615
+    },
+    "Flamengo": {
+      "attack": 0.39076449358134424,
+      "defense": 0.26135816013130697
+    },
+    "Fluminense": {
+      "attack": 0.02457362650456084,
+      "defense": 0.1776927608940466
+    },
+    "Fortaleza": {
+      "attack": 0.0065087366233546945,
+      "defense": 0.004446849104887446
+    },
+    "Grêmio": {
+      "attack": -0.04315538484344286,
+      "defense": 0.021440098578936684
+    },
+    "Internacional": {
+      "attack": 0.03664968655412868,
+      "defense": -0.029009615357587535
+    },
+    "Juventude": {
+      "attack": -0.10300508530100491,
+      "defense": -0.21717859402190806
+    },
+    "Mirassol": {
+      "attack": 0.03274670302337131,
+      "defense": 0.11561848775876886
+    },
+    "Palmeiras": {
+      "attack": 0.22813006817171472,
+      "defense": 0.3238570725948899
+    },
+    "Red Bull Bragantino": {
+      "attack": -0.029622743178633674,
+      "defense": 0.0048406661592341185
+    },
+    "Remo": {
+      "attack": -0.0834382305734738,
+      "defense": -0.20187018969078083
+    },
+    "Santos": {
+      "attack": 0.09183797623513834,
+      "defense": -0.06294949852321735
+    },
+    "Sport": {
+      "attack": -0.23850708507283785,
+      "defense": -0.27936606730893704
+    },
+    "São Paulo": {
+      "attack": -0.041132085799231555,
+      "defense": 0.07394662118651997
+    },
+    "Vasco da Gama": {
+      "attack": 0.07230597356519163,
+      "defense": -0.11579859941836958
+    },
+    "Vitória": {
+      "attack": -0.06832437326242514,
+      "defense": -0.06370096631193334
+    }
+  },
+  "calibration": null,
+  "marketBlend": {
+    "method": "market-prior-holdout",
+    "status": "insufficient-samples",
+    "weight": 0,
+    "samples": 0,
+    "oddsSource": "pre-match",
+    "validationFrom": "2026-05-30",
+    "validationTo": "2026-11-29"
+  },
+  "xgSelection": {
+    "method": "time-holdout",
+    "samples": 923,
+    "xgMatches": 0,
+    "xgCoverage": 0,
+    "minimumMatches": 80,
+    "minimumCoverage": 0.2,
+    "status": "insufficient-coverage",
+    "weight": 0,
+    "reason": "xG 覆盖 0.0%，低于自动启用阈值 20%"
+  },
+  "meta": {
+    "leagueId": "bra1",
+    "leagueName": "巴西甲",
+    "englishName": "Brazilian Serie A",
+    "country": "巴西",
+    "code": "BRA",
+    "type": "cup",
+    "source": "local",
+    "dataSha256": null,
+    "dataAsOf": null,
+    "resultCutoff": null
+  }
+}

@@ -811,23 +811,34 @@ def r8_one(brief_path, seed, cfg, rule):
         pair = re.match(r"^([^（(]+)", title)
         names = [x.strip() for x in re.split(r"\s+vs\s+|\s+对\s+", (pair.group(1) if pair else title)) if x.strip()]
         sides = [(rev_zh.get(n) or "", "主" if i == 0 else "客") for i, n in enumerate(names[:2])]
-        # 伤停行按「；」切段，先剥掉「伤停：」前缀再取队名，避免把前缀吃进队名后静默跳过
+        # 伤停行按「；」切段；每段以队名开头，段内分别抓进攻、防守（防守/失球预期）幅度。
+        # 队名与标签之间隔着逗号和上一项说明，不能用「队名+标签」连续正则，否则第二段标签匹配不到队名。
+        # 只在伤停行内切段，避免被结论/背离行里的分号打乱段边界。
         mentioned = set()
-        for seg in re.split(r"[；;]", blk):
+        inj_line = next((ln for ln in blk.splitlines() if ln.startswith("伤停：")), "")
+        for seg in re.split(r"[；;]", inj_line):
             seg = re.sub(r"^[^：:]{0,6}[：:]", "", seg.strip())
-            for label, field, key in (("进攻", "attack", "attack"), ("防守", "defence", "defence")):
-                for tm, val in re.findall(r"([^\s，。；、：:]{2,12})\s*" + label + r"\s*([+-][\d.]+)%", seg):
-                    en = rev_zh.get(tm)
-                    it = seed_map.get(en or "")
-                    if not it:
-                        issues.append({"team": tm, "field": "injury_" + field, "actual": tm,
-                                       "expected": "队名可映射到种子", "cause": "伤停队名不可识别"})
-                        continue
-                    mentioned.add(en)
-                    exp = (float(it.get(key) or 1.0) - 1) * 100
-                    if abs(float(val) - exp) > 0.6:
-                        issues.append({"team": tm, "field": "injury_" + field, "actual": "%+.1f%%" % float(val),
-                                       "expected": "%+.1f%%" % exp, "cause": "伤停幅度与种子不符"})
+            tm_cn = next((n for n in names if seg.startswith(n)), None)
+            if not tm_cn:
+                continue
+            en = rev_zh.get(tm_cn) or ""
+            it = seed_map.get(en)
+            if not it:
+                continue
+            ma = re.search(r"进攻\s+([+-][\d.]+)%", seg)
+            if ma:
+                mentioned.add(en)
+                exp = (float(it.get("attack") or 1.0) - 1) * 100
+                if abs(float(ma.group(1)) - exp) > 0.6:
+                    issues.append({"team": tm_cn, "field": "injury_attack", "actual": "%+.1f%%" % float(ma.group(1)),
+                                   "expected": "%+.1f%%" % exp, "cause": "伤停幅度与种子不符"})
+            md = re.search(r"(?:防守|失球预期)\s+([+-][\d.]+)%", seg)
+            if md:
+                mentioned.add(en)
+                exp = (float(it.get("defence") or 1.0) - 1) * 100
+                if abs(float(md.group(1)) - exp) > 0.6:
+                    issues.append({"team": tm_cn, "field": "injury_defence", "actual": "%+.1f%%" % float(md.group(1)),
+                                   "expected": "%+.1f%%" % exp, "cause": "伤停幅度与种子不符"})
         # 种子里有实质伤停、简报却整队没提 → 简报多半是按旧种子生成的，直接拦
         for name_en, side in sides:
             it = seed_map.get(name_en)

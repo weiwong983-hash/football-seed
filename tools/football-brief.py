@@ -662,7 +662,8 @@ def score_block(prediction, fav_outcome):
 
 
 def injury_block(availability, home_label, away_label):
-    """攻防调整 → 人话：正 attack 进球更多，正 defence 失球更多（因子乘在对手 λ 上）。"""
+    """攻防调整 → 人话：正 attack 进球更多；正 defence 失球更多（因子乘在对手 λ 上）。
+    防守侧主词用「失球预期」，避免把 +% 误读成防守加成。"""
     out = {}
     for side, label, other in (("home", home_label, away_label), ("away", away_label, home_label)):
         adj = availability.get(side) or {}
@@ -681,8 +682,8 @@ def injury_block(availability, home_label, away_label):
             "队名": label,
             "进攻": (("%+.1f%%" % (attack * 100)) if abs(attack) > 1e-9 else "无调整"),
             "进攻方向": ("进球预期上升" if attack > 1e-6 else ("进球预期下降" if attack < -1e-6 else "")),
-            "防守": (("%+.1f%%" % (defense * 100)) if abs(defense) > 1e-9 else "无调整"),
-            "防守方向": ("失球预期上升" if defense > 1e-6 else ("失球预期下降" if defense < -1e-6 else "")),
+            "失球预期": (("%+.1f%%" % (defense * 100)) if abs(defense) > 1e-9 else "无调整"),
+            "防守定性": ("防守削弱" if defense > 1e-6 else ("防守加固" if defense < -1e-6 else "")),
             "综合": lean,
         }
     return out
@@ -781,7 +782,7 @@ def brief_input(game, prediction):
         if not item:
             continue
         detail = []
-        for key, note in (("进攻", "进攻方向"), ("防守", "防守方向")):
+        for key, note in (("进攻", "进攻方向"), ("失球预期", "防守定性")):
             value = item[key]
             if value == "无调整":
                 detail.append("%s 无调整" % key)

@@ -577,10 +577,13 @@ def r6_version(seed, prev, remote, rule):
     if pv is not None and isinstance(sv, int) and isinstance(pv, int) and sv < pv:
         issues.append({"field": "version", "actual": str(sv), "expected": ">= %d（不回退）" % pv, "cause": "版本回退"})
     if remote is not None and remote != seed:
-        diffs = [k for k in ("version", "items") if remote.get(k) != seed.get(k)]
-        if diffs:
-            issues.append({"field": ",".join(diffs), "actual": "本地与远端不一致",
-                           "expected": "逐字段一致", "cause": "版本同步错误"})
+        # 远端处于「上一版」是正常状态（本版还没入库）；只有远端既不是本版也不是上一版，
+        # 才说明仓库被人抢先改成了第三个版本，这时才报同步错误。
+        if not (prev is not None and remote == prev):
+            diffs = [k for k in ("version", "items") if remote.get(k) != seed.get(k)]
+            if diffs:
+                issues.append({"field": ",".join(diffs), "actual": "远端既非本版也非上一版（v%s）" % rv,
+                               "expected": "远端 == 本版 或 == 上一版", "cause": "版本同步错误"})
     # 版本号 ↔ updatedAt 对账：version=YYYYMMDDNN，日期段须与 updatedAt 的 CST 日期一致
     upd = str(seed.get("updatedAt") or "")
     m = re.match(r"^(\d{4})(\d{2})(\d{2})\d{2}$", str(sv or ""))

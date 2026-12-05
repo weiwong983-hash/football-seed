@@ -1,11 +1,11 @@
 {
-  "version": 2026120501,
-  "updatedAt": "2026-12-05T00:57:56.000Z",
+  "version": 2026120502,
+  "updatedAt": "2026-12-05T01:58:26.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
     {
-      "team": "AC Milan",
+      "team": "Milan",
       "attack": 0.87,
       "defence": 1.1,
       "note": "伤停：A. Saelemaekers 伤缺；L. Modrić 伤缺；M. Gabbia 伤缺；S. Chukwueze 伤缺"
@@ -35,7 +35,7 @@
       "note": "伤停：G. Raspadori 伤缺；M. Carnesecchi 伤缺"
     },
     {
-      "team": "Athletic Club",
+      "team": "Ath Bilbao",
       "attack": 0.94,
       "defence": 1.02,
       "note": "伤停：Gorka Guruzeta 伤缺；Unai Eguíluz 伤缺"
@@ -65,7 +65,7 @@
       "note": "伤停：F. de Jong 伤缺；Lamine Yamal 伤缺；Marc Bernal 伤缺；R. Bardghji 伤缺；X. Espart 伤缺"
     },
     {
-      "team": "Bayer Leverkusen",
+      "team": "Leverkusen",
       "attack": 0.78,
       "defence": 1.09,
       "note": "伤停：K. Eichhorn 伤缺；Lucas Vázquez 伤缺；M. Terrier 伤缺；R. Andrich 伤缺；T. Oermann 伤缺；V. Boniface 伤缺"
@@ -83,7 +83,7 @@
       "note": "伤停：E. Holm 伤缺；O. El Azzouzi 伤缺；U. Happonen 伤缺"
     },
     {
-      "team": "Borussia Dortmund",
+      "team": "Dortmund",
       "attack": 0.86,
       "defence": 1.07,
       "note": "伤停：A. Meyer 伤缺；E. Can 伤缺；G. Konstantelias 伤缺；J. Lerma 伤缺；K. Karetsas 伤缺；M. Sabitzer 伤缺"
@@ -185,7 +185,7 @@
       "note": "伤停：Christantus Uche 伤缺；Orel Johnson Mangala 停赛"
     },
     {
-      "team": "Hamburger SV",
+      "team": "Hamburg",
       "attack": 0.75,
       "defence": 1.05,
       "note": "伤停：A. Sambi Lokonga 伤缺；B. Nadir 伤缺；Kofi Jeremy Amoako 伤缺；M. Muheim 伤缺；N. Capaldo 伤缺；N. Remberg 伤缺"
@@ -227,7 +227,7 @@
       "note": "伤停：Danilo Veiga 停赛；I. Ilić 伤缺；S. Pierotti 伤缺"
     },
     {
-      "team": "Leeds United",
+      "team": "Leeds",
       "attack": 0.97,
       "defence": 1.0,
       "note": "伤停：Mateo Joseph 伤缺"
@@ -305,7 +305,7 @@
       "note": "伤停：A. Buongiorno 伤缺；A. Meret 伤缺；A. Vergara 伤缺；K. De Bruyne 伤缺；Luca Marianucci 伤缺；S. Lobotka 伤缺"
     },
     {
-      "team": "Newcastle United",
+      "team": "Newcastle",
       "attack": 1.0,
       "defence": 1.02,
       "note": "伤停：Ewen Jaouen 伤缺"

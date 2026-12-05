@@ -30,6 +30,7 @@ CST = dt.timezone(dt.timedelta(hours=8))
 LEVEL2ZH = {"high": "高", "medium": "中", "low": "低"}
 _ZH = {}
 GAPS = []  # 缺数据只标注，不补数
+CALIBER = []  # 种子队名与 ESPN 口径不一致（只标注，不改数据）
 
 
 def load_zh():
@@ -45,10 +46,11 @@ def load_zh():
         except ValueError:
             data = {}
     cn = data.get("cn") or {}
+    alias = data.get("alias") or {}
     rev = {}
     for en, zh in cn.items():
         rev.setdefault(zh, en)
-    _ZH = {"cn": cn, "rev": rev}
+    _ZH = {"cn": cn, "rev": rev, "alias": alias, "canonical": set(cn)}
     return _ZH
 
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/teams/{tid}/roster"
@@ -772,16 +774,44 @@ def r8_one(brief_path, seed, cfg, rule):
                 issues.append({"field": "scoreline", "actual": "%d-%d（%s）" % (h, a, actual_dir),
                                "expected": "与结论方向一致（%s）" % fav_label,
                                "cause": "首推比分与方向矛盾", "team": title[:40]})
-        seed_map = {i["team"]: i for i in seed.get("items") or []}
-        for label, field, key in (("进攻", "attack", "attack"), ("防守", "defence", "defence")):
-            for tm, val in re.findall(r"([^\s，。；、]{2,12})\s*" + label + r"\s*([+-][\d.]+)%", blk):
-                it = seed_map.get(rev_zh.get(tm) or "")
-                if not it:
-                    continue
-                exp = (float(it.get(key) or 1.0) - 1) * 100
-                if abs(float(val) - exp) > 0.6:
-                    issues.append({"team": tm, "field": "injury_" + field, "actual": "%+.1f%%" % float(val),
-                                   "expected": "%+.1f%%" % exp, "cause": "伤停幅度与种子不符"})
+        seed_map = {}
+        for it in seed.get("items") or []:
+            nm_seed = it["team"]
+            seed_map[nm_seed] = it
+            canon = (load_zh()["alias"].get(nm_seed) or nm_seed)
+            seed_map.setdefault(canon, it)
+        pair = re.match(r"^([^（(]+)", title)
+        names = [x.strip() for x in re.split(r"\s+vs\s+|\s+对\s+", (pair.group(1) if pair else title)) if x.strip()]
+        sides = [(rev_zh.get(n) or "", "主" if i == 0 else "客") for i, n in enumerate(names[:2])]
+        # 伤停行按「；」切段，先剥掉「伤停：」前缀再取队名，避免把前缀吃进队名后静默跳过
+        mentioned = set()
+        for seg in re.split(r"[；;]", blk):
+            seg = re.sub(r"^[^：:]{0,6}[：:]", "", seg.strip())
+            for label, field, key in (("进攻", "attack", "attack"), ("防守", "defence", "defence")):
+                for tm, val in re.findall(r"([^\s，。；、：:]{2,12})\s*" + label + r"\s*([+-][\d.]+)%", seg):
+                    en = rev_zh.get(tm)
+                    it = seed_map.get(en or "")
+                    if not it:
+                        issues.append({"team": tm, "field": "injury_" + field, "actual": tm,
+                                       "expected": "队名可映射到种子", "cause": "伤停队名不可识别"})
+                        continue
+                    mentioned.add(en)
+                    exp = (float(it.get(key) or 1.0) - 1) * 100
+                    if abs(float(val) - exp) > 0.6:
+                        issues.append({"team": tm, "field": "injury_" + field, "actual": "%+.1f%%" % float(val),
+                                       "expected": "%+.1f%%" % exp, "cause": "伤停幅度与种子不符"})
+        # 种子里有实质伤停、简报却整队没提 → 简报多半是按旧种子生成的，直接拦
+        for name_en, side in sides:
+            it = seed_map.get(name_en)
+            if not it or name_en in mentioned:
+                continue
+            if it.get("team") != name_en:
+                continue  # 种子名与 ESPN 名不一致：属种子口径问题，记缺口不判简报
+            if abs(float(it.get("attack") or 1.0) - 1) > 0.005 or abs(float(it.get("defence") or 1.0) - 1) > 0.005:
+                issues.append({"team": name_en, "field": "injury_missing", "actual": "伤停行未提及",
+                               "expected": "种子有伤停（进攻 %+.1f%%／防守 %+.1f%%）" % (
+                                   (float(it.get("attack") or 1.0) - 1) * 100, (float(it.get("defence") or 1.0) - 1) * 100),
+                               "cause": "伤停漏写（疑似旧种子生成的简报）"})
     for kw in ("示例", "占位", "TODO", "xxx"):
         if kw.lower() in text.lower():
             issues.append({"field": "placeholder", "actual": kw, "expected": "无占位文本", "cause": "模板残留"})
@@ -801,6 +831,7 @@ def main(argv=None):
     ap.add_argument("--cache", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache"))
     args = ap.parse_args(argv)
     GAPS.clear()
+    del CALIBER[:]
 
     cfg = load_json(os.path.join(os.path.dirname(os.path.abspath(__file__)), "qc_config.json"))
     seed = load_json(args.seed)
@@ -826,6 +857,17 @@ def main(argv=None):
         r5_dupes(avail, rules)
         r6_version(seed, prev, remote, rules)
         r7_diff(seed, prev, cfg, rules)
+        zhmap = load_zh()
+        seen_cal = set()
+        for it in seed.get("items") or []:
+            nm_seed = it["team"]
+            if nm_seed in zhmap["canonical"]:
+                continue  # 与 ESPN 短名完全一致才算能命中；alias 只用于展示，模型不做别名解析
+            if nm_seed in seen_cal:
+                continue
+            seen_cal.add(nm_seed)
+            CALIBER.append({"team": nm_seed,
+                            "issue": "种子队名不在 ESPN 队名表内（ESPN 用短名），模型按 ESPN 名精确匹配 availability，该条伤停很可能未生效"})
         r8_brief(args.brief, seed, cfg, rules)
         bad = rules.failed()
         pend = rules.pending_rules()
@@ -835,6 +877,7 @@ def main(argv=None):
                   "rules": [rules.data[k] for k in sorted(rules.data)],
                   "observations": obs, "log": log,
                   "gaps": GAPS,
+                  "seedGaps": CALIBER,
                   "summary": {"total": len(rules.data), "passed": sum(1 for v in rules.data.values() if v["pass"]),
                               "failed": len(bad), "pending": len(pend),
                               "issueCount": sum(len(v["issues"]) for v in rules.data.values())}}
@@ -870,6 +913,12 @@ def main(argv=None):
         lines.append("观察：%d 队备注未列全共 %d 人（不在规则判定内，仅提示展示层）" % (len(nm), total))
         for x in nm[:6]:
             lines.append("  · %s 缺 %d 人：%s" % (x["team"], len(x["players"]), ",".join(x["players"][:3])))
+    if CALIBER:
+        seen=set()
+        uniq=[c for c in CALIBER if not (c["team"] in seen or seen.add(c["team"]))]
+        lines.append("种子口径缺口（只标注，不改数据）：%d 条" % len(uniq))
+        for c in uniq[:6]:
+            lines.append("  · %s：%s" % (c["team"], c["issue"]))
     lines.append("缺口（只标注，不补数、不绕验证）：%d 场" % len(GAPS))
     for g in GAPS[:8]:
         lines.append("  · %s：%s" % (g["match"], g["gap"]))

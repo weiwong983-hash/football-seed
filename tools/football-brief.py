@@ -4,12 +4,12 @@
 赛前简报（云主机版，纯标准库）
 
 流程：ESPN 公开赛程 → 只留五大联赛对阵 → 逐场跑模型（node cli predict --json）
-     → LLM 把结构化结论润色成中文简报 → 写 briefs/*.md → 推 GitHub
+     → LLM 把结构化结论润色成中文简报 → 写 briefs/*.md（推送由质检侧统一执行）
 
 用法:
-  python3 football-brief.py             # 默认取未来 36 小时内的比赛
-  python3 football-brief.py --dry        # 只生成，不推送
-  python3 football-brief.py --date 20261205   # 指定 UTC 日期（手动补跑）
+  python3 football-brief.py --dry        # 只生成本地文件（唯一允许的运行方式）
+  python3 football-brief.py --dry --date 20261205   # 指定 UTC 日期（手动补跑）
+  说明：不带 --dry 会被拦截并退出 2；简报推送唯一入口是 tools/daily_publish.py。
 """
 
 import base64
@@ -878,6 +878,12 @@ def github_put(path, text, message, token):
 
 def main():
     dry = "--dry" in sys.argv
+    # 自 2026-12-05 起：简报推送唯一入口是 tools/daily_publish.py（质检通过后统一推送）。
+    # 本脚本不再直连 GitHub API，只允许 --dry 生成，避免绕过质检闸门。
+    if not dry:
+        log("[拦截] 未带 --dry：简报推送已收归 tools/daily_publish.py，本脚本拒绝运行直推。")
+        log("       请改用 --dry 只生成，由质检推送侧在质检通过后发布。")
+        return 2
     conf = load_env()
     log("=== 简报开始 ===")
 
@@ -976,17 +982,7 @@ def main():
         fh.write(md)
     log("已写出 %s（%d 场）" % (date_path, len(payloads)))
 
-    if dry:
-        log("--dry 模式，不推送")
-        return 0
-
-    token = conf.get("GITHUB_TOKEN", "")
-    if not token:
-        log("缺少 GITHUB_TOKEN")
-        return 1
-    sha1 = github_put("briefs/%s.md" % day, md, "brief %s" % day, token)
-    sha2 = github_put("briefs/latest.md", md, "brief latest", token)
-    log("已推送 briefs/%s.md (%s) 与 briefs/latest.md (%s)" % (day, sha1, sha2))
+    log("--dry 模式，不推送")
     log("=== 简报结束 ===")
     return 0
 

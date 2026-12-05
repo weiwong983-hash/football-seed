@@ -1,0 +1,1593 @@
+{
+ "season": "2026-27",
+ "source": "ESPN standings (current season)",
+ "updatedAt": "2026-12-05T09:56:22+08:00",
+ "leagues": {
+  "epl": {
+   "espnSlug": "eng.1",
+   "nameZh": "英超",
+   "teams": [
+    {
+     "id": "359",
+     "displayName": "Arsenal",
+     "abbr": "ARS",
+     "rank": 1,
+     "points": 30.0,
+     "played": 13.0,
+     "seedNames": [
+      "Arsenal"
+     ]
+    },
+    {
+     "id": "382",
+     "displayName": "Manchester City",
+     "abbr": "MNC",
+     "rank": 2,
+     "points": 26.0,
+     "played": 13.0,
+     "seedNames": [
+      "Manchester City"
+     ]
+    },
+    {
+     "id": "364",
+     "displayName": "Liverpool",
+     "abbr": "LIV",
+     "rank": 3,
+     "points": 25.0,
+     "played": 13.0,
+     "seedNames": [
+      "Liverpool"
+     ]
+    },
+    {
+     "id": "331",
+     "displayName": "Brighton & Hove Albion",
+     "abbr": "BHA",
+     "rank": 4,
+     "points": 23.0,
+     "played": 13.0,
+     "seedNames": [
+      "Brighton"
+     ]
+    },
+    {
+     "id": "349",
+     "displayName": "AFC Bournemouth",
+     "abbr": "BOU",
+     "rank": 5,
+     "points": 22.0,
+     "played": 13.0,
+     "seedNames": [
+      "Bournemouth"
+     ]
+    },
+    {
+     "id": "337",
+     "displayName": "Brentford",
+     "abbr": "BRE",
+     "rank": 6,
+     "points": 21.0,
+     "played": 13.0,
+     "seedNames": []
+    },
+    {
+     "id": "357",
+     "displayName": "Leeds United",
+     "abbr": "LEE",
+     "rank": 7,
+     "points": 20.0,
+     "played": 13.0,
+     "seedNames": [
+      "Leeds United"
+     ]
+    },
+    {
+     "id": "367",
+     "displayName": "Tottenham Hotspur",
+     "abbr": "TOT",
+     "rank": 8,
+     "points": 19.0,
+     "played": 13.0,
+     "seedNames": [
+      "Tottenham Hotspur"
+     ]
+    },
+    {
+     "id": "363",
+     "displayName": "Chelsea",
+     "abbr": "CHE",
+     "rank": 9,
+     "points": 19.0,
+     "played": 13.0,
+     "seedNames": [
+      "Chelsea"
+     ]
+    },
+    {
+     "id": "361",
+     "displayName": "Newcastle United",
+     "abbr": "NEW",
+     "rank": 10,
+     "points": 19.0,
+     "played": 13.0,
+     "seedNames": [
+      "Newcastle United"
+     ]
+    },
+    {
+     "id": "306",
+     "displayName": "Hull City",
+     "abbr": "HUL",
+     "rank": 11,
+     "points": 18.0,
+     "played": 13.0,
+     "seedNames": []
+    },
+    {
+     "id": "362",
+     "displayName": "Aston Villa",
+     "abbr": "AVL",
+     "rank": 12,
+     "points": 18.0,
+     "played": 13.0,
+     "seedNames": [
+      "Aston Villa"
+     ]
+    },
+    {
+     "id": "368",
+     "displayName": "Everton",
+     "abbr": "EVE",
+     "rank": 13,
+     "points": 17.0,
+     "played": 13.0,
+     "seedNames": []
+    },
+    {
+     "id": "388",
+     "displayName": "Coventry City",
+     "abbr": "COV",
+     "rank": 14,
+     "points": 15.0,
+     "played": 13.0,
+     "seedNames": []
+    },
+    {
+     "id": "393",
+     "displayName": "Nottingham Forest",
+     "abbr": "NFO",
+     "rank": 15,
+     "points": 13.0,
+     "played": 13.0,
+     "seedNames": [
+      "Nottingham Forest"
+     ]
+    },
+    {
+     "id": "370",
+     "displayName": "Fulham",
+     "abbr": "FUL",
+     "rank": 16,
+     "points": 12.0,
+     "played": 13.0,
+     "seedNames": [
+      "Fulham"
+     ]
+    },
+    {
+     "id": "373",
+     "displayName": "Ipswich Town",
+     "abbr": "IPS",
+     "rank": 17,
+     "points": 12.0,
+     "played": 13.0,
+     "seedNames": []
+    },
+    {
+     "id": "366",
+     "displayName": "Sunderland",
+     "abbr": "SUN",
+     "rank": 18,
+     "points": 9.0,
+     "played": 13.0,
+     "seedNames": [
+      "Sunderland"
+     ]
+    },
+    {
+     "id": "360",
+     "displayName": "Manchester United",
+     "abbr": "MAN",
+     "rank": 19,
+     "points": 8.0,
+     "played": 13.0,
+     "seedNames": [
+      "Manchester United"
+     ]
+    },
+    {
+     "id": "384",
+     "displayName": "Crystal Palace",
+     "abbr": "CRY",
+     "rank": 20,
+     "points": 7.0,
+     "played": 13.0,
+     "seedNames": [
+      "Crystal Palace"
+     ]
+    }
+   ]
+  },
+  "laliga": {
+   "espnSlug": "esp.1",
+   "nameZh": "西甲",
+   "teams": [
+    {
+     "id": "83",
+     "displayName": "Barcelona",
+     "abbr": "BAR",
+     "rank": 1,
+     "points": 42.0,
+     "played": 15.0,
+     "seedNames": [
+      "Barcelona"
+     ]
+    },
+    {
+     "id": "86",
+     "displayName": "Real Madrid",
+     "abbr": "RMA",
+     "rank": 2,
+     "points": 36.0,
+     "played": 15.0,
+     "seedNames": [
+      "Real Madrid"
+     ]
+    },
+    {
+     "id": "1068",
+     "displayName": "Atlético Madrid",
+     "abbr": "ATM",
+     "rank": 3,
+     "points": 34.0,
+     "played": 15.0,
+     "seedNames": [
+      "Atletico Madrid"
+     ]
+    },
+    {
+     "id": "244",
+     "displayName": "Real Betis",
+     "abbr": "BET",
+     "rank": 4,
+     "points": 27.0,
+     "played": 14.0,
+     "seedNames": []
+    },
+    {
+     "id": "243",
+     "displayName": "Sevilla",
+     "abbr": "SEV",
+     "rank": 5,
+     "points": 22.0,
+     "played": 14.0,
+     "seedNames": [
+      "Sevilla"
+     ]
+    },
+    {
+     "id": "89",
+     "displayName": "Real Sociedad",
+     "abbr": "RSO",
+     "rank": 6,
+     "points": 22.0,
+     "played": 15.0,
+     "seedNames": [
+      "Real Sociedad"
+     ]
+    },
+    {
+     "id": "96",
+     "displayName": "Alavés",
+     "abbr": "ALA",
+     "rank": 7,
+     "points": 20.0,
+     "played": 15.0,
+     "seedNames": [
+      "Alaves"
+     ]
+    },
+    {
+     "id": "87",
+     "displayName": "Racing Santander",
+     "abbr": "RAC",
+     "rank": 8,
+     "points": 20.0,
+     "played": 14.0,
+     "seedNames": []
+    },
+    {
+     "id": "93",
+     "displayName": "Athletic Club",
+     "abbr": "ATH",
+     "rank": 9,
+     "points": 19.0,
+     "played": 13.0,
+     "seedNames": [
+      "Athletic Club"
+     ]
+    },
+    {
+     "id": "102",
+     "displayName": "Villarreal",
+     "abbr": "VIL",
+     "rank": 10,
+     "points": 18.0,
+     "played": 14.0,
+     "seedNames": [
+      "Villarreal"
+     ]
+    },
+    {
+     "id": "88",
+     "displayName": "Espanyol",
+     "abbr": "ESP",
+     "rank": 11,
+     "points": 17.0,
+     "played": 15.0,
+     "seedNames": [
+      "Espanyol"
+     ]
+    },
+    {
+     "id": "97",
+     "displayName": "Osasuna",
+     "abbr": "OSA",
+     "rank": 12,
+     "points": 16.0,
+     "played": 14.0,
+     "seedNames": []
+    },
+    {
+     "id": "90",
+     "displayName": "Deportivo",
+     "abbr": "DEP",
+     "rank": 13,
+     "points": 15.0,
+     "played": 14.0,
+     "seedNames": []
+    },
+    {
+     "id": "101",
+     "displayName": "Rayo Vallecano",
+     "abbr": "RAY",
+     "rank": 14,
+     "points": 15.0,
+     "played": 13.0,
+     "seedNames": [
+      "Rayo Vallecano"
+     ]
+    },
+    {
+     "id": "85",
+     "displayName": "Celta Vigo",
+     "abbr": "CEL",
+     "rank": 15,
+     "points": 13.0,
+     "played": 14.0,
+     "seedNames": []
+    },
+    {
+     "id": "94",
+     "displayName": "Valencia",
+     "abbr": "VAL",
+     "rank": 16,
+     "points": 13.0,
+     "played": 14.0,
+     "seedNames": [
+      "Valencia"
+     ]
+    },
+    {
+     "id": "2922",
+     "displayName": "Getafe",
+     "abbr": "GET",
+     "rank": 17,
+     "points": 13.0,
+     "played": 14.0,
+     "seedNames": [
+      "Getafe"
+     ]
+    },
+    {
+     "id": "1538",
+     "displayName": "Levante",
+     "abbr": "LEV",
+     "rank": 18,
+     "points": 12.0,
+     "played": 14.0,
+     "seedNames": [
+      "Levante"
+     ]
+    },
+    {
+     "id": "3751",
+     "displayName": "Elche",
+     "abbr": "ELC",
+     "rank": 19,
+     "points": 11.0,
+     "played": 14.0,
+     "seedNames": []
+    },
+    {
+     "id": "99",
+     "displayName": "Málaga",
+     "abbr": "MCF",
+     "rank": 20,
+     "points": 5.0,
+     "played": 14.0,
+     "seedNames": []
+    }
+   ]
+  },
+  "seriea": {
+   "espnSlug": "ita.1",
+   "nameZh": "意甲",
+   "teams": [
+    {
+     "id": "112",
+     "displayName": "Lazio",
+     "abbr": "LAZ",
+     "rank": 1,
+     "points": 35.0,
+     "played": 13.0,
+     "seedNames": [
+      "Lazio"
+     ]
+    },
+    {
+     "id": "104",
+     "displayName": "AS Roma",
+     "abbr": "ROMA",
+     "rank": 2,
+     "points": 33.0,
+     "played": 14.0,
+     "seedNames": [
+      "Roma"
+     ]
+    },
+    {
+     "id": "110",
+     "displayName": "Internazionale",
+     "abbr": "INT",
+     "rank": 3,
+     "points": 32.0,
+     "played": 13.0,
+     "seedNames": [
+      "Inter"
+     ]
+    },
+    {
+     "id": "103",
+     "displayName": "AC Milan",
+     "abbr": "MIL",
+     "rank": 4,
+     "points": 30.0,
+     "played": 13.0,
+     "seedNames": [
+      "AC Milan"
+     ]
+    },
+    {
+     "id": "2572",
+     "displayName": "Como",
+     "abbr": "COMO",
+     "rank": 5,
+     "points": 29.0,
+     "played": 13.0,
+     "seedNames": [
+      "Como"
+     ]
+    },
+    {
+     "id": "4057",
+     "displayName": "Frosinone",
+     "abbr": "FRO",
+     "rank": 6,
+     "points": 23.0,
+     "played": 13.0,
+     "seedNames": []
+    },
+    {
+     "id": "107",
+     "displayName": "Bologna",
+     "abbr": "BOL",
+     "rank": 7,
+     "points": 22.0,
+     "played": 14.0,
+     "seedNames": [
+      "Bologna"
+     ]
+    },
+    {
+     "id": "111",
+     "displayName": "Juventus",
+     "abbr": "JUV",
+     "rank": 8,
+     "points": 21.0,
+     "played": 13.0,
+     "seedNames": [
+      "Juventus"
+     ]
+    },
+    {
+     "id": "114",
+     "displayName": "Napoli",
+     "abbr": "NAP",
+     "rank": 9,
+     "points": 19.0,
+     "played": 13.0,
+     "seedNames": [
+      "Napoli"
+     ]
+    },
+    {
+     "id": "105",
+     "displayName": "Atalanta",
+     "abbr": "ATA",
+     "rank": 10,
+     "points": 18.0,
+     "played": 13.0,
+     "seedNames": [
+      "Atalanta"
+     ]
+    },
+    {
+     "id": "3263",
+     "displayName": "Genoa",
+     "abbr": "GEN",
+     "rank": 11,
+     "points": 16.0,
+     "played": 13.0,
+     "seedNames": [
+      "Genoa"
+     ]
+    },
+    {
+     "id": "2925",
+     "displayName": "Cagliari",
+     "abbr": "CAG",
+     "rank": 12,
+     "points": 16.0,
+     "played": 13.0,
+     "seedNames": [
+      "Cagliari"
+     ]
+    },
+    {
+     "id": "239",
+     "displayName": "Torino",
+     "abbr": "TOR",
+     "rank": 13,
+     "points": 14.0,
+     "played": 13.0,
+     "seedNames": [
+      "Torino"
+     ]
+    },
+    {
+     "id": "4007",
+     "displayName": "Monza",
+     "abbr": "MON",
+     "rank": 14,
+     "points": 10.0,
+     "played": 13.0,
+     "seedNames": []
+    },
+    {
+     "id": "113",
+     "displayName": "Lecce",
+     "abbr": "LEC",
+     "rank": 15,
+     "points": 10.0,
+     "played": 13.0,
+     "seedNames": [
+      "Lecce"
+     ]
+    },
+    {
+     "id": "109",
+     "displayName": "Fiorentina",
+     "abbr": "FIO",
+     "rank": 16,
+     "points": 9.0,
+     "played": 13.0,
+     "seedNames": [
+      "Fiorentina"
+     ]
+    },
+    {
+     "id": "118",
+     "displayName": "Udinese",
+     "abbr": "UDI",
+     "rank": 17,
+     "points": 9.0,
+     "played": 13.0,
+     "seedNames": [
+      "Udinese"
+     ]
+    },
+    {
+     "id": "3997",
+     "displayName": "Sassuolo",
+     "abbr": "SAS",
+     "rank": 18,
+     "points": 9.0,
+     "played": 13.0,
+     "seedNames": [
+      "Sassuolo"
+     ]
+    },
+    {
+     "id": "115",
+     "displayName": "Parma",
+     "abbr": "PAR",
+     "rank": 19,
+     "points": 8.0,
+     "played": 13.0,
+     "seedNames": [
+      "Parma"
+     ]
+    },
+    {
+     "id": "17530",
+     "displayName": "Venezia",
+     "abbr": "VEN",
+     "rank": 20,
+     "points": 7.0,
+     "played": 13.0,
+     "seedNames": []
+    }
+   ]
+  },
+  "bundesliga": {
+   "espnSlug": "ger.1",
+   "nameZh": "德甲",
+   "teams": [
+    {
+     "id": "132",
+     "displayName": "Bayern Munich",
+     "abbr": "MUN",
+     "rank": 1,
+     "points": 26.0,
+     "played": 12.0,
+     "seedNames": [
+      "Bayern Munich"
+     ]
+    },
+    {
+     "id": "124",
+     "displayName": "Borussia Dortmund",
+     "abbr": "DOR",
+     "rank": 2,
+     "points": 24.0,
+     "played": 11.0,
+     "seedNames": [
+      "Borussia Dortmund"
+     ]
+    },
+    {
+     "id": "126",
+     "displayName": "SC Freiburg",
+     "abbr": "SCF",
+     "rank": 3,
+     "points": 23.0,
+     "played": 11.0,
+     "seedNames": [
+      "Freiburg"
+     ]
+    },
+    {
+     "id": "11420",
+     "displayName": "RB Leipzig",
+     "abbr": "RBL",
+     "rank": 4,
+     "points": 22.0,
+     "played": 11.0,
+     "seedNames": [
+      "RB Leipzig"
+     ]
+    },
+    {
+     "id": "131",
+     "displayName": "Bayer Leverkusen",
+     "abbr": "B04",
+     "rank": 5,
+     "points": 22.0,
+     "played": 11.0,
+     "seedNames": [
+      "Bayer Leverkusen"
+     ]
+    },
+    {
+     "id": "137",
+     "displayName": "Werder Bremen",
+     "abbr": "SVW",
+     "rank": 6,
+     "points": 19.0,
+     "played": 11.0,
+     "seedNames": [
+      "Werder Bremen"
+     ]
+    },
+    {
+     "id": "125",
+     "displayName": "Eintracht Frankfurt",
+     "abbr": "SGE",
+     "rank": 7,
+     "points": 16.0,
+     "played": 11.0,
+     "seedNames": [
+      "Eintracht Frankfurt"
+     ]
+    },
+    {
+     "id": "3841",
+     "displayName": "FC Augsburg",
+     "abbr": "FCA",
+     "rank": 8,
+     "points": 15.0,
+     "played": 11.0,
+     "seedNames": [
+      "Augsburg"
+     ]
+    },
+    {
+     "id": "134",
+     "displayName": "VfB Stuttgart",
+     "abbr": "VFB",
+     "rank": 9,
+     "points": 14.0,
+     "played": 11.0,
+     "seedNames": [
+      "Stuttgart"
+     ]
+    },
+    {
+     "id": "122",
+     "displayName": "FC Cologne",
+     "abbr": "KOE",
+     "rank": 10,
+     "points": 13.0,
+     "played": 11.0,
+     "seedNames": [
+      "FC Cologne"
+     ]
+    },
+    {
+     "id": "3307",
+     "displayName": "SC Paderborn 07",
+     "abbr": "SCP",
+     "rank": 11,
+     "points": 13.0,
+     "played": 12.0,
+     "seedNames": []
+    },
+    {
+     "id": "2950",
+     "displayName": "Mainz",
+     "abbr": "M05",
+     "rank": 12,
+     "points": 13.0,
+     "played": 11.0,
+     "seedNames": [
+      "Mainz"
+     ]
+    },
+    {
+     "id": "10388",
+     "displayName": "SV Elversberg",
+     "abbr": "ELV",
+     "rank": 13,
+     "points": 13.0,
+     "played": 11.0,
+     "seedNames": []
+    },
+    {
+     "id": "127",
+     "displayName": "Hamburg SV",
+     "abbr": "HSV",
+     "rank": 14,
+     "points": 13.0,
+     "played": 11.0,
+     "seedNames": [
+      "Hamburger SV"
+     ]
+    },
+    {
+     "id": "7911",
+     "displayName": "TSG Hoffenheim",
+     "abbr": "TSG",
+     "rank": 15,
+     "points": 12.0,
+     "played": 11.0,
+     "seedNames": [
+      "Hoffenheim"
+     ]
+    },
+    {
+     "id": "133",
+     "displayName": "Schalke 04",
+     "abbr": "S04",
+     "rank": 16,
+     "points": 7.0,
+     "played": 11.0,
+     "seedNames": []
+    },
+    {
+     "id": "598",
+     "displayName": "1. FC Union Berlin",
+     "abbr": "FCU",
+     "rank": 17,
+     "points": 7.0,
+     "played": 11.0,
+     "seedNames": [
+      "Union Berlin"
+     ]
+    },
+    {
+     "id": "268",
+     "displayName": "Borussia Mönchengladbach",
+     "abbr": "BMG",
+     "rank": 18,
+     "points": 5.0,
+     "played": 11.0,
+     "seedNames": [
+      "Borussia Monchengladbach"
+     ]
+    }
+   ]
+  },
+  "ligue1": {
+   "espnSlug": "fra.1",
+   "nameZh": "法甲",
+   "teams": [
+    {
+     "id": "160",
+     "displayName": "Paris Saint-Germain",
+     "abbr": "PSG",
+     "rank": 1,
+     "points": 32.0,
+     "played": 13.0,
+     "seedNames": [
+      "Paris Saint-Germain"
+     ]
+    },
+    {
+     "id": "6851",
+     "displayName": "Paris FC",
+     "abbr": "PAR",
+     "rank": 2,
+     "points": 23.0,
+     "played": 12.0,
+     "seedNames": [
+      "Paris FC"
+     ]
+    },
+    {
+     "id": "176",
+     "displayName": "Marseille",
+     "abbr": "OLM",
+     "rank": 3,
+     "points": 21.0,
+     "played": 12.0,
+     "seedNames": [
+      "Marseille"
+     ]
+    },
+    {
+     "id": "6997",
+     "displayName": "Brest",
+     "abbr": "BRE",
+     "rank": 4,
+     "points": 21.0,
+     "played": 12.0,
+     "seedNames": [
+      "Brest"
+     ]
+    },
+    {
+     "id": "166",
+     "displayName": "Lille",
+     "abbr": "LILL",
+     "rank": 5,
+     "points": 21.0,
+     "played": 12.0,
+     "seedNames": [
+      "Lille"
+     ]
+    },
+    {
+     "id": "2502",
+     "displayName": "Nice",
+     "abbr": "NICE",
+     "rank": 6,
+     "points": 20.0,
+     "played": 12.0,
+     "seedNames": [
+      "Nice"
+     ]
+    },
+    {
+     "id": "167",
+     "displayName": "Lyon",
+     "abbr": "LYON",
+     "rank": 7,
+     "points": 20.0,
+     "played": 12.0,
+     "seedNames": [
+      "Lyon"
+     ]
+    },
+    {
+     "id": "174",
+     "displayName": "AS Monaco",
+     "abbr": "MON",
+     "rank": 8,
+     "points": 20.0,
+     "played": 12.0,
+     "seedNames": [
+      "Monaco"
+     ]
+    },
+    {
+     "id": "175",
+     "displayName": "Lens",
+     "abbr": "RCL",
+     "rank": 9,
+     "points": 17.0,
+     "played": 12.0,
+     "seedNames": [
+      "Lens"
+     ]
+    },
+    {
+     "id": "179",
+     "displayName": "Toulouse",
+     "abbr": "TOU",
+     "rank": 10,
+     "points": 17.0,
+     "played": 13.0,
+     "seedNames": [
+      "Toulouse"
+     ]
+    },
+    {
+     "id": "169",
+     "displayName": "Stade Rennais",
+     "abbr": "REN",
+     "rank": 11,
+     "points": 17.0,
+     "played": 12.0,
+     "seedNames": [
+      "Rennes"
+     ]
+    },
+    {
+     "id": "273",
+     "displayName": "Lorient",
+     "abbr": "LOR",
+     "rank": 12,
+     "points": 16.0,
+     "played": 12.0,
+     "seedNames": [
+      "Lorient"
+     ]
+    },
+    {
+     "id": "2697",
+     "displayName": "Le Mans",
+     "abbr": "MNS",
+     "rank": 13,
+     "points": 14.0,
+     "played": 12.0,
+     "seedNames": []
+    },
+    {
+     "id": "180",
+     "displayName": "Strasbourg",
+     "abbr": "STR",
+     "rank": 14,
+     "points": 13.0,
+     "played": 12.0,
+     "seedNames": [
+      "Strasbourg"
+     ]
+    },
+    {
+     "id": "170",
+     "displayName": "Troyes",
+     "abbr": "TRY",
+     "rank": 15,
+     "points": 11.0,
+     "played": 12.0,
+     "seedNames": []
+    },
+    {
+     "id": "172",
+     "displayName": "AJ Auxerre",
+     "abbr": "AUX",
+     "rank": 16,
+     "points": 11.0,
+     "played": 12.0,
+     "seedNames": [
+      "Auxerre"
+     ]
+    },
+    {
+     "id": "7868",
+     "displayName": "Angers",
+     "abbr": "ANG",
+     "rank": 17,
+     "points": 8.0,
+     "played": 12.0,
+     "seedNames": []
+    },
+    {
+     "id": "3236",
+     "displayName": "Le Havre AC",
+     "abbr": "HAC",
+     "rank": 18,
+     "points": 2.0,
+     "played": 12.0,
+     "seedNames": [
+      "Le Havre"
+     ]
+    }
+   ]
+  }
+ },
+ "bySeedName": {
+  "Arsenal": {
+   "league": "epl",
+   "id": "359",
+   "displayName": "Arsenal",
+   "rank": 1,
+   "similarity": 1.0
+  },
+  "Aston Villa": {
+   "league": "epl",
+   "id": "362",
+   "displayName": "Aston Villa",
+   "rank": 12,
+   "similarity": 1.0
+  },
+  "Bournemouth": {
+   "league": "epl",
+   "id": "349",
+   "displayName": "AFC Bournemouth",
+   "rank": 5,
+   "similarity": 0.85
+  },
+  "Brighton": {
+   "league": "epl",
+   "id": "331",
+   "displayName": "Brighton & Hove Albion",
+   "rank": 4,
+   "similarity": 1.0
+  },
+  "Chelsea": {
+   "league": "epl",
+   "id": "363",
+   "displayName": "Chelsea",
+   "rank": 9,
+   "similarity": 1.0
+  },
+  "Crystal Palace": {
+   "league": "epl",
+   "id": "384",
+   "displayName": "Crystal Palace",
+   "rank": 20,
+   "similarity": 1.0
+  },
+  "Fulham": {
+   "league": "epl",
+   "id": "370",
+   "displayName": "Fulham",
+   "rank": 16,
+   "similarity": 1.0
+  },
+  "Liverpool": {
+   "league": "epl",
+   "id": "364",
+   "displayName": "Liverpool",
+   "rank": 3,
+   "similarity": 1.0
+  },
+  "Manchester City": {
+   "league": "epl",
+   "id": "382",
+   "displayName": "Manchester City",
+   "rank": 2,
+   "similarity": 1.0
+  },
+  "Manchester United": {
+   "league": "epl",
+   "id": "360",
+   "displayName": "Manchester United",
+   "rank": 19,
+   "similarity": 1.0
+  },
+  "Nottingham Forest": {
+   "league": "epl",
+   "id": "393",
+   "displayName": "Nottingham Forest",
+   "rank": 15,
+   "similarity": 1.0
+  },
+  "Sunderland": {
+   "league": "epl",
+   "id": "366",
+   "displayName": "Sunderland",
+   "rank": 18,
+   "similarity": 1.0
+  },
+  "Tottenham Hotspur": {
+   "league": "epl",
+   "id": "367",
+   "displayName": "Tottenham Hotspur",
+   "rank": 8,
+   "similarity": 1.0
+  },
+  "Alaves": {
+   "league": "laliga",
+   "id": "96",
+   "displayName": "Alavés",
+   "rank": 7,
+   "similarity": 1.0
+  },
+  "Atletico Madrid": {
+   "league": "laliga",
+   "id": "1068",
+   "displayName": "Atlético Madrid",
+   "rank": 3,
+   "similarity": 1.0
+  },
+  "Barcelona": {
+   "league": "laliga",
+   "id": "83",
+   "displayName": "Barcelona",
+   "rank": 1,
+   "similarity": 1.0
+  },
+  "Espanyol": {
+   "league": "laliga",
+   "id": "88",
+   "displayName": "Espanyol",
+   "rank": 11,
+   "similarity": 1.0
+  },
+  "Getafe": {
+   "league": "laliga",
+   "id": "2922",
+   "displayName": "Getafe",
+   "rank": 17,
+   "similarity": 1.0
+  },
+  "Levante": {
+   "league": "laliga",
+   "id": "1538",
+   "displayName": "Levante",
+   "rank": 18,
+   "similarity": 1.0
+  },
+  "Rayo Vallecano": {
+   "league": "laliga",
+   "id": "101",
+   "displayName": "Rayo Vallecano",
+   "rank": 14,
+   "similarity": 1.0
+  },
+  "Real Madrid": {
+   "league": "laliga",
+   "id": "86",
+   "displayName": "Real Madrid",
+   "rank": 2,
+   "similarity": 1.0
+  },
+  "Real Sociedad": {
+   "league": "laliga",
+   "id": "89",
+   "displayName": "Real Sociedad",
+   "rank": 6,
+   "similarity": 1.0
+  },
+  "Sevilla": {
+   "league": "laliga",
+   "id": "243",
+   "displayName": "Sevilla",
+   "rank": 5,
+   "similarity": 1.0
+  },
+  "Valencia": {
+   "league": "laliga",
+   "id": "94",
+   "displayName": "Valencia",
+   "rank": 16,
+   "similarity": 1.0
+  },
+  "Villarreal": {
+   "league": "laliga",
+   "id": "102",
+   "displayName": "Villarreal",
+   "rank": 10,
+   "similarity": 1.0
+  },
+  "Atalanta": {
+   "league": "seriea",
+   "id": "105",
+   "displayName": "Atalanta",
+   "rank": 10,
+   "similarity": 1.0
+  },
+  "Bologna": {
+   "league": "seriea",
+   "id": "107",
+   "displayName": "Bologna",
+   "rank": 7,
+   "similarity": 1.0
+  },
+  "Cagliari": {
+   "league": "seriea",
+   "id": "2925",
+   "displayName": "Cagliari",
+   "rank": 12,
+   "similarity": 1.0
+  },
+  "Como": {
+   "league": "seriea",
+   "id": "2572",
+   "displayName": "Como",
+   "rank": 5,
+   "similarity": 1.0
+  },
+  "Fiorentina": {
+   "league": "seriea",
+   "id": "109",
+   "displayName": "Fiorentina",
+   "rank": 16,
+   "similarity": 1.0
+  },
+  "Genoa": {
+   "league": "seriea",
+   "id": "3263",
+   "displayName": "Genoa",
+   "rank": 11,
+   "similarity": 1.0
+  },
+  "Inter": {
+   "league": "seriea",
+   "id": "110",
+   "displayName": "Internazionale",
+   "rank": 3,
+   "similarity": 1.0
+  },
+  "Juventus": {
+   "league": "seriea",
+   "id": "111",
+   "displayName": "Juventus",
+   "rank": 8,
+   "similarity": 1.0
+  },
+  "Lazio": {
+   "league": "seriea",
+   "id": "112",
+   "displayName": "Lazio",
+   "rank": 1,
+   "similarity": 1.0
+  },
+  "Lecce": {
+   "league": "seriea",
+   "id": "113",
+   "displayName": "Lecce",
+   "rank": 15,
+   "similarity": 1.0
+  },
+  "Napoli": {
+   "league": "seriea",
+   "id": "114",
+   "displayName": "Napoli",
+   "rank": 9,
+   "similarity": 1.0
+  },
+  "Parma": {
+   "league": "seriea",
+   "id": "115",
+   "displayName": "Parma",
+   "rank": 19,
+   "similarity": 1.0
+  },
+  "Roma": {
+   "league": "seriea",
+   "id": "104",
+   "displayName": "AS Roma",
+   "rank": 2,
+   "similarity": 1.0
+  },
+  "Sassuolo": {
+   "league": "seriea",
+   "id": "3997",
+   "displayName": "Sassuolo",
+   "rank": 18,
+   "similarity": 1.0
+  },
+  "Torino": {
+   "league": "seriea",
+   "id": "239",
+   "displayName": "Torino",
+   "rank": 13,
+   "similarity": 1.0
+  },
+  "Udinese": {
+   "league": "seriea",
+   "id": "118",
+   "displayName": "Udinese",
+   "rank": 17,
+   "similarity": 1.0
+  },
+  "Augsburg": {
+   "league": "bundesliga",
+   "id": "3841",
+   "displayName": "FC Augsburg",
+   "rank": 8,
+   "similarity": 0.84
+  },
+  "Bayern Munich": {
+   "league": "bundesliga",
+   "id": "132",
+   "displayName": "Bayern Munich",
+   "rank": 1,
+   "similarity": 0.9
+  },
+  "Borussia Monchengladbach": {
+   "league": "bundesliga",
+   "id": "268",
+   "displayName": "Borussia Mönchengladbach",
+   "rank": 18,
+   "similarity": 1.0
+  },
+  "Eintracht Frankfurt": {
+   "league": "bundesliga",
+   "id": "125",
+   "displayName": "Eintracht Frankfurt",
+   "rank": 7,
+   "similarity": 1.0
+  },
+  "FC Cologne": {
+   "league": "bundesliga",
+   "id": "122",
+   "displayName": "FC Cologne",
+   "rank": 10,
+   "similarity": 1.0
+  },
+  "Freiburg": {
+   "league": "bundesliga",
+   "id": "126",
+   "displayName": "SC Freiburg",
+   "rank": 3,
+   "similarity": 0.84
+  },
+  "Hoffenheim": {
+   "league": "bundesliga",
+   "id": "7911",
+   "displayName": "TSG Hoffenheim",
+   "rank": 15,
+   "similarity": 0.83
+  },
+  "Mainz": {
+   "league": "bundesliga",
+   "id": "2950",
+   "displayName": "Mainz",
+   "rank": 12,
+   "similarity": 1.0
+  },
+  "RB Leipzig": {
+   "league": "bundesliga",
+   "id": "11420",
+   "displayName": "RB Leipzig",
+   "rank": 4,
+   "similarity": 1.0
+  },
+  "Stuttgart": {
+   "league": "bundesliga",
+   "id": "134",
+   "displayName": "VfB Stuttgart",
+   "rank": 9,
+   "similarity": 0.82
+  },
+  "Union Berlin": {
+   "league": "bundesliga",
+   "id": "598",
+   "displayName": "1. FC Union Berlin",
+   "rank": 17,
+   "similarity": 0.83
+  },
+  "Werder Bremen": {
+   "league": "bundesliga",
+   "id": "137",
+   "displayName": "Werder Bremen",
+   "rank": 6,
+   "similarity": 1.0
+  },
+  "Auxerre": {
+   "league": "ligue1",
+   "id": "172",
+   "displayName": "AJ Auxerre",
+   "rank": 16,
+   "similarity": 0.82
+  },
+  "Brest": {
+   "league": "ligue1",
+   "id": "6997",
+   "displayName": "Brest",
+   "rank": 4,
+   "similarity": 1.0
+  },
+  "Le Havre": {
+   "league": "ligue1",
+   "id": "3236",
+   "displayName": "Le Havre AC",
+   "rank": 18,
+   "similarity": 1.0
+  },
+  "Lens": {
+   "league": "ligue1",
+   "id": "175",
+   "displayName": "Lens",
+   "rank": 9,
+   "similarity": 1.0
+  },
+  "Lille": {
+   "league": "ligue1",
+   "id": "166",
+   "displayName": "Lille",
+   "rank": 5,
+   "similarity": 1.0
+  },
+  "Lorient": {
+   "league": "ligue1",
+   "id": "273",
+   "displayName": "Lorient",
+   "rank": 12,
+   "similarity": 1.0
+  },
+  "Lyon": {
+   "league": "ligue1",
+   "id": "167",
+   "displayName": "Lyon",
+   "rank": 7,
+   "similarity": 1.0
+  },
+  "Marseille": {
+   "league": "ligue1",
+   "id": "176",
+   "displayName": "Marseille",
+   "rank": 3,
+   "similarity": 1.0
+  },
+  "Monaco": {
+   "league": "ligue1",
+   "id": "174",
+   "displayName": "AS Monaco",
+   "rank": 8,
+   "similarity": 0.8
+  },
+  "Nice": {
+   "league": "ligue1",
+   "id": "2502",
+   "displayName": "Nice",
+   "rank": 6,
+   "similarity": 1.0
+  },
+  "Paris FC": {
+   "league": "ligue1",
+   "id": "6851",
+   "displayName": "Paris FC",
+   "rank": 2,
+   "similarity": 1.0
+  },
+  "Paris Saint-Germain": {
+   "league": "ligue1",
+   "id": "160",
+   "displayName": "Paris Saint-Germain",
+   "rank": 1,
+   "similarity": 1.0
+  },
+  "Rennes": {
+   "league": "ligue1",
+   "id": "169",
+   "displayName": "Stade Rennais",
+   "rank": 11,
+   "similarity": 1.0
+  },
+  "Strasbourg": {
+   "league": "ligue1",
+   "id": "180",
+   "displayName": "Strasbourg",
+   "rank": 14,
+   "similarity": 1.0
+  },
+  "Toulouse": {
+   "league": "ligue1",
+   "id": "179",
+   "displayName": "Toulouse",
+   "rank": 10,
+   "similarity": 1.0
+  },
+  "Milan": {
+   "league": "seriea",
+   "id": "103",
+   "displayName": "AC Milan",
+   "rank": 4,
+   "similarity": 1.0,
+   "formerName": "AC Milan",
+   "appName": "Milan"
+  },
+  "Ath Bilbao": {
+   "league": "laliga",
+   "id": "93",
+   "displayName": "Athletic Club",
+   "rank": 9,
+   "similarity": 1.0,
+   "formerName": "Athletic Club",
+   "appName": "Ath Bilbao"
+  },
+  "Leverkusen": {
+   "league": "bundesliga",
+   "id": "131",
+   "displayName": "Bayer Leverkusen",
+   "rank": 5,
+   "similarity": 1.0,
+   "formerName": "Bayer Leverkusen",
+   "appName": "Leverkusen"
+  },
+  "Dortmund": {
+   "league": "bundesliga",
+   "id": "124",
+   "displayName": "Borussia Dortmund",
+   "rank": 2,
+   "similarity": 1.0,
+   "formerName": "Borussia Dortmund",
+   "appName": "Dortmund"
+  },
+  "Hamburg": {
+   "league": "bundesliga",
+   "id": "127",
+   "displayName": "Hamburg SV",
+   "rank": 14,
+   "similarity": 1.0,
+   "formerName": "Hamburger SV",
+   "appName": "Hamburg"
+  },
+  "Leeds": {
+   "league": "epl",
+   "id": "357",
+   "displayName": "Leeds United",
+   "rank": 7,
+   "similarity": 1.0,
+   "formerName": "Leeds United",
+   "appName": "Leeds"
+  },
+  "Newcastle": {
+   "league": "epl",
+   "id": "361",
+   "displayName": "Newcastle United",
+   "rank": 10,
+   "similarity": 1.0,
+   "formerName": "Newcastle United",
+   "appName": "Newcastle"
+  }
+ },
+ "note": "bySeedName 以 App（football-data 短名）为准；formerName 记录改名前写法"
+}

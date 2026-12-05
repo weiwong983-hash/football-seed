@@ -59,7 +59,8 @@ WEAK = {"no eligibility", "fitness", "unknown injury", "called up to national te
 STOP = {"fc", "afc", "cf", "ac", "ss", "ssc", "as", "us", "cd", "rc", "club", "de", "sv",
         "vfl", "vfb", "tsg", "fsv", "calcio", "1"}
 ALIAS = {"brighton": "Brighton & Hove Albion", "inter": "Internazionale", "rennes": "Stade Rennais",
-         "bayern munich": "FC Bayern Munich", "le havre": "Le Havre AC", "hamburger sv": "Hamburg SV"}
+         "bayern munich": "FC Bayern Munich", "le havre": "Le Havre AC", "hamburger sv": "Hamburg SV",
+         "roma": "AS Roma"}
 
 
 def now_cst():
@@ -141,6 +142,10 @@ def build_team_map(avail, cache_dir, log):
     if os.path.exists(path):
         return load_json(path)
     mapping = {}
+    # 优先查固定对照表（tools/data/team_ids.json，源自 ESPN 当前赛季榜单，带排名）；
+    # 表里有的队不再走相似度猜测，避免同城/同名球队错配，也保证排名口径一致。
+    tpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "team_ids.json")
+    tbl = (load_json(tpath).get("bySeedName") or {}) if os.path.exists(tpath) else {}
     for lid, code in LEAGUES.items():
         tf = os.path.join(cache_dir, "teams_%s.json" % lid)
         if not os.path.exists(tf):
@@ -149,6 +154,11 @@ def build_team_map(avail, cache_dir, log):
         d = load_json(tf)
         cands = [(t["team"]["id"], t["team"]["name"], norm_txt(t["team"]["name"])) for t in d["sports"][0]["leagues"][0]["teams"]]
         for team in (avail["competitions"].get(lid) or {}):
+            hit = tbl.get(team)
+            if hit and hit.get("id") and hit.get("league") == lid:
+                mapping[team] = {"league": lid, "id": str(hit["id"]), "espn": hit.get("displayName", ""),
+                                 "rank": hit.get("rank")}
+                continue
             q = norm_txt(ALIAS.get(team.lower(), team))
             best = max(cands, key=lambda c: (len(set(q) & set(c[2])) / max(1, len(set(q) | set(c[2])),
                                                     ), difflib.SequenceMatcher(None, q, c[2]).ratio())
@@ -876,8 +886,8 @@ def main(argv=None):
         seen_cal = set()
         for it in seed.get("items") or []:
             nm_seed = it["team"]
-            if nm_seed in zhmap["canonical"]:
-                continue  # 与 ESPN 短名完全一致才算能命中；alias 只用于展示，模型不做别名解析
+            if nm_seed in zhmap["canonical"] or nm_seed in zhmap["alias"]:
+                continue  # 命中 cn 表或 alias 都能被 App 解析成中文并参与匹配
             if nm_seed in seen_cal:
                 continue
             seen_cal.add(nm_seed)

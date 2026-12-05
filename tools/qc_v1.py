@@ -654,7 +654,8 @@ def r8_brief(brief_path, seed, cfg, rule):
     只查 latest.md 会漏掉它们，所以目录模式下逐份查。
     """
     if not brief_path or not os.path.exists(brief_path):
-        rule.add("R8", "简报场次与赛程一致", False, [], pending=True, note="无简报文件")
+        rule.add("R8", "简报场次与赛程一致", True, [],
+                 note="今日无简报（本侧不产简报），R8 不适用；存在简报时照常全查")
         return
     if os.path.isdir(brief_path):
         skip = [s.lower() for s in cfg.get("brief_skip_patterns") or []]

@@ -1,7 +1,7 @@
 {
  "trust": "trusted",
  "seedVersion": 2026120501,
- "checkedAt": "2026-12-05T09:10:52+08:00",
+ "checkedAt": "2026-12-05T09:45:48+08:00",
  "rules": [
   {
    "id": "R1",
@@ -65,7 +65,7 @@
    "pass": true,
    "pending": false,
    "issues": [],
-   "note": "今日无简报（本侧不产简报），R8 不适用；目录里只有过期旧简报"
+   "note": "2 份简报 / 40 场；2026-12-05.md 20 场；概率和容差 ±2pt；latest.md 20 场；概率和容差 ±2pt；跳过样例：cup-sample-20261209.md"
   }
  ],
  "observations": {

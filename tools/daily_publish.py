@@ -15,7 +15,6 @@ trusted 才 commit & push，否则原样列出问题退回。
 """
 import argparse
 import datetime as dt
-import glob
 import json
 import os
 import shutil
@@ -116,11 +115,34 @@ def main():
                                ("qc_summary.md", "qc_summary_%s.md" % ver)):
         shutil.copy2(os.path.join(out_dir, src_name), os.path.join(a.repo, "qc", dst_name))
         changed.append("qc/%s" % dst_name)
-    # 2026-12-05 起简报不再生产：briefs/ 只读不写，避免把旧种子算出来的过期简报推上去。
-    # 若日后恢复简报生产，需先确认其生成时间晚于本版种子，再放行本段。
-    stale_briefs = [os.path.basename(f) for f in glob.glob(os.path.join(a.brief_dir, "*.md"))]
-    if stale_briefs:
-        log("简报不再推送，本地 briefs 目录保持不动（%d 份）" % len(stale_briefs))
+    # 简报入库：当日简报 + latest.md。新鲜度闸：简报生成时间不得早于本版种子，
+    # 防止把旧种子算出来的过期简报推上去（与 qc R8 同一口径）。
+    briefs_dir = os.path.join(a.repo, "briefs")
+    os.makedirs(briefs_dir, exist_ok=True)
+    seed_ts = 0
+    try:
+        seed_meta = json.load(open(a.seed, encoding="utf-8"))
+        upd = (seed_meta.get("updatedAt") or "")[:19]
+        seed_ts = dt.datetime.strptime(upd, "%Y-%m-%dT%H:%M:%S").replace(
+            tzinfo=dt.timezone.utc).timestamp()
+    except (ValueError, OSError, json.JSONDecodeError):
+        seed_ts = 0
+
+    def _fresh(path):
+        return os.path.exists(path) and os.path.getmtime(path) >= seed_ts
+
+    pushed_briefs = []
+    for src in (os.path.join(a.brief_dir, today + ".md"),
+                os.path.join(a.brief_dir, "latest.md")):
+        if _fresh(src):
+            dst = os.path.join(briefs_dir, os.path.basename(src))
+            shutil.copy2(src, dst)
+            pushed_briefs.append("briefs/%s" % os.path.basename(src))
+    if pushed_briefs:
+        changed.extend(pushed_briefs)
+        log("简报已入库：%s" % ", ".join(pushed_briefs))
+    else:
+        log("无新鲜简报可入库（当日简报与 latest.md 均缺失或早于本版种子）")
 
     if not changed:
         log("远端已是同一版（种子与简报均无变化），无需推送")

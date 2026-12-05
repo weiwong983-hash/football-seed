@@ -102,7 +102,11 @@ def main():
         return 1
     log("质检通过：seed v%s，8 条全过" % ver)
 
-    # 3) 入库：种子 + 简报 + 报告
+    if a.no_push:
+        log("演练模式：质检通过（seed v%s），未入库、未推送，工作区保持干净" % ver)
+        return 0
+
+    # 3) 入库：种子 + 报告（简报不再入库）
     changed = []
     if not same:
         shutil.copy2(a.seed, os.path.join(a.repo, "lineup_seed.json"))
@@ -112,23 +116,15 @@ def main():
                                ("qc_summary.md", "qc_summary_%s.md" % ver)):
         shutil.copy2(os.path.join(out_dir, src_name), os.path.join(a.repo, "qc", dst_name))
         changed.append("qc/%s" % dst_name)
-    os.makedirs(os.path.join(a.repo, "briefs"), exist_ok=True)
-    for f in glob.glob(os.path.join(a.brief_dir, "*.md")):
-        base = os.path.basename(f)
-        if any(s in base.lower() for s in ("sample", "样例", "template", "demo", "测试")):
-            continue
-        dst = os.path.join(a.repo, "briefs", base)
-        if not os.path.exists(dst) or open(f, "rb").read() != open(dst, "rb").read():
-            shutil.copy2(f, dst)
-            changed.append("briefs/%s" % base)
+    # 2026-12-05 起简报不再生产：briefs/ 只读不写，避免把旧种子算出来的过期简报推上去。
+    # 若日后恢复简报生产，需先确认其生成时间晚于本版种子，再放行本段。
+    stale_briefs = [os.path.basename(f) for f in glob.glob(os.path.join(a.brief_dir, "*.md"))]
+    if stale_briefs:
+        log("简报不再推送，本地 briefs 目录保持不动（%d 份）" % len(stale_briefs))
 
     if not changed:
         log("远端已是同一版（种子与简报均无变化），无需推送")
         return 0
-    if a.no_push:
-        log("演练模式：应入库 %s，未推送" % ", ".join(changed))
-        return 0
-
     # 4) 提交推送 + handoff
     hp = os.path.join(a.repo, "handoff.md")
     entry = ("### %s 发布闸门（质检通过自动推送）\n\n"

@@ -659,12 +659,26 @@ def r8_brief(brief_path, seed, cfg, rule):
         return
     if os.path.isdir(brief_path):
         skip = [s.lower() for s in cfg.get("brief_skip_patterns") or []]
+        # 只查今天及以后日期的简报：简报已不生产，目录里留着的过期旧简报不该反复拦住推送
+        today_s = now_cst().strftime("%Y-%m-%d")
+        upd = (seed.get("updatedAt") or "")[:19]
+        try:
+            seed_ts = dt.datetime.strptime(upd, "%Y-%m-%dT%H:%M:%S").replace(tzinfo=dt.timezone.utc).timestamp()
+        except ValueError:
+            seed_ts = 0
+        def _fresh(f):
+            mm = re.match(r"(\d{4}-\d{2}-\d{2})", os.path.basename(f))
+            if mm and mm.group(1) < today_s:
+                return False
+            # 生成时间早于本版种子的简报属于过期产物（用旧种子算的），不作为校验对象
+            return os.path.getmtime(f) >= seed_ts
         files = [f for f in sorted(glob.glob(os.path.join(brief_path, "*.md")))
-                 if not any(s in os.path.basename(f).lower() for s in skip)]
+                 if _fresh(f) and not any(s in os.path.basename(f).lower() for s in skip)]
         skipped = [os.path.basename(f) for f in sorted(glob.glob(os.path.join(brief_path, "*.md")))
                    if any(s in os.path.basename(f).lower() for s in skip)]
         if not files:
-            rule.add("R8", "简报场次与赛程一致", False, [], pending=True, note="简报目录为空")
+            rule.add("R8", "简报场次与赛程一致", True, [],
+                     note="今日无简报（本侧不产简报），R8 不适用；目录里只有过期旧简报")
             return
         ok_all, issues, notes, total = True, [], [], 0
         for f in files:

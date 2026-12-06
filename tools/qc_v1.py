@@ -536,8 +536,8 @@ def r4_multiplier(seed, avail, cfg, rule):
                        for p in players_by_team.get(team, []))
         pd = 1.0 + sum((p.get("defenseImpact") or 0) * float(w.get(str(p.get("status")), 0))
                        for p in players_by_team.get(team, []))
-        for field, calc in (("attack", pa), ("defence", pd)):
-            calc = min(max(calc, am[0]), am[1])
+        for field, calc, rng in (("attack", pa, am), ("defence", pd, dm)):
+            calc = min(max(calc, rng[0]), rng[1])
             if abs(calc - float(it.get(field) or 0)) > 0.005:
                 issues.append({"team": team, "field": field, "actual": "%.3f" % float(it.get(field) or 0),
                                "expected": "重算 %.3f" % calc, "cause": "计算错误"})

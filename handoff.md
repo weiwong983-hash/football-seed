@@ -1,3 +1,11 @@
+## 2026-12-06
+
+### 08:36 发布闸门（质检通过自动推送）
+
+- 质检 seed `v2026120602`：P0 三闸 + R1~R8 全过，trust=trusted
+- 入库：lineup_seed.json, qc/qc_report_2026120602.json, qc/qc_summary_2026120602.md
+- 报告：`qc/qc_report_2026120602.json`
+
 # 交接记录（handoff）
 
 > 用法：动手前先读最新一条；动完手追加一条。按时间倒序，最新在上。

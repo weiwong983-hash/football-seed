@@ -5,6 +5,8 @@
 - 质检 seed `v2026120602`：P0 三闸 + R1~R8 全过，trust=trusted
 - 入库：qc/qc_report_2026120602.json, qc/qc_summary_2026120602.md, briefs/2026-12-06.md, briefs/latest.md
 - 报告：`qc/qc_report_2026120602.json`
+- 译名表修复（tools/data/teams_zh.json，本地出稿副本 data/teams_zh.json 已同步）：alias 补 `Real Betis→Betis`、`Athletic Club→Ath Bilbao`。首跑 R8 拦 4 条——贝蒂斯无映射，按「同场全中文否则全英文」策略把同场马竞一并退回英文；补链后 11 场队名全中文
+- 观察项（不阻塞）：6 队 13 人备注未列全（refresh `notes[:6]` 截断老问题，展示层）；1 场 Athletic Club vs Real Madrid 模型无该队样本，跳过未进简报，缺口标注未补数
 
 ### 08:36 发布闸门（质检通过自动推送）
 

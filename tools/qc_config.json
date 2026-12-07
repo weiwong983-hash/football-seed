@@ -1,5 +1,19 @@
 {
   "_comment": "按《足球质检规则细则 v1》第五节可配置项；区间与状态权重取自产出侧 refresh.py 现状（ast 解析引导），改口径先改这里",
+  "r7_waivers": [
+    {
+      "version": 2026120702,
+      "date": "2026-12-07",
+      "team": "Monaco",
+      "field": "attack",
+      "delta": 0.13,
+      "quote": "A. Golovin Monaco · CAM Calf Injury out 29 days · 1 game missed due back tomorrow；Ansu Fati Monaco · CAM Hamstring Injury out 43 days · 1 game missed due back today",
+      "source": "https://www.samsports.io/football/injuries",
+      "checked_at": "2026-12-07T09:0x+08:00",
+      "why": "两人由 out 转 returning（权重 0），attackImpact -0.08/-0.05 不再计入，0.82→0.95 与源站「due back today/tomorrow」一致，非抽取错误",
+      "by": "qc 侧回源核验"
+    }
+  ],
   "size_floor": 10240,
   "size_ceil": 200000,
   "min_items": 40,

@@ -598,8 +598,23 @@ def r6_version(seed, prev, remote, rule):
 
 # ---------------------------------------------------------------- R7 差异可解释
 
+def _r7_waiver(cfg, version, team, field):
+    """溯源豁免：必须带证据（原文摘录 + 回源时间），按「日期+队+字段」生效，
+    同日多次重跑（version 末两位变化）不必重批，跨日自动失效。"""
+    vdate = str(version)[:8]
+    for ex in cfg.get("r7_waivers") or []:
+        exdate = str(ex.get("date") or "").replace("-", "")
+        if ex.get("version"):  # 兼容只写 version 的老条目
+            exdate = exdate or str(ex["version"])[:8]
+        if exdate != vdate:
+            continue
+        if ex.get("team") == team and ex.get("field") == field and ex.get("quote") and ex.get("checked_at"):
+            return ex
+    return None
+
+
 def r7_diff(seed, prev, cfg, rule):
-    issues = []
+    issues, waived = [], []
     if not prev:
         rule.add("R7", "差异可解释", False, [], pending=True, note="缺上一版，无法 diff")
         return
@@ -615,14 +630,23 @@ def r7_diff(seed, prev, cfg, rule):
         for f in ("attack", "defence"):
             a, b = float(old[t].get(f) or 0), float(cur[t].get(f) or 0)
             if abs(a - b) > cfg["diff_impact_limit"]:
-                issues.append({"team": t, "field": f, "actual": "%.3f → %.3f（Δ%.3f）" % (a, b, b - a),
-                               "expected": "|Δ| <= %.2f" % cfg["diff_impact_limit"],
-                               "cause": "超阈值需回溯源站"})
+                issue = {"team": t, "field": f, "actual": "%.3f → %.3f（Δ%.3f）" % (a, b, b - a),
+                         "expected": "|Δ| <= %.2f" % cfg["diff_impact_limit"],
+                         "cause": "超阈值需回溯源站"}
+                w = _r7_waiver(cfg, seed.get("version"), t, f)
+                if w:
+                    issue["waived"] = "已溯源：%s（%s，%s）" % (w["quote"], w.get("source", ""), w["checked_at"])
+                    waived.append(issue)
+                else:
+                    issues.append(issue)
     changed = sum(1 for t in set(cur) & set(old)
                   if (cur[t].get("attack"), cur[t].get("defence"), cur[t].get("note"))
                   != (old[t].get("attack"), old[t].get("defence"), old[t].get("note")))
-    rule.add("R7", "差异可解释", not issues, issues,
-             note="对比 %s：新增 %d、消失 %d、变动 %d" % (prev.get("version"), len(added), len(removed), changed))
+    note = "对比 %s：新增 %d、消失 %d、变动 %d" % (prev.get("version"), len(added), len(removed), changed)
+    if waived:
+        note += "；溯源豁免 %d 条：%s" % (len(waived), "；".join(
+            "%s·%s %s" % (w["team"], w["field"], w["waived"]) for w in waived))
+    rule.add("R7", "差异可解释", not issues, issues, note=note)
 
 
 # ---------------------------------------------------------------- R8 简报

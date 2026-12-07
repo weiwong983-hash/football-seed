@@ -1,7 +1,7 @@
 {
  "trust": "trusted",
  "seedVersion": 2026120702,
- "checkedAt": "2026-12-07T09:01:44+08:00",
+ "checkedAt": "2026-12-07T09:04:04+08:00",
  "rules": [
   {
    "id": "R1",
@@ -57,7 +57,7 @@
    "pass": true,
    "pending": false,
    "issues": [],
-   "note": "对比 2026120602：新增 0、消失 0、变动 17；溯源豁免 1 条：Monaco·attack 已溯源：A. Golovin Monaco · CAM Calf Injury out 29 days · 1 game missed due back tomorrow；Ansu Fati Monaco · CAM Hamstring Injury out 43 days · 1 game missed due back today（https://www.samsports.io/football/injuries，2026-12-07T09:0x+08:00）"
+   "note": "对比 2026120702：新增 0、消失 0、变动 0"
   },
   {
    "id": "R8",
@@ -65,7 +65,7 @@
    "pass": true,
    "pending": false,
    "issues": [],
-   "note": "今日无简报（本侧不产简报），R8 不适用；目录里只有过期旧简报"
+   "note": "2 份简报 / 2 场；2026-12-07.md 1 场；概率和容差 ±2pt；latest.md 1 场；概率和容差 ±2pt；跳过样例：cup-sample-20261209.md"
   }
  ],
  "observations": {

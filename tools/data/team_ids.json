@@ -69,7 +69,9 @@
      "rank": 6,
      "points": 21.0,
      "played": 13.0,
-     "seedNames": []
+     "seedNames": [
+      "Brentford"
+     ]
     },
     {
      "id": "357",
@@ -1587,7 +1589,14 @@
    "similarity": 1.0,
    "formerName": "Newcastle United",
    "appName": "Newcastle"
+  },
+  "Brentford": {
+   "league": "epl",
+   "id": "337",
+   "displayName": "Brentford",
+   "rank": 6,
+   "similarity": 1.0
   }
  },
- "note": "bySeedName 以 App（football-data 短名）为准；formerName 记录改名前写法"
+ "note": "bySeedName 以 App（football-data 短名）为准；formerName 记录改名前写法 2026-12-08 补 Brentford（id 337，英超第6）为种子队名，随新队入种子。"
 }

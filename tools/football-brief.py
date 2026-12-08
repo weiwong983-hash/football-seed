@@ -531,8 +531,7 @@ def predict_one(game):
         "--home", game["homeModel"], "--away", game["awayModel"],
         "--match-date", game["start"].strftime("%Y-%m-%d"),
     ]
-    if not game.get("isCup"):
-        cmd += ["--availability", "data/availability.json"]
+    cmd += ["--availability", "data/availability.json"]
     odds = game.get("odds")
     if odds:
         cmd += ["--odds", "%.2f,%.2f,%.2f" % odds]

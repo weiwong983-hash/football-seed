@@ -1,0 +1,151 @@
+{
+ "trust": "trusted",
+ "seedVersion": 2026120902,
+ "checkedAt": "2026-12-09T09:23:49+08:00",
+ "rules": [
+  {
+   "id": "R1",
+   "name": "名单归属一致",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "ESPN 公开 roster 逐名核对（251 名），其中 2 名经 ESPN 搜索二次确认；查不到且无线索的标待核"
+  },
+  {
+   "id": "R2",
+   "name": "弱信号不计权",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "四类弱信号：No Eligibility / Fitness / Unknown Injury / Called Up To National Team"
+  },
+  {
+   "id": "R3",
+   "name": "条目完整、无串扰",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "判定按细则：四项非空、无相邻行串行、备注与源条目一一对应；备注未列全仅记观察项"
+  },
+  {
+   "id": "R4",
+   "name": "乘数数值合法",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "区间 + 按球员明细重算（容差 0.005）"
+  },
+  {
+   "id": "R5",
+   "name": "去重、去冲突",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": ""
+  },
+  {
+   "id": "R6",
+   "name": "版本三方一致、单调不回退",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "本地/上一版/远端三处比对，version 与 updatedAt 对账"
+  },
+  {
+   "id": "R7",
+   "name": "差异可解释",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "对比 2026120802：新增 1、消失 0、变动 10"
+  },
+  {
+   "id": "R8",
+   "name": "简报场次与赛程一致",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "2 份简报 / 16 场；2026-12-09.md 8 场；概率和容差 ±2pt；latest.md 8 场；概率和容差 ±2pt；跳过样例：cup-sample-20261209.md"
+  }
+ ],
+ "observations": {
+  "note_missing": [
+   {
+    "team": "Barcelona",
+    "players": [
+     "X. Espart"
+    ]
+   },
+   {
+    "team": "Leverkusen",
+    "players": [
+     "T. Oermann",
+     "V. Boniface"
+    ]
+   },
+   {
+    "team": "Bayern Munich",
+    "players": [
+     "K. Laimer",
+     "M. Neuer",
+     "S. Gnabry"
+    ]
+   },
+   {
+    "team": "Dortmund",
+    "players": [
+     "L. Reggiani",
+     "S. Inacio",
+     "W. Anton"
+    ]
+   },
+   {
+    "team": "Borussia Monchengladbach",
+    "players": [
+     "R. Hack"
+    ]
+   },
+   {
+    "team": "Bournemouth",
+    "players": [
+     "Max Aarons",
+     "Veljko Milosavljevic"
+    ]
+   },
+   {
+    "team": "Fulham",
+    "players": [
+     "Ryan Sessegnon"
+    ]
+   },
+   {
+    "team": "Hoffenheim",
+    "players": [
+     "W. Burger"
+    ]
+   },
+   {
+    "team": "Le Havre",
+    "players": [
+     "T. Pembélé"
+    ]
+   },
+   {
+    "team": "Stuttgart",
+    "players": [
+     "Y. Spalt"
+    ]
+   }
+  ]
+ },
+ "log": [],
+ "gaps": [],
+ "seedGaps": [],
+ "summary": {
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "pending": 0,
+  "issueCount": 0
+ }
+}

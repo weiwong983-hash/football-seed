@@ -378,7 +378,9 @@
      "rank": 15,
      "points": 13.0,
      "played": 14.0,
-     "seedNames": []
+     "seedNames": [
+      "Celta Vigo"
+     ]
     },
     {
      "id": "94",
@@ -1596,7 +1598,14 @@
    "displayName": "Brentford",
    "rank": 6,
    "similarity": 1.0
+  },
+  "Celta Vigo": {
+   "league": "laliga",
+   "id": "85",
+   "displayName": "Celta Vigo",
+   "rank": 15,
+   "similarity": 1.0
   }
  },
- "note": "bySeedName 以 App（football-data 短名）为准；formerName 记录改名前写法 2026-12-08 补 Brentford（id 337，英超第6）为种子队名，随新队入种子。"
+ "note": "bySeedName 以 App（football-data 短名）为准；formerName 记录改名前写法 2026-12-08 补 Brentford（id 337，英超第6）为种子队名，随新队入种子。 2026-12-09 补 Celta Vigo（id 85，西甲第15）为种子队名。"
 }

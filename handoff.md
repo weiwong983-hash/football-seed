@@ -5,6 +5,7 @@
 - 质检 seed `v2026121002`：P0 三闸 + R1~R8 全过，trust=trusted
 - 入库：qc/qc_report_2026121002.json, qc/qc_summary_2026121002.md, briefs/2026-12-10.md, briefs/latest.md
 - 报告：`qc/qc_report_2026121002.json`
+- 展示层映射修复（用户拍板方案1，未改乘数/概率口径）：teams_zh.json 补 Anderlecht→安德莱赫特、Union St.-Gilloise→圣吉罗斯译名，别名补 TSG Hoffenheim→Hoffenheim、AFC Bournemouth→Bournemouth；predictor `src/availability.js` 别名表同步补 afcbournemouth、tsghoffenheim 归一键。修复 Anderlecht/TSG/Union 队名未中文化、AFC Bournemouth 与 TSG Hoffenheim 伤停前缀对不上漏写。
 
 ### 09:13 发布闸门（质检通过自动推送）
 

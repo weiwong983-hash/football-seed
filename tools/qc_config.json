@@ -12,6 +12,17 @@
       "checked_at": "2026-12-07T09:0x+08:00",
       "why": "两人由 out 转 returning（权重 0），attackImpact -0.08/-0.05 不再计入，0.82→0.95 与源站「due back today/tomorrow」一致，非抽取错误",
       "by": "qc 侧回源核验"
+    },
+    {
+      "date": "2026-12-10",
+      "team": "Napoli",
+      "field": "attack",
+      "delta": 0.13,
+      "quote": "源站 Napoli 伤停仅 4 行：A. Buongiorno · CB Knee Surgery out since 17 Jul · 10 games missed；A. Meret · GK Lumbar Vertebra Fracture；A. Vergara · CAM Hamstring Injury out 18 days · 1 game missed due back 14 Feb；一名 CB No Eligibility out since 1 Sept · 15 games missed。K. De Bruyne、S. Lobotka 已不在伤停名单，全页检索亦无",
+      "source": "https://www.samsports.io/football/injuries",
+      "checked_at": "2026-12-10T09:14+08:00",
+      "why": "两人从上一版伤停名单消失，attackImpact 不再计入，0.840→0.970（Δ0.130）与源站一致，属真实复出，非抽取错误",
+      "by": "qc 侧回源核验"
     }
   ],
   "size_floor": 10240,

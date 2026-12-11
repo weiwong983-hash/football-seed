@@ -1,6 +1,6 @@
 {
-  "version": 2026121002,
-  "updatedAt": "2026-12-10T00:47:13.000Z",
+  "version": 2026121102,
+  "updatedAt": "2026-12-11T00:33:03.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -86,7 +86,7 @@
       "team": "Dortmund",
       "attack": 0.81,
       "defence": 1.11,
-      "note": "伤停：D. Svensson 伤缺；E. Can 伤缺；G. Konstantelias 伤缺；J. Lerma 伤缺；J. Ryerson 伤缺；K. Karetsas 伤缺"
+      "note": "伤停：D. Svensson 伤缺；E. Can 伤缺；G. Konstantelias 伤缺；J. Lerma 伤缺；K. Karetsas 伤缺；L. Reggiani 伤缺"
     },
     {
       "team": "Borussia Monchengladbach",
@@ -198,9 +198,9 @@
     },
     {
       "team": "Hamburg",
-      "attack": 0.75,
-      "defence": 1.03,
-      "note": "伤停：A. Sambi Lokonga 伤缺；B. Nadir 伤缺；Kofi Jeremy Amoako 伤缺；M. Muheim 伤缺；N. Remberg 伤缺；Y. Poulsen 伤缺"
+      "attack": 0.72,
+      "defence": 1.07,
+      "note": "伤停：A. Sambi Lokonga 伤缺；B. Nadir 伤缺；I. Pherai 伤缺；Kofi Jeremy Amoako 伤缺；M. Muheim 伤缺；N. Remberg 伤缺"
     },
     {
       "team": "Hoffenheim",
@@ -211,8 +211,8 @@
     {
       "team": "Inter",
       "attack": 0.85,
-      "defence": 1.11,
-      "note": "伤停：A. Bastoni 伤缺；Carlos Augusto 伤缺；H. Çalhanoğlu 伤缺；Y. Bisseck 伤缺"
+      "defence": 1.09,
+      "note": "伤停：A. Bastoni 伤缺；Carlos Augusto 伤缺；H. Çalhanoğlu 伤缺"
     },
     {
       "team": "Juventus",
@@ -276,9 +276,9 @@
     },
     {
       "team": "Lyon",
-      "attack": 0.86,
+      "attack": 0.83,
       "defence": 1.07,
-      "note": "伤停：Clinton Mata 伤缺；M. Bidstrup 伤缺；M. Ouédraogo 伤缺；P. Šulc 伤缺；T. Morton 伤缺"
+      "note": "伤停：Alejandro Gomes Rodriguez 伤缺；Clinton Mata 伤缺；M. Bidstrup 伤缺；M. Ouédraogo 伤缺；P. Šulc 伤缺；T. Morton 伤缺"
     },
     {
       "team": "Mainz",
@@ -366,9 +366,9 @@
     },
     {
       "team": "Real Madrid",
-      "attack": 0.89,
-      "defence": 1.11,
-      "note": "伤停：F. Mendy 伤缺；I. Konaté 伤缺；Raúl Asencio 伤缺；Rodrygo 伤缺"
+      "attack": 0.9,
+      "defence": 1.07,
+      "note": "伤停：F. Mendy 伤缺；Raúl Asencio 伤缺；Rodrygo 伤缺"
     },
     {
       "team": "Real Sociedad",
@@ -396,9 +396,9 @@
     },
     {
       "team": "Sevilla",
-      "attack": 0.95,
-      "defence": 1.04,
-      "note": "伤停：Alfon González 伤缺；José Ángel Carmona 伤缺；M. Sierra 伤缺"
+      "attack": 0.9,
+      "defence": 1.05,
+      "note": "伤停：Alfon González 伤缺；Jon Guridi 伤缺；José Ángel Carmona 伤缺；M. Sierra 伤缺"
     },
     {
       "team": "Strasbourg",

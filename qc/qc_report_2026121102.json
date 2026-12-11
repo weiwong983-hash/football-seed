@@ -1,7 +1,7 @@
 {
  "trust": "trusted",
  "seedVersion": 2026121102,
- "checkedAt": "2026-12-11T08:44:51+08:00",
+ "checkedAt": "2026-12-11T09:54:15+08:00",
  "rules": [
   {
    "id": "R1",
@@ -57,7 +57,7 @@
    "pass": true,
    "pending": false,
    "issues": [],
-   "note": "对比 2026121002：新增 0、消失 0、变动 6"
+   "note": "对比 2026121102：新增 0、消失 0、变动 0"
   },
   {
    "id": "R8",
@@ -65,7 +65,7 @@
    "pass": true,
    "pending": false,
    "issues": [],
-   "note": "今日无简报（本侧不产简报），R8 不适用；目录里只有过期旧简报"
+   "note": "2 份简报 / 6 场；2026-12-11.md 3 场；概率和容差 ±2pt；latest.md 3 场；概率和容差 ±2pt；跳过样例：cup-sample-20261209.md"
   }
  ],
  "observations": {

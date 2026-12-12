@@ -5,6 +5,7 @@
 - 质检 seed `v2026121202`：P0 三闸 + R1~R8 全过，trust=trusted
 - 入库：lineup_seed.json, qc/qc_report_2026121202.json, qc/qc_summary_2026121202.md, briefs/2026-12-12.md, briefs/latest.md
 - 报告：`qc/qc_report_2026121202.json`
+- 展示层映射补全（未改乘数/概率口径）：teams_zh.json 补 Leeds United→利兹联译名、别名 Leeds United AFC→Leeds；修复该场因客队未命中致整场回退英文（Liverpool 连带显示英文）。
 
 ### 08:39 发布闸门（质检通过自动推送）
 

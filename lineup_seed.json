@@ -1,6 +1,6 @@
 {
-  "version": 2026121102,
-  "updatedAt": "2026-12-11T00:33:03.000Z",
+  "version": 2026121201,
+  "updatedAt": "2026-12-12T00:39:33.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -18,9 +18,9 @@
     },
     {
       "team": "Arsenal",
-      "attack": 0.86,
-      "defence": 1.02,
-      "note": "伤停：Bukayo Saka 伤缺；Martín Zubimendi 伤缺"
+      "attack": 0.91,
+      "defence": 1.01,
+      "note": "伤停：Bukayo Saka 伤缺"
     },
     {
       "team": "Aston Villa",
@@ -48,9 +48,9 @@
     },
     {
       "team": "Augsburg",
-      "attack": 0.99,
-      "defence": 1.06,
-      "note": "伤停：C. Matsima 伤缺；Noahkai Kai Daniel Banks 伤缺"
+      "attack": 0.95,
+      "defence": 1.04,
+      "note": "伤停：A. Claude-Maurice 伤缺；C. Matsima 伤缺；Y. Keitel 伤缺"
     },
     {
       "team": "Auxerre",
@@ -78,21 +78,21 @@
     },
     {
       "team": "Bologna",
-      "attack": 0.97,
+      "attack": 0.99,
       "defence": 1.04,
-      "note": "伤停：E. Holm 伤缺；O. El Azzouzi 伤缺"
+      "note": "伤停：E. Holm 伤缺"
     },
     {
       "team": "Dortmund",
-      "attack": 0.81,
-      "defence": 1.11,
-      "note": "伤停：D. Svensson 伤缺；E. Can 伤缺；G. Konstantelias 伤缺；J. Lerma 伤缺；K. Karetsas 伤缺；L. Reggiani 伤缺"
+      "attack": 0.83,
+      "defence": 1.17,
+      "note": "伤停：D. Svensson 伤缺；E. Can 伤缺；G. Kobel 伤缺；G. Konstantelias 伤缺；J. Lerma 伤缺；K. Karetsas 伤缺"
     },
     {
       "team": "Borussia Monchengladbach",
-      "attack": 0.88,
+      "attack": 0.97,
       "defence": 1.1,
-      "note": "伤停：D. Hashioka 伤缺；E. Leopold 伤缺；F. Fleck 伤缺；J. Leszczyński 伤缺；L. Ullrich 伤缺；P. Sander 停赛"
+      "note": "伤停：D. Hashioka 伤缺；E. Leopold 伤缺；J. Leszczyński 伤缺；L. Ullrich 伤缺；P. Sander 停赛"
     },
     {
       "team": "Bournemouth",
@@ -127,8 +127,8 @@
     {
       "team": "Celta Vigo",
       "attack": 0.91,
-      "defence": 1.01,
-      "note": "伤停：Iago Aspas 伤缺"
+      "defence": 1.03,
+      "note": "伤停：Álvaro Núñez 伤缺；Iago Aspas 伤缺"
     },
     {
       "team": "Chelsea",
@@ -144,9 +144,9 @@
     },
     {
       "team": "Crystal Palace",
-      "attack": 0.95,
-      "defence": 1.03,
-      "note": "伤停：Chadi Riad 伤缺；Yéremy Pino 停赛"
+      "attack": 1.0,
+      "defence": 1.02,
+      "note": "伤停：Chadi Riad 伤缺"
     },
     {
       "team": "Eintracht Frankfurt",
@@ -180,9 +180,9 @@
     },
     {
       "team": "Fulham",
-      "attack": 0.91,
-      "defence": 1.12,
-      "note": "伤停：Benjamin Lecomte 伤缺；Calvin Bassey 停赛；Hugo Larsson 伤缺；Joachim Andersen 伤缺；Josh King 伤缺；Oscar Bobb 伤缺"
+      "attack": 0.92,
+      "defence": 1.08,
+      "note": "伤停：Benjamin Lecomte 伤缺；Calvin Bassey 停赛；Hugo Larsson 伤缺；Josh King 伤缺；Oscar Bobb 伤缺；Ryan Sessegnon 伤缺"
     },
     {
       "team": "Genoa",
@@ -192,9 +192,9 @@
     },
     {
       "team": "Getafe",
-      "attack": 0.88,
-      "defence": 1.05,
-      "note": "伤停：Christantus Uche 伤缺；Daniel Carvajal 伤缺；Orel Johnson Mangala 停赛"
+      "attack": 0.93,
+      "defence": 1.04,
+      "note": "伤停：Christantus Uche 伤缺；Daniel Carvajal 伤缺"
     },
     {
       "team": "Hamburg",
@@ -204,9 +204,9 @@
     },
     {
       "team": "Hoffenheim",
-      "attack": 0.91,
-      "defence": 1.14,
-      "note": "伤停：A. Hajdari 伤缺；L. Engelns 伤缺；Nathan De Cat 伤缺；O. Kabak 停赛；R. Hranáč 伤缺；V. Gendrey 伤缺"
+      "attack": 0.81,
+      "defence": 1.19,
+      "note": "伤停：A. Hajdari 伤缺；A. Kramarić 伤缺；Bernardo 伤缺；L. Engelns 伤缺；Nathan De Cat 伤缺；O. Kabak 停赛"
     },
     {
       "team": "Inter",
@@ -235,8 +235,8 @@
     {
       "team": "Lecce",
       "attack": 0.89,
-      "defence": 1.03,
-      "note": "伤停：I. Ilić 伤缺；S. Pierotti 伤缺；Tiago Gabriel 伤缺"
+      "defence": 1.01,
+      "note": "伤停：I. Ilić 伤缺；S. Pierotti 伤缺"
     },
     {
       "team": "Leeds",
@@ -373,8 +373,8 @@
     {
       "team": "Real Sociedad",
       "attack": 0.94,
-      "defence": 1.02,
-      "note": "伤停：Barrenetxea 伤缺；Jon Martín 停赛"
+      "defence": 1.0,
+      "note": "伤停：Barrenetxea 伤缺"
     },
     {
       "team": "Rennes",
@@ -409,8 +409,8 @@
     {
       "team": "Stuttgart",
       "attack": 0.95,
-      "defence": 1.18,
-      "note": "伤停：D. Zagadou 伤缺；Finn Jeltsch 伤缺；J. Chabot 伤缺；L. Stergiou 伤缺；M. Mittelstädt 伤缺；S. Drljača 伤缺"
+      "defence": 1.16,
+      "note": "伤停：D. Zagadou 伤缺；J. Chabot 伤缺；L. Stergiou 伤缺；M. Mittelstädt 伤缺；S. Drljača 伤缺；Y. Spalt 伤缺"
     },
     {
       "team": "Sunderland",

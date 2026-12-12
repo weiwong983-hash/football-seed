@@ -1,3 +1,11 @@
+## 2026-12-12
+
+### 08:39 发布闸门（质检通过自动推送）
+
+- 质检 seed `v2026121201`：P0 三闸 + R1~R8 全过，trust=trusted
+- 入库：lineup_seed.json, qc/qc_report_2026121201.json, qc/qc_summary_2026121201.md
+- 报告：`qc/qc_report_2026121201.json`
+
 ## 2026-12-11
 
 ### 09:54 发布闸门（质检通过自动推送）

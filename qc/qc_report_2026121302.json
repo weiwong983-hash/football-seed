@@ -1,7 +1,7 @@
 {
  "trust": "trusted",
  "seedVersion": 2026121302,
- "checkedAt": "2026-12-13T08:58:57+08:00",
+ "checkedAt": "2026-12-13T14:20:18+08:00",
  "rules": [
   {
    "id": "R1",
@@ -57,7 +57,7 @@
    "pass": true,
    "pending": false,
    "issues": [],
-   "note": "对比 2026121202：新增 3、消失 2、变动 33；溯源豁免 1 条：Cagliari·attack 已溯源：源站 Cagliari 伤停 4 行：A. Deiola · CM Yellow Card Suspension；M. Felici · LM Cruciate Ligament Tear out since 8 Sept · 1 game missed；P. Mendy · ST Red Card Suspension；R. Kofler · CB Stress Reaction Of The Bone out 8 days · 1 game missed。上一版仅 Felici、Kofler 两行，Deiola 与 P. Mendy 两张停赛为新增（https://www.samsports.io/football/injuries，2026-12-13T09:01+08:00）"
+   "note": "对比 2026121302：新增 0、消失 0、变动 0"
   },
   {
    "id": "R8",
@@ -65,7 +65,7 @@
    "pass": true,
    "pending": false,
    "issues": [],
-   "note": "今日无简报（本侧不产简报），R8 不适用；目录里只有过期旧简报"
+   "note": "2 份简报 / 34 场；2026-12-13.md 17 场；概率和容差 ±2pt；latest.md 17 场；概率和容差 ±2pt；跳过样例：cup-sample-20261209.md"
   }
  ],
  "observations": {

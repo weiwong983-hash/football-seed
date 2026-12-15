@@ -371,9 +371,26 @@ def _player_id_via_search(disp):
     return None
 
 
-def r1_roster(seed, avail, mapping, cache_dir, rule, log=None):
+def _r1_exempt(cfg, team, player):
+    """单人溯源豁免：源站确有该行、但 ESPN 名单口径无法确认归属时使用。
+    与 R7 豁免同口径：必须带原文摘录 + 回源时间，按「日期+队+球员」生效，跨日自动失效。"""
+    if not cfg or not player:
+        return None
+    vdate = str((cfg.get("_seed_version") or ""))[:8]
+    for ex in cfg.get("r1_exempt") or []:
+        exdate = str(ex.get("date") or "").replace("-", "")
+        if vdate and exdate and exdate != vdate:
+            continue
+        if ex.get("team") == team and norm_name(ex.get("player")) == norm_name(player) \
+                and ex.get("quote") and ex.get("checked_at"):
+            return ex
+    return None
+
+
+def r1_roster(seed, avail, mapping, cache_dir, rule, log=None, cfg=None):
     issues, pending = [], 0
     verified = []
+    exempted = []
     log = log if log is not None else []
     items = seed.get("items") or []
     rosters, unmapped, unreachable = {}, [], []
@@ -417,6 +434,10 @@ def r1_roster(seed, avail, mapping, cache_dir, rule, log=None):
                     other_club = e["team"]
                     break
             if other_club:
+                ex = _r1_exempt(cfg, team, name)
+                if ex:
+                    exempted.append((team, name, ex))
+                    continue
                 issues.append({"team": team, "player": name, "field": "team",
                                "actual": "%s（实际在 %s 名单内）" % (team, other_club),
                                "expected": "%s 名单内" % mapping[team]["espn"],
@@ -438,6 +459,10 @@ def r1_roster(seed, avail, mapping, cache_dir, rule, log=None):
             else:
                 for disp, sub in hits:
                     if same_person(disp) and sub and _is_club(sub) and not _club_like(sub, mapping[team]["espn"]):
+                        ex = _r1_exempt(cfg, team, name)
+                        if ex:
+                            exempted.append((team, name, ex))
+                            break
                         issues.append({"team": team, "player": name, "field": "team",
                                        "actual": "%s（ESPN 显示属 %s）" % (team, sub),
                                        "expected": "%s 名单内" % mapping[team]["espn"],
@@ -449,9 +474,12 @@ def r1_roster(seed, avail, mapping, cache_dir, rule, log=None):
                                    "actual": "本队名单未找到（最佳 %.2f）" % score,
                                    "expected": "%s 名单内，或双源确认" % mapping[team]["espn"],
                                    "cause": "单源不可证，待双源核实"})
+    note = "ESPN 公开 roster 逐名核对（%d 名），其中 %d 名经 ESPN 搜索二次确认；查不到且无线索的标待核" % (checked, len(verified))
+    if exempted:
+        note += "；单人溯源豁免 %d 名（%s）" % (
+            len(exempted), "、".join("%s %s" % (t, p) for t, p, _ in exempted))
     rule.add("R1", "名单归属一致", not any(i["cause"] in ("源站脏数据/抽取错配", "名单源缺失") for i in issues),
-             issues, pending=bool(pending),
-             note="ESPN 公开 roster 逐名核对（%d 名），其中 %d 名经 ESPN 搜索二次确认；查不到且无线索的标待核" % (checked, len(verified)))
+             issues, pending=bool(pending), note=note)
 
 
 # ---------------------------------------------------------------- R2 弱信号
@@ -913,7 +941,8 @@ def main(argv=None):
                                            "issueCount": len(gate)}}
     else:
         mapping = build_team_map(avail, args.cache, log)
-        r1_roster(seed, avail, mapping, args.cache, rules, log)
+        cfg["_seed_version"] = seed.get("version")
+        r1_roster(seed, avail, mapping, args.cache, rules, log, cfg)
         r2_weak(seed, avail, cfg, rules)
         r3_completeness(seed, avail, rules, obs)
         r4_multiplier(seed, avail, cfg, rules)

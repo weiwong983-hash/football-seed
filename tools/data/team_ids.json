@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "source": "ESPN standings (current season)",
- "updatedAt": "2026-12-13T09:00:00+08:00",
+ "updatedAt": "2026-12-15T09:10:00+08:00",
  "leagues": {
   "epl": {
    "espnSlug": "eng.1",
@@ -426,7 +426,9 @@
      "rank": 19,
      "points": 11.0,
      "played": 14.0,
-     "seedNames": []
+     "seedNames": [
+      "Elche"
+     ]
     },
     {
      "id": "99",
@@ -1632,7 +1634,14 @@
    "displayName": "Real Betis",
    "rank": 4,
    "similarity": 1.0
+  },
+  "Elche": {
+   "league": "laliga",
+   "id": "3751",
+   "displayName": "Elche",
+   "rank": 19,
+   "similarity": 1.0
   }
  },
- "note": "bySeedName 以 App（football-data 短名）为准；formerName 记录改名前写法 2026-12-08 补 Brentford（id 337，英超第6）为种子队名，随新队入种子。 2026-12-09 补 Celta Vigo（id 85，西甲第15）为种子队名。 2026-12-13 补 Angers（id 7868，法甲第17）、Osasuna（id 97，西甲第12）、Real Betis（id 244，西甲第4）为种子队名，随新队入种子。"
+ "note": "bySeedName 以 App（football-data 短名）为准；formerName 记录改名前写法 2026-12-08 补 Brentford（id 337，英超第6）为种子队名，随新队入种子。 2026-12-09 补 Celta Vigo（id 85，西甲第15）为种子队名。 2026-12-13 补 Angers（id 7868，法甲第17）、Osasuna（id 97，西甲第12）、Real Betis（id 244，西甲第4）为种子队名，随新队入种子。 2026-12-15 补 Elche（id 3751，西甲第19）为种子队名。"
 }

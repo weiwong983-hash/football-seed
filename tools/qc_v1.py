@@ -75,7 +75,7 @@ def norm_txt(s):
 def norm_name(s):
     """人名归一：去重音、去标点、首字母缩写统一成 'a' 形式。"""
     s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().lower()
-    s = s.replace("&", " and ").replace(".", " ").replace("-", " ")
+    s = s.replace("&", " and ").replace(".", " ").replace("-", " ").replace("'", "").replace("\u2019", "")
     return [w for w in re.split(r"\s+", s) if w]
 
 
@@ -214,6 +214,11 @@ def name_sim(ours, entry):
             continue
         if o == c:
             return 1.0
+        if len(o) >= 2 and len(c) >= 2 and o[0] == c[-1] and o[-1] == c[0] \
+                and len(o[-1]) > 3:
+            return 0.92                      # 名姓倒序（Moussa Ndiaye / N'Diaye Moussa）
+        if len(o) == 1 and len(o[0]) > 3 and c[0] == o[0]:
+            return 0.88                      # 种子只写名（Silas / Silas Katompa-Mvumpa）
         if set(c) <= set(o) and c[0] == o[0]:
             return 0.95                      # 全名 vs 缩写（Diego López Noguerol / Diego López）
         if set(o) <= set(c) and len(o) == len(c) - 1 and len(o[0]) <= 3:
@@ -223,6 +228,21 @@ def name_sim(ours, entry):
             r = max(r, 0.80)
         best = max(best, r)
     return best
+
+
+def _surname_match(name, entry):
+    """跨队归属复核：姓氏必须出现在对方名单条目里（名姓倒序也算）。"""
+    o = norm_name(name)
+    if not o:
+        return False
+    tail = o[-1]
+    if len(tail) <= 3:
+        return False
+    for cand in (entry.get("full"), entry.get("short")):
+        c = norm_name(cand)
+        if c and tail in (c[0], c[-1]):
+            return True
+    return False
 
 
 def best_in_roster(name, roster):
@@ -430,7 +450,8 @@ def r1_roster(seed, avail, mapping, cache_dir, rule, log=None, cfg=None):
             for e in idx:
                 if e["team"] == mapping[team]["espn"]:
                     continue
-                if name_sim(name, e) >= 0.85:
+                # 跨队归属必须姓氏对得上，避免「同名单字/同姓不同人」被误判到他队
+                if name_sim(name, e) >= 0.85 and _surname_match(name, e):
                     other_club = e["team"]
                     break
             if other_club:

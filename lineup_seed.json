@@ -1,6 +1,6 @@
 {
-  "version": 2026121602,
-  "updatedAt": "2026-12-16T00:41:19.000Z",
+  "version": 2026121702,
+  "updatedAt": "2026-12-17T00:30:44.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -36,9 +36,9 @@
     },
     {
       "team": "Atalanta",
-      "attack": 0.93,
+      "attack": 0.95,
       "defence": 1.05,
-      "note": "伤停：G. Gaetano 伤缺；G. Raspadori 伤缺；M. Carnesecchi 伤缺"
+      "note": "伤停：G. Raspadori 伤缺；M. Carnesecchi 伤缺"
     },
     {
       "team": "Ath Bilbao",
@@ -48,9 +48,9 @@
     },
     {
       "team": "Atletico Madrid",
-      "attack": 0.74,
+      "attack": 0.8,
       "defence": 1.02,
-      "note": "伤停：A. Lookman 伤缺；A. Sørloth 伤缺；Álex Baena 伤缺；M. Hjulmand 停赛"
+      "note": "伤停：A. Lookman 伤缺；Álex Baena 伤缺；M. Hjulmand 停赛"
     },
     {
       "team": "Auxerre",
@@ -79,8 +79,8 @@
     {
       "team": "Bologna",
       "attack": 0.96,
-      "defence": 1.06,
-      "note": "伤停：E. Holm 伤缺；Jay Enem 伤缺；M. Vitík 伤缺"
+      "defence": 1.08,
+      "note": "伤停：E. Holm 伤缺；Jay Enem 伤缺；Juan Miranda 伤缺；M. Vitík 伤缺"
     },
     {
       "team": "Dortmund",
@@ -114,9 +114,9 @@
     },
     {
       "team": "Brighton",
-      "attack": 0.98,
-      "defence": 1.0,
-      "note": "伤停：Malick Yalcouyé 伤缺"
+      "attack": 0.97,
+      "defence": 1.04,
+      "note": "伤停：Lewis Dunk 伤缺；Malick Yalcouyé 伤缺"
     },
     {
       "team": "Cagliari",
@@ -192,9 +192,9 @@
     },
     {
       "team": "Genoa",
-      "attack": 0.89,
-      "defence": 1.03,
-      "note": "伤停：L. Colombo 伤缺；S. Otoa 伤缺；T. Baldanzi 伤缺"
+      "attack": 0.94,
+      "defence": 1.0,
+      "note": "伤停：L. Colombo 伤缺"
     },
     {
       "team": "Getafe",
@@ -204,9 +204,9 @@
     },
     {
       "team": "Hamburg",
-      "attack": 0.74,
-      "defence": 1.07,
-      "note": "伤停：A. Sambi Lokonga 伤缺；B. Nadir 伤缺；Kofi Jeremy Amoako 伤缺；M. Muheim 伤缺；N. Remberg 伤缺；W. Omari 伤缺"
+      "attack": 0.79,
+      "defence": 1.06,
+      "note": "伤停：B. Nadir 伤缺；Kofi Jeremy Amoako 伤缺；M. Muheim 伤缺；N. Remberg 伤缺；W. Omari 伤缺；Y. Poulsen 伤缺"
     },
     {
       "team": "Hoffenheim",
@@ -288,9 +288,9 @@
     },
     {
       "team": "Manchester United",
-      "attack": 0.87,
-      "defence": 1.02,
-      "note": "伤停：Benjamin Sesko 伤缺；Carlos Baleba 伤缺；Manuel Ugarte 伤缺"
+      "attack": 0.85,
+      "defence": 1.1,
+      "note": "伤停：Benjamin Sesko 伤缺；Carlos Baleba 伤缺；Leny Yoro 伤缺；Lisandro Martínez 伤缺；Manuel Ugarte 伤缺"
     },
     {
       "team": "Marseille",
@@ -306,9 +306,9 @@
     },
     {
       "team": "Napoli",
-      "attack": 0.96,
-      "defence": 1.16,
-      "note": "伤停：A. Buongiorno 伤缺；A. Meret 伤缺；A. Vergara 伤缺；Costantino Favasuli 伤缺；Luca Marianucci 伤缺；S. Beukema 伤缺"
+      "attack": 0.88,
+      "defence": 1.18,
+      "note": "伤停：A. Buongiorno 伤缺；A. Meret 伤缺；A. Vergara 伤缺；Costantino Favasuli 伤缺；K. De Bruyne 伤缺；Luca Marianucci 伤缺"
     },
     {
       "team": "Nice",
@@ -342,9 +342,9 @@
     },
     {
       "team": "Parma",
-      "attack": 0.91,
+      "attack": 0.94,
       "defence": 1.05,
-      "note": "伤停：Diego Carlos 伤缺；G. Fabbian 停赛；S. Britschgi 伤缺"
+      "note": "伤停：Diego Carlos 伤缺；G. Fabbian 停赛"
     },
     {
       "team": "RB Leipzig",
@@ -385,8 +385,8 @@
     {
       "team": "Roma",
       "attack": 0.86,
-      "defence": 1.07,
-      "note": "伤停：G. Mancini 伤缺；L. Pellegrini 伤缺；Wesley 伤缺"
+      "defence": 1.09,
+      "note": "伤停：G. Mancini 伤缺；L. Pellegrini 伤缺；N. Molina 伤缺；Wesley 伤缺"
     },
     {
       "team": "Sassuolo",
@@ -420,9 +420,9 @@
     },
     {
       "team": "Torino",
-      "attack": 0.97,
-      "defence": 1.06,
-      "note": "伤停：A. Cacciamani 伤缺；A. Ismajli 伤缺；Rafik Belghali 伤缺"
+      "attack": 0.98,
+      "defence": 1.02,
+      "note": "伤停：A. Cacciamani 伤缺；Rafik Belghali 伤缺"
     },
     {
       "team": "Tottenham Hotspur",

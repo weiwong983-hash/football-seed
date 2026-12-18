@@ -1,6 +1,6 @@
 {
-  "version": 2026121702,
-  "updatedAt": "2026-12-17T00:30:44.000Z",
+  "version": 2026121802,
+  "updatedAt": "2026-12-18T00:28:48.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -67,8 +67,8 @@
     {
       "team": "Leverkusen",
       "attack": 0.83,
-      "defence": 1.1,
-      "note": "伤停：F. Medina 停赛；K. Eichhorn 伤缺；M. Terrier 伤缺；R. Andrich 伤缺；T. Oermann 伤缺；V. Boniface 伤缺"
+      "defence": 1.08,
+      "note": "伤停：K. Eichhorn 伤缺；M. Terrier 伤缺；R. Andrich 伤缺；T. Oermann 伤缺；V. Boniface 伤缺"
     },
     {
       "team": "Bayern Munich",
@@ -78,15 +78,15 @@
     },
     {
       "team": "Bologna",
-      "attack": 0.96,
+      "attack": 0.94,
       "defence": 1.08,
-      "note": "伤停：E. Holm 伤缺；Jay Enem 伤缺；Juan Miranda 伤缺；M. Vitík 伤缺"
+      "note": "伤停：E. Holm 伤缺；Jay Enem 伤缺；Juan Miranda 伤缺；M. Vitík 伤缺；T. Pobega 停赛"
     },
     {
       "team": "Dortmund",
-      "attack": 0.84,
-      "defence": 1.13,
-      "note": "伤停：D. Svensson 伤缺；E. Can 伤缺；Enzo dos Santos 伤缺；G. Kobel 伤缺；G. Konstantelias 伤缺；J. Lerma 伤缺"
+      "attack": 0.79,
+      "defence": 1.14,
+      "note": "伤停：D. Svensson 伤缺；E. Can 伤缺；Enzo dos Santos 伤缺；F. Nmecha 停赛；G. Kobel 伤缺；G. Konstantelias 伤缺"
     },
     {
       "team": "Borussia Monchengladbach",
@@ -210,15 +210,15 @@
     },
     {
       "team": "Hoffenheim",
-      "attack": 0.93,
+      "attack": 0.91,
       "defence": 1.14,
       "note": "伤停：A. Hajdari 伤缺；Bernardo 伤缺；L. Engelns 伤缺；Nathan De Cat 伤缺；O. Kabak 停赛；V. Gendrey 伤缺"
     },
     {
       "team": "Inter",
       "attack": 0.82,
-      "defence": 1.13,
-      "note": "伤停：A. Bastoni 伤缺；Carlos Augusto 伤缺；H. Çalhanoğlu 伤缺；M. Akanji 停赛；P. Zieliński 伤缺"
+      "defence": 1.15,
+      "note": "伤停：A. Bastoni 伤缺；A. Diouf 伤缺；Carlos Augusto 伤缺；H. Çalhanoğlu 伤缺；M. Akanji 停赛；P. Zieliński 伤缺"
     },
     {
       "team": "Juventus",
@@ -270,9 +270,9 @@
     },
     {
       "team": "Liverpool",
-      "attack": 0.89,
-      "defence": 1.0,
-      "note": "伤停：Federico Chiesa 伤缺；Hugo Ekitiké 伤缺；Wataru Endo 伤缺"
+      "attack": 0.87,
+      "defence": 1.06,
+      "note": "伤停：Federico Chiesa 伤缺；Hugo Ekitiké 伤缺；Virgil van Dijk 伤缺；Wataru Endo 伤缺"
     },
     {
       "team": "Lyon",
@@ -366,9 +366,9 @@
     },
     {
       "team": "Real Madrid",
-      "attack": 0.9,
-      "defence": 1.07,
-      "note": "伤停：F. Mendy 伤缺；Raúl Asencio 伤缺；Rodrygo 伤缺"
+      "attack": 0.89,
+      "defence": 1.11,
+      "note": "伤停：D. Huijsen 伤缺；F. Mendy 伤缺；Raúl Asencio 伤缺；Rodrygo 伤缺"
     },
     {
       "team": "Real Sociedad",
@@ -396,9 +396,9 @@
     },
     {
       "team": "Sevilla",
-      "attack": 0.95,
+      "attack": 0.93,
       "defence": 1.06,
-      "note": "伤停：Alfon González 伤缺；José Ángel Carmona 伤缺；M. Sierra 伤缺；Marcão 伤缺"
+      "note": "伤停：Alfon González 伤缺；José Ángel Carmona 伤缺；M. Sierra 伤缺；Marcão 伤缺；Peque Fernández 伤缺"
     },
     {
       "team": "Strasbourg",
@@ -420,9 +420,9 @@
     },
     {
       "team": "Torino",
-      "attack": 0.98,
-      "defence": 1.02,
-      "note": "伤停：A. Cacciamani 伤缺；Rafik Belghali 伤缺"
+      "attack": 0.97,
+      "defence": 1.06,
+      "note": "伤停：A. Cacciamani 伤缺；P. Comuzzo 停赛；Rafik Belghali 伤缺"
     },
     {
       "team": "Tottenham Hotspur",
@@ -444,9 +444,9 @@
     },
     {
       "team": "Union Berlin",
-      "attack": 0.97,
-      "defence": 1.16,
-      "note": "伤停：Andrik Markgraf 伤缺；Felix Uduokhai 伤缺；J. Juranović 伤缺；R. Skov 伤缺；S. Nsoki 伤缺"
+      "attack": 0.92,
+      "defence": 1.17,
+      "note": "伤停：Andrik Markgraf 伤缺；D. Köhn 停赛；Felix Uduokhai 伤缺；J. Juranović 伤缺；R. Skov 伤缺；S. Nsoki 伤缺"
     },
     {
       "team": "Valencia",
@@ -462,9 +462,9 @@
     },
     {
       "team": "Werder Bremen",
-      "attack": 0.86,
-      "defence": 1.09,
-      "note": "伤停：F. Agu 伤缺；K. Topp 伤缺；Mitchell Weiser 伤缺；Moussa Ndiaye 伤缺；O. Deman 伤缺；S. Musah 伤缺"
+      "attack": 0.85,
+      "defence": 1.13,
+      "note": "伤停：F. Agu 伤缺；K. Topp 伤缺；M. Friedl 停赛；Mitchell Weiser 伤缺；Moussa Ndiaye 伤缺；O. Deman 伤缺"
     }
   ],
   "meta": {

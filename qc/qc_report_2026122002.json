@@ -1,7 +1,7 @@
 {
  "trust": "trusted",
  "seedVersion": 2026122002,
- "checkedAt": "2026-12-20T08:38:31+08:00",
+ "checkedAt": "2026-12-20T09:47:20+08:00",
  "rules": [
   {
    "id": "R1",
@@ -57,7 +57,7 @@
    "pass": true,
    "pending": false,
    "issues": [],
-   "note": "对比 2026121902：新增 0、消失 0、变动 20；溯源豁免 2 条：Inter·attack 已溯源：源站 Inter 仅 3 行：A. Diouf · RWB Muscle Fatigue out 4 days；Carlos Augusto · CM Calf Muscle Tear out 14 days；M. Akanji · CB Yellow Card Suspension。上一版 6 人中的 A. Bastoni、H. Çalhanoğlu、P. Zieliński 已不在源站伤停页，全页检索亦无（https://www.samsports.io/football/injuries，2026-12-20T08:45+08:00）；Nice·attack 已溯源：源站 Nice 仅 2 行：A. Mendy · CB Cruciate Ligament Tear out since 6 Sept · 1 game missed；L. Abergel · CDM Cruciate Ligament Tear out since 8 Aug · 6 games missed。上一版 4 人中的 H. Boudaoui、S. Diop 已不在源站伤停页，全页检索亦无（https://www.samsports.io/football/injuries，2026-12-20T08:46+08:00）"
+   "note": "对比 2026122002：新增 0、消失 0、变动 0"
   },
   {
    "id": "R8",
@@ -65,7 +65,7 @@
    "pass": true,
    "pending": false,
    "issues": [],
-   "note": "今日无简报（本侧不产简报），R8 不适用；目录里只有过期旧简报"
+   "note": "2 份简报 / 24 场；2026-12-20.md 12 场；概率和容差 ±2pt；latest.md 12 场；概率和容差 ±2pt；跳过样例：cup-sample-20261209.md"
   }
  ],
  "observations": {

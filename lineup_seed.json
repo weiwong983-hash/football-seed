@@ -1,6 +1,6 @@
 {
-  "version": 2026122002,
-  "updatedAt": "2026-12-20T00:20:51.000Z",
+  "version": 2026122102,
+  "updatedAt": "2026-12-21T00:21:52.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -54,9 +54,9 @@
     },
     {
       "team": "Auxerre",
-      "attack": 0.84,
-      "defence": 1.09,
-      "note": "伤停：A. Dioussé 伤缺；B. Okoh 伤缺；K. Danois 伤缺；L. Sy 伤缺；Romain Faivre 伤缺"
+      "attack": 0.85,
+      "defence": 1.05,
+      "note": "伤停：A. Dioussé 伤缺；K. Danois 伤缺；L. Sy 伤缺；Romain Faivre 伤缺"
     },
     {
       "team": "Barcelona",
@@ -78,15 +78,15 @@
     },
     {
       "team": "Bologna",
-      "attack": 0.94,
-      "defence": 1.06,
-      "note": "伤停：E. Holm 伤缺；Jay Enem 伤缺；Juan Miranda 伤缺；T. Pobega 停赛"
+      "attack": 0.77,
+      "defence": 1.07,
+      "note": "伤停：A. Dovbyk 伤缺；E. Holm 伤缺；Jay Enem 伤缺；Juan Miranda 伤缺；L. Ferguson 伤缺；R. Orsolini 伤缺"
     },
     {
       "team": "Dortmund",
-      "attack": 0.79,
-      "defence": 1.14,
-      "note": "伤停：D. Svensson 伤缺；E. Can 伤缺；Enzo dos Santos 伤缺；F. Nmecha 停赛；G. Kobel 伤缺；G. Konstantelias 伤缺"
+      "attack": 0.88,
+      "defence": 1.16,
+      "note": "伤停：D. Svensson 伤缺；E. Can 伤缺；Enzo dos Santos 伤缺；G. Kobel 伤缺；G. Konstantelias 伤缺；J. Lerma 伤缺"
     },
     {
       "team": "Borussia Monchengladbach",
@@ -108,9 +108,9 @@
     },
     {
       "team": "Brest",
-      "attack": 0.92,
+      "attack": 0.98,
       "defence": 1.02,
-      "note": "伤停：L. Ajorque 停赛；M. Diambou 伤缺；R. Le Guen 伤缺"
+      "note": "伤停：M. Diambou 伤缺；R. Le Guen 伤缺"
     },
     {
       "team": "Brighton",
@@ -120,9 +120,9 @@
     },
     {
       "team": "Cagliari",
-      "attack": 0.89,
+      "attack": 0.86,
       "defence": 1.03,
-      "note": "伤停：M. Felici 伤缺；P. Mendy 停赛；R. Kofler 伤缺"
+      "note": "伤停：Kevin Carlos 伤缺；M. Felici 伤缺；P. Mendy 停赛；R. Kofler 伤缺"
     },
     {
       "team": "Celta Vigo",
@@ -156,9 +156,9 @@
     },
     {
       "team": "Elche",
-      "attack": 0.94,
-      "defence": 1.07,
-      "note": "伤停：F. Redondo 停赛；Rubén Sánchez 伤缺；T. Lemar 伤缺"
+      "attack": 0.99,
+      "defence": 1.06,
+      "note": "伤停：F. Redondo 停赛；Rubén Sánchez 伤缺"
     },
     {
       "team": "Espanyol",
@@ -204,9 +204,9 @@
     },
     {
       "team": "Hamburg",
-      "attack": 0.79,
+      "attack": 0.81,
       "defence": 1.06,
-      "note": "伤停：B. Nadir 伤缺；Kofi Jeremy Amoako 伤缺；M. Muheim 伤缺；N. Remberg 伤缺；W. Omari 伤缺；Y. Poulsen 伤缺"
+      "note": "伤停：B. Nadir 伤缺；M. Muheim 伤缺；N. Remberg 伤缺；W. Omari 伤缺；Y. Poulsen 伤缺"
     },
     {
       "team": "Hoffenheim",
@@ -288,9 +288,9 @@
     },
     {
       "team": "Manchester United",
-      "attack": 0.85,
-      "defence": 1.1,
-      "note": "伤停：Benjamin Sesko 伤缺；Carlos Baleba 伤缺；Leny Yoro 伤缺；Lisandro Martínez 伤缺；Manuel Ugarte 伤缺"
+      "attack": 0.9,
+      "defence": 1.09,
+      "note": "伤停：Benjamin Sesko 伤缺；Leny Yoro 伤缺；Lisandro Martínez 伤缺；Manuel Ugarte 伤缺"
     },
     {
       "team": "Marseille",
@@ -306,9 +306,9 @@
     },
     {
       "team": "Napoli",
-      "attack": 0.88,
+      "attack": 0.85,
       "defence": 1.18,
-      "note": "伤停：A. Buongiorno 伤缺；A. Meret 伤缺；A. Vergara 伤缺；Costantino Favasuli 伤缺；K. De Bruyne 伤缺；Luca Marianucci 伤缺"
+      "note": "伤停：A. Buongiorno 伤缺；A. Meret 伤缺；A. Vergara 伤缺；Costantino Favasuli 伤缺；Giovane 伤缺；K. De Bruyne 伤缺"
     },
     {
       "team": "Nice",
@@ -342,9 +342,9 @@
     },
     {
       "team": "Parma",
-      "attack": 0.94,
-      "defence": 1.05,
-      "note": "伤停：Diego Carlos 伤缺；G. Fabbian 停赛"
+      "attack": 0.96,
+      "defence": 1.04,
+      "note": "伤停：Diego Carlos 伤缺；S. Britschgi 伤缺"
     },
     {
       "team": "RB Leipzig",
@@ -360,9 +360,9 @@
     },
     {
       "team": "Real Betis",
-      "attack": 0.73,
-      "defence": 1.05,
-      "note": "伤停：Antony 伤缺；Dani Ceballos 伤缺；G. Lo Celso 伤缺；Pablo Fornals 伤缺"
+      "attack": 0.78,
+      "defence": 1.04,
+      "note": "伤停：Antony 伤缺；Dani Ceballos 伤缺；G. Lo Celso 伤缺"
     },
     {
       "team": "Real Madrid",
@@ -397,8 +397,8 @@
     {
       "team": "Sevilla",
       "attack": 0.93,
-      "defence": 1.06,
-      "note": "伤停：Alfon González 伤缺；José Ángel Carmona 伤缺；M. Sierra 伤缺；Marcão 伤缺；Peque Fernández 伤缺"
+      "defence": 1.04,
+      "note": "伤停：Alfon González 伤缺；José Ángel Carmona 伤缺；M. Sierra 伤缺；Peque Fernández 伤缺"
     },
     {
       "team": "Strasbourg",
@@ -420,9 +420,9 @@
     },
     {
       "team": "Torino",
-      "attack": 0.97,
+      "attack": 0.94,
       "defence": 1.06,
-      "note": "伤停：A. Cacciamani 伤缺；P. Comuzzo 停赛；Rafik Belghali 伤缺"
+      "note": "伤停：A. Cacciamani 伤缺；A. Njie 伤缺；P. Comuzzo 停赛；Rafik Belghali 伤缺"
     },
     {
       "team": "Tottenham Hotspur",

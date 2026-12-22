@@ -1,0 +1,119 @@
+{
+ "trust": "trusted",
+ "seedVersion": 2026122202,
+ "checkedAt": "2026-12-22T08:31:10+08:00",
+ "rules": [
+  {
+   "id": "R1",
+   "name": "名单归属一致",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "ESPN 公开 roster 逐名核对（241 名），其中 2 名经 ESPN 搜索二次确认；查不到且无线索的标待核；单人溯源豁免 1 名（Torino A. Njie）"
+  },
+  {
+   "id": "R2",
+   "name": "弱信号不计权",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "四类弱信号：No Eligibility / Fitness / Unknown Injury / Called Up To National Team"
+  },
+  {
+   "id": "R3",
+   "name": "条目完整、无串扰",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "判定按细则：四项非空、无相邻行串行、备注与源条目一一对应；备注未列全仅记观察项"
+  },
+  {
+   "id": "R4",
+   "name": "乘数数值合法",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "区间 + 按球员明细重算（容差 0.005）"
+  },
+  {
+   "id": "R5",
+   "name": "去重、去冲突",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": ""
+  },
+  {
+   "id": "R6",
+   "name": "版本三方一致、单调不回退",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "本地/上一版/远端三处比对，version 与 updatedAt 对账"
+  },
+  {
+   "id": "R7",
+   "name": "差异可解释",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "对比 2026122102：新增 0、消失 2、变动 29；溯源豁免 1 条：Como·attack 已溯源：源站 Como 仅 3 行：A. Lahdo · CM No Eligibility out since 3 Sept · 2 games missed；J. Addai · RW No Eligibility out since 3 Sept · 21 games missed；M. Kean · ST Leg Injury out since 4 Oct · 13 games missed。上一版 5 人中的 Jesús Rodríguez、Luis Milla 已不在源站伤停页，全页检索 Milla 命中 0、Rodríguez 仅命中 Deportivo Alavés 的 Mikel Rodríguez（https://www.samsports.io/football/injuries，2026-12-22T08:33+08:00）"
+  },
+  {
+   "id": "R8",
+   "name": "简报场次与赛程一致",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "今日无简报（本侧不产简报），R8 不适用；目录里只有过期旧简报"
+  }
+ ],
+ "observations": {
+  "note_missing": [
+   {
+    "team": "Milan",
+    "players": [
+     "Warren Bondo"
+    ]
+   },
+   {
+    "team": "Dortmund",
+    "players": [
+     "S. Inacio"
+    ]
+   },
+   {
+    "team": "Bournemouth",
+    "players": [
+     "Julián Araujo",
+     "Max Aarons",
+     "Veljko Milosavljevic"
+    ]
+   },
+   {
+    "team": "Lyon",
+    "players": [
+     "P. Šulc",
+     "T. Morton"
+    ]
+   },
+   {
+    "team": "Napoli",
+    "players": [
+     "Luca Marianucci",
+     "S. Beukema"
+    ]
+   }
+  ]
+ },
+ "log": [],
+ "gaps": [],
+ "seedGaps": [],
+ "summary": {
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "pending": 0,
+  "issueCount": 0
+ }
+}

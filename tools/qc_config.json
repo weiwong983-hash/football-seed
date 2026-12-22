@@ -95,6 +95,18 @@
       "checked_at": "2026-12-21T08:44+08:00",
       "why": "本版新增 Dovbyk（ST）、Ferguson（CDM）、Orsolini（RW）三条伤停（权重 1.0），attackImpact 合计 -0.17，0.940→0.770（Δ-0.170）与源站 7 行一致；Pobega 停赛仍在列但被 notes[:6] 截断（仅备注展示问题），非抽取错配",
       "by": "qc 侧回源核验"
+    },
+    {
+      "version": 2026122202,
+      "date": "2026-12-22",
+      "team": "Como",
+      "field": "attack",
+      "delta": 0.11,
+      "quote": "源站 Como 仅 3 行：A. Lahdo · CM No Eligibility out since 3 Sept · 2 games missed；J. Addai · RW No Eligibility out since 3 Sept · 21 games missed；M. Kean · ST Leg Injury out since 4 Oct · 13 games missed。上一版 5 人中的 Jesús Rodríguez、Luis Milla 已不在源站伤停页，全页检索 Milla 命中 0、Rodríguez 仅命中 Deportivo Alavés 的 Mikel Rodríguez",
+      "source": "https://www.samsports.io/football/injuries",
+      "checked_at": "2026-12-22T08:33+08:00",
+      "why": "Jesús Rodríguez、Luis Milla 两人从源站伤停名单消失（已复出），attackImpact 不再计入，0.750→0.860（Δ0.110）与源站只剩 3 行一致，属真实复出，非抽取错误",
+      "by": "qc 侧回源核验"
     }
   ],
   "size_floor": 10240,
@@ -304,6 +316,16 @@
       "quote": "源站行：A. Njie｜Torino · ST｜Adductor Pain｜out 4 days；ESPN 实时名册（ita.1 / team 239）33 人内无此人，同名 Alieu Njie 在 Fiorentina（ita.1 / team 109）32 人名册内",
       "source": "https://www.samsports.io/football/injuries",
       "checked_at": "2026-12-21T08:44+08:00",
+      "why": "源站把该员记在 Torino 名下，ESPN 实时名册已归 Fiorentina，属源站榜单滞后（转会未更新），非本侧抽取错配；单人影响 attack -0.03，标注不阻断，需生产侧改源站归属口径",
+      "by": "qc 侧回源+双源核验"
+    },
+    {
+      "date": "2026-12-22",
+      "team": "Torino",
+      "player": "A. Njie",
+      "quote": "源站行：A. Njie｜Torino · ST｜Adductor Pain｜out 4 days · 1 game missed；ESPN 实时名册（ita.1 / team 239）33 人内无 Njie，同名 Alieu Njie 在 Fiorentina（ita.1 / team 109）32 人名册内。12-21 已同样核验，源站连续两日未更新",
+      "source": "https://www.samsports.io/football/injuries",
+      "checked_at": "2026-12-22T08:33+08:00",
       "why": "源站把该员记在 Torino 名下，ESPN 实时名册已归 Fiorentina，属源站榜单滞后（转会未更新），非本侧抽取错配；单人影响 attack -0.03，标注不阻断，需生产侧改源站归属口径",
       "by": "qc 侧回源+双源核验"
     }

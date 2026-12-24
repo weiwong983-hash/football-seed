@@ -1,6 +1,6 @@
 {
-  "version": 2026122302,
-  "updatedAt": "2026-12-23T00:21:26.000Z",
+  "version": 2026122402,
+  "updatedAt": "2026-12-24T00:48:57.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -36,9 +36,9 @@
     },
     {
       "team": "Ath Bilbao",
-      "attack": 0.94,
-      "defence": 1.02,
-      "note": "伤停：Gorka Guruzeta 伤缺；Unai Eguíluz 伤缺"
+      "attack": 0.85,
+      "defence": 1.03,
+      "note": "伤停：Beñat Gerenabarrena 伤缺；Beñat Prados 伤缺；Gorka Guruzeta 伤缺；Ruíz de Galarreta 伤缺；Unai Eguíluz 伤缺"
     },
     {
       "team": "Atletico Madrid",
@@ -78,9 +78,9 @@
     },
     {
       "team": "Dortmund",
-      "attack": 0.92,
-      "defence": 1.16,
-      "note": "伤停：E. Can 伤缺；G. Kobel 伤缺；G. Konstantelias 伤缺；J. Lerma 伤缺；L. Reggiani 伤缺；R. Bensebaïni 伤缺"
+      "attack": 0.93,
+      "defence": 1.12,
+      "note": "伤停：E. Can 伤缺；G. Kobel 伤缺；G. Konstantelias 伤缺；J. Lerma 伤缺；L. Reggiani 伤缺；S. Inacio 伤缺"
     },
     {
       "team": "Borussia Monchengladbach",
@@ -120,9 +120,9 @@
     },
     {
       "team": "Celta Vigo",
-      "attack": 0.91,
-      "defence": 1.03,
-      "note": "伤停：Álvaro Núñez 伤缺；Iago Aspas 伤缺"
+      "attack": 0.9,
+      "defence": 1.07,
+      "note": "伤停：Álvaro Núñez 伤缺；Iago Aspas 伤缺；Sebastián Cáceres 伤缺"
     },
     {
       "team": "Chelsea",
@@ -192,9 +192,9 @@
     },
     {
       "team": "Hamburg",
-      "attack": 0.81,
+      "attack": 0.87,
       "defence": 1.06,
-      "note": "伤停：B. Nadir 伤缺；M. Muheim 伤缺；N. Remberg 伤缺；W. Omari 伤缺；Y. Poulsen 伤缺"
+      "note": "伤停：B. Nadir 伤缺；M. Muheim 伤缺；N. Remberg 伤缺；W. Omari 伤缺"
     },
     {
       "team": "Hoffenheim",
@@ -216,9 +216,9 @@
     },
     {
       "team": "Lazio",
-      "attack": 0.94,
-      "defence": 1.11,
-      "note": "伤停：A. Furlanetto 伤缺；D. Doekhi 伤缺；F. Dele-Bashiru 伤缺；Josip Sutalo 伤缺；Pedraza 伤缺"
+      "attack": 0.99,
+      "defence": 1.08,
+      "note": "伤停：A. Furlanetto 伤缺；D. Doekhi 伤缺；Josip Sutalo 伤缺"
     },
     {
       "team": "Le Havre",
@@ -264,9 +264,9 @@
     },
     {
       "team": "Lyon",
-      "attack": 0.71,
+      "attack": 0.74,
       "defence": 1.08,
-      "note": "伤停：Alejandro Gomes Rodriguez 伤缺；Clinton Mata 伤缺；J. Duranville 伤缺；L. Openda 伤缺；M. Bidstrup 伤缺；M. Ouédraogo 伤缺"
+      "note": "伤停：Alejandro Gomes Rodriguez 伤缺；Clinton Mata 伤缺；L. Openda 伤缺；M. Bidstrup 伤缺；M. Ouédraogo 伤缺；P. Šulc 伤缺"
     },
     {
       "team": "Mainz",
@@ -282,9 +282,9 @@
     },
     {
       "team": "Marseille",
-      "attack": 0.98,
-      "defence": 1.08,
-      "note": "伤停：D. Cornelius 伤缺；Emerson 伤缺"
+      "attack": 0.99,
+      "defence": 1.04,
+      "note": "伤停：D. Cornelius 伤缺"
     },
     {
       "team": "Monaco",
@@ -402,9 +402,9 @@
     },
     {
       "team": "Torino",
-      "attack": 0.94,
-      "defence": 1.02,
-      "note": "伤停：D. Zapata 伤缺；Rafik Belghali 伤缺"
+      "attack": 0.88,
+      "defence": 1.07,
+      "note": "伤停：A. Ismajli 伤缺；D. Zapata 伤缺；R. Mandragora 伤缺；Rafik Belghali 伤缺"
     },
     {
       "team": "Tottenham Hotspur",

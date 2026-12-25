@@ -1,6 +1,6 @@
 {
-  "version": 2026122402,
-  "updatedAt": "2026-12-24T00:48:57.000Z",
+  "version": 2026122502,
+  "updatedAt": "2026-12-25T00:49:19.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -78,9 +78,9 @@
     },
     {
       "team": "Dortmund",
-      "attack": 0.93,
-      "defence": 1.12,
-      "note": "伤停：E. Can 伤缺；G. Kobel 伤缺；G. Konstantelias 伤缺；J. Lerma 伤缺；L. Reggiani 伤缺；S. Inacio 伤缺"
+      "attack": 0.87,
+      "defence": 1.17,
+      "note": "伤停：E. Can 伤缺；G. Kobel 伤缺；G. Konstantelias 伤缺；J. Lerma 伤缺；J. Ryerson 停赛；L. Reggiani 伤缺"
     },
     {
       "team": "Borussia Monchengladbach",
@@ -114,9 +114,9 @@
     },
     {
       "team": "Cagliari",
-      "attack": 0.92,
-      "defence": 1.03,
-      "note": "伤停：Kevin Carlos 伤缺；M. Felici 伤缺；R. Kofler 伤缺"
+      "attack": 0.91,
+      "defence": 1.07,
+      "note": "伤停：Kevin Carlos 伤缺；M. Felici 伤缺；R. Kofler 伤缺；Y. Mina 伤缺"
     },
     {
       "team": "Celta Vigo",
@@ -144,9 +144,9 @@
     },
     {
       "team": "Eintracht Frankfurt",
-      "attack": 0.99,
-      "defence": 1.04,
-      "note": "伤停：R. Koch 伤缺"
+      "attack": 0.94,
+      "defence": 1.05,
+      "note": "伤停：R. Koch 伤缺；R. Onyedika 停赛"
     },
     {
       "team": "Espanyol",
@@ -162,9 +162,9 @@
     },
     {
       "team": "Fiorentina",
-      "attack": 1.0,
+      "attack": 0.98,
       "defence": 1.02,
-      "note": "伤停：V. Valdepenas 伤缺"
+      "note": "伤停：C. Inao OulaÃ¯ 停赛；V. Valdepenas 伤缺"
     },
     {
       "team": "Freiburg",
@@ -205,8 +205,8 @@
     {
       "team": "Inter",
       "attack": 0.94,
-      "defence": 1.07,
-      "note": "伤停：A. Diouf 伤缺；Carlos Augusto 伤缺；M. Akanji 停赛"
+      "defence": 1.05,
+      "note": "伤停：Carlos Augusto 伤缺；M. Akanji 停赛"
     },
     {
       "team": "Juventus",
@@ -372,9 +372,9 @@
     },
     {
       "team": "Sassuolo",
-      "attack": 0.93,
-      "defence": 1.03,
-      "note": "伤停：Fedde Leysen 伤缺；I. Koné 伤缺；Vasilije Adžić 伤缺"
+      "attack": 0.84,
+      "defence": 1.04,
+      "note": "伤停：D. Berardi 停赛；Fedde Leysen 伤缺；I. Koné 伤缺；Vasilije Adžić 伤缺"
     },
     {
       "team": "Sevilla",
@@ -390,9 +390,9 @@
     },
     {
       "team": "Stuttgart",
-      "attack": 0.96,
-      "defence": 1.14,
-      "note": "伤停：D. Zagadou 伤缺；J. Chabot 伤缺；L. Stergiou 伤缺；R. Hendriks 伤缺；S. Drljača 伤缺；Y. Spalt 伤缺"
+      "attack": 0.91,
+      "defence": 1.15,
+      "note": "伤停：A. Stiller 停赛；D. Zagadou 伤缺；J. Chabot 伤缺；L. Stergiou 伤缺；R. Hendriks 伤缺；S. Drljača 伤缺"
     },
     {
       "team": "Sunderland",
@@ -433,8 +433,8 @@
     {
       "team": "Valencia",
       "attack": 0.89,
-      "defence": 1.0,
-      "note": "伤停：A. Dieng 伤缺；Diego López Noguerol 伤缺；Sergi Canós Tenés 伤缺"
+      "defence": 1.02,
+      "note": "伤停：A. Dieng 伤缺；Diego López Noguerol 伤缺；Jesús Vázquez 伤缺；Sergi Canós Tenés 伤缺"
     },
     {
       "team": "Villarreal",

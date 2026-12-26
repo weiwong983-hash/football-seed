@@ -1,6 +1,6 @@
 {
-  "version": 2026122502,
-  "updatedAt": "2026-12-25T00:49:19.000Z",
+  "version": 2026122602,
+  "updatedAt": "2026-12-26T00:42:42.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -96,9 +96,9 @@
     },
     {
       "team": "Brentford",
-      "attack": 0.92,
-      "defence": 1.08,
-      "note": "伤停：Aaron Hickey 伤缺；Callum Wilson 伤缺；Nathan Collins 伤缺"
+      "attack": 0.93,
+      "defence": 1.04,
+      "note": "伤停：Aaron Hickey 伤缺；Callum Wilson 伤缺"
     },
     {
       "team": "Brest",
@@ -138,9 +138,9 @@
     },
     {
       "team": "Crystal Palace",
-      "attack": 1.0,
-      "defence": 1.02,
-      "note": "伤停：Chadi Riad 伤缺"
+      "attack": 0.99,
+      "defence": 1.06,
+      "note": "伤停：Ben Chilwell 伤缺；Chadi Riad 伤缺"
     },
     {
       "team": "Eintracht Frankfurt",
@@ -324,9 +324,9 @@
     },
     {
       "team": "Parma",
-      "attack": 0.96,
+      "attack": 0.94,
       "defence": 1.04,
-      "note": "伤停：Diego Carlos 伤缺；S. Britschgi 伤缺"
+      "note": "伤停：Diego Carlos 伤缺；P. Almqvist 伤缺；S. Britschgi 伤缺"
     },
     {
       "team": "RB Leipzig",

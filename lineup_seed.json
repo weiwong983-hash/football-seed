@@ -1,6 +1,6 @@
 {
-  "version": 2026122602,
-  "updatedAt": "2026-12-26T00:42:42.000Z",
+  "version": 2026122702,
+  "updatedAt": "2026-12-27T00:42:07.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -12,9 +12,9 @@
     },
     {
       "team": "Alaves",
-      "attack": 0.94,
+      "attack": 0.92,
       "defence": 1.04,
-      "note": "伤停：F. Garcés 伤缺；Hugo Novoa 伤缺；Mikel Rodríguez 伤缺"
+      "note": "伤停：A. Rebbach 停赛；F. Garcés 伤缺；Hugo Novoa 伤缺；Mikel Rodríguez 伤缺"
     },
     {
       "team": "Angers",
@@ -36,9 +36,9 @@
     },
     {
       "team": "Ath Bilbao",
-      "attack": 0.85,
-      "defence": 1.03,
-      "note": "伤停：Beñat Gerenabarrena 伤缺；Beñat Prados 伤缺；Gorka Guruzeta 伤缺；Ruíz de Galarreta 伤缺；Unai Eguíluz 伤缺"
+      "attack": 0.76,
+      "defence": 1.04,
+      "note": "伤停：Beñat Gerenabarrena 伤缺；Beñat Prados 伤缺；Gorka Guruzeta 伤缺；I. Williams 停赛；Ruíz de Galarreta 伤缺；Unai Eguíluz 伤缺"
     },
     {
       "team": "Atletico Madrid",
@@ -55,8 +55,8 @@
     {
       "team": "Barcelona",
       "attack": 0.77,
-      "defence": 1.05,
-      "note": "伤停：A. Christensen 伤缺；F. de Jong 伤缺；H. Abdelkarim 伤缺；Lamine Yamal 伤缺；R. Bardghji 伤缺"
+      "defence": 1.07,
+      "note": "伤停：A. Christensen 伤缺；F. de Jong 伤缺；Gerard Martín 停赛；H. Abdelkarim 伤缺；Lamine Yamal 伤缺；R. Bardghji 伤缺"
     },
     {
       "team": "Leverkusen",
@@ -96,9 +96,9 @@
     },
     {
       "team": "Brentford",
-      "attack": 0.93,
+      "attack": 0.99,
       "defence": 1.04,
-      "note": "伤停：Aaron Hickey 伤缺；Callum Wilson 伤缺"
+      "note": "伤停：Aaron Hickey 伤缺"
     },
     {
       "team": "Brest",
@@ -222,9 +222,9 @@
     },
     {
       "team": "Le Havre",
-      "attack": 0.91,
-      "defence": 1.1,
-      "note": "伤停：D. Mosengo 伤缺；F. Mambimbi 伤缺；L. Mpasi 伤缺；Stephan Zagadou 伤缺；T. Pembélé 伤缺"
+      "attack": 0.9,
+      "defence": 1.14,
+      "note": "伤停：Ahmed Touba 伤缺；D. Mosengo 伤缺；F. Mambimbi 伤缺；L. Mpasi 伤缺；Stephan Zagadou 伤缺；T. Pembélé 伤缺"
     },
     {
       "team": "Lecce",
@@ -247,8 +247,8 @@
     {
       "team": "Levante",
       "attack": 0.99,
-      "defence": 1.04,
-      "note": "伤停：Manu Sánchez 伤缺"
+      "defence": 1.06,
+      "note": "伤停：Manu Sánchez 伤缺；Nacho Pérez 停赛"
     },
     {
       "team": "Lille",
@@ -309,6 +309,12 @@
       "attack": 0.89,
       "defence": 1.04,
       "note": "伤停：Chris Wood 伤缺；James McAtee 伤缺；Murillo 停赛；Nicolás Domínguez 伤缺"
+    },
+    {
+      "team": "Osasuna",
+      "attack": 0.94,
+      "defence": 1.05,
+      "note": "伤停：Enzo Boyomo 停赛；Moncayola 停赛"
     },
     {
       "team": "Paris FC",
@@ -378,9 +384,9 @@
     },
     {
       "team": "Sevilla",
-      "attack": 0.93,
-      "defence": 1.04,
-      "note": "伤停：Alfon González 伤缺；José Ángel Carmona 伤缺；M. Sierra 伤缺；Peque Fernández 伤缺"
+      "attack": 0.88,
+      "defence": 1.05,
+      "note": "伤停：Alfon González 伤缺；José Ángel Carmona 伤缺；L. Agoumé 停赛；M. Sierra 伤缺；Peque Fernández 伤缺"
     },
     {
       "team": "Strasbourg",
@@ -403,8 +409,8 @@
     {
       "team": "Torino",
       "attack": 0.88,
-      "defence": 1.07,
-      "note": "伤停：A. Ismajli 伤缺；D. Zapata 伤缺；R. Mandragora 伤缺；Rafik Belghali 伤缺"
+      "defence": 1.09,
+      "note": "伤停：A. Ismajli 伤缺；D. Zapata 伤缺；F. Israel 伤缺；R. Mandragora 伤缺；Rafik Belghali 伤缺"
     },
     {
       "team": "Tottenham Hotspur",
@@ -438,9 +444,9 @@
     },
     {
       "team": "Villarreal",
-      "attack": 0.93,
-      "defence": 1.12,
-      "note": "伤停：Carlos Romero 停赛；Nathan Saliba 伤缺；Renato Veiga 伤缺；Sergi Cardona 停赛；T. Buchanan 伤缺"
+      "attack": 0.88,
+      "defence": 1.13,
+      "note": "伤停：Carlos Romero 停赛；Nathan Saliba 伤缺；Renato Veiga 伤缺；Santi Comesaña 停赛；Sergi Cardona 停赛；T. Buchanan 伤缺"
     },
     {
       "team": "Werder Bremen",
@@ -452,7 +458,7 @@
   "meta": {
     "competitions": {
       "epl": 13,
-      "laliga": 15,
+      "laliga": 16,
       "seriea": 17,
       "bundesliga": 14,
       "ligue1": 15

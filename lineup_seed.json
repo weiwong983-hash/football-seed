@@ -1,6 +1,6 @@
 {
-  "version": 2026122702,
-  "updatedAt": "2026-12-27T00:42:07.000Z",
+  "version": 2026122802,
+  "updatedAt": "2026-12-28T00:50:04.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -138,9 +138,9 @@
     },
     {
       "team": "Crystal Palace",
-      "attack": 0.99,
+      "attack": 0.93,
       "defence": 1.06,
-      "note": "伤停：Ben Chilwell 伤缺；Chadi Riad 伤缺"
+      "note": "伤停：Ben Chilwell 伤缺；Chadi Riad 伤缺；Jean-Philippe Mateta 伤缺"
     },
     {
       "team": "Eintracht Frankfurt",
@@ -174,9 +174,9 @@
     },
     {
       "team": "Fulham",
-      "attack": 0.92,
-      "defence": 1.08,
-      "note": "伤停：Antonee Robinson 停赛；Benjamin Lecomte 伤缺；Josh King 伤缺；Oscar Bobb 伤缺；Ryan Sessegnon 伤缺；Shea Charles 停赛"
+      "attack": 0.95,
+      "defence": 1.04,
+      "note": "伤停：Benjamin Lecomte 伤缺；Josh King 伤缺；Oscar Bobb 伤缺；Ryan Sessegnon 伤缺"
     },
     {
       "team": "Genoa",
@@ -258,9 +258,9 @@
     },
     {
       "team": "Liverpool",
-      "attack": 0.87,
+      "attack": 0.75,
       "defence": 1.06,
-      "note": "伤停：Federico Chiesa 伤缺；Hugo Ekitiké 伤缺；Virgil van Dijk 伤缺；Wataru Endo 伤缺"
+      "note": "伤停：Bradley Barcola 伤缺；Cody Gakpo 伤缺；Federico Chiesa 伤缺；Hugo Ekitiké 伤缺；Virgil van Dijk 伤缺；Wataru Endo 伤缺"
     },
     {
       "team": "Lyon",
@@ -306,9 +306,9 @@
     },
     {
       "team": "Nottingham Forest",
-      "attack": 0.89,
-      "defence": 1.04,
-      "note": "伤停：Chris Wood 伤缺；James McAtee 伤缺；Murillo 停赛；Nicolás Domínguez 伤缺"
+      "attack": 0.92,
+      "defence": 1.0,
+      "note": "伤停：Chris Wood 伤缺；James McAtee 伤缺"
     },
     {
       "team": "Osasuna",
@@ -402,15 +402,15 @@
     },
     {
       "team": "Sunderland",
-      "attack": 0.94,
-      "defence": 1.0,
-      "note": "伤停：Brian Brobbey 伤缺；Romaine Mundle 伤缺"
+      "attack": 0.93,
+      "defence": 1.04,
+      "note": "伤停：Brian Brobbey 伤缺；Omar Alderete 伤缺；Romaine Mundle 伤缺"
     },
     {
       "team": "Torino",
       "attack": 0.88,
-      "defence": 1.09,
-      "note": "伤停：A. Ismajli 伤缺；D. Zapata 伤缺；F. Israel 伤缺；R. Mandragora 伤缺；Rafik Belghali 伤缺"
+      "defence": 1.07,
+      "note": "伤停：A. Ismajli 伤缺；D. Zapata 伤缺；R. Mandragora 伤缺；Rafik Belghali 伤缺"
     },
     {
       "team": "Tottenham Hotspur",

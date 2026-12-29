@@ -1,6 +1,6 @@
 {
-  "version": 2026122802,
-  "updatedAt": "2026-12-28T00:50:04.000Z",
+  "version": 2026122902,
+  "updatedAt": "2026-12-29T00:48:12.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -276,9 +276,9 @@
     },
     {
       "team": "Manchester United",
-      "attack": 0.9,
-      "defence": 1.09,
-      "note": "伤停：Benjamin Sesko 伤缺；Leny Yoro 伤缺；Lisandro Martínez 伤缺；Manuel Ugarte 伤缺"
+      "attack": 0.92,
+      "defence": 1.01,
+      "note": "伤停：Benjamin Sesko 伤缺；Manuel Ugarte 伤缺"
     },
     {
       "team": "Marseille",

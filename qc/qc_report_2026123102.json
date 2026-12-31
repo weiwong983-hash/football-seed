@@ -1,0 +1,146 @@
+{
+ "trust": "trusted",
+ "seedVersion": 2026123102,
+ "checkedAt": "2026-12-31T08:34:02+08:00",
+ "rules": [
+  {
+   "id": "R1",
+   "name": "名单归属一致",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "ESPN 公开 roster 逐名核对（266 名），其中 1 名经 ESPN 搜索二次确认；查不到且无线索的标待核"
+  },
+  {
+   "id": "R2",
+   "name": "弱信号不计权",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "四类弱信号：No Eligibility / Fitness / Unknown Injury / Called Up To National Team"
+  },
+  {
+   "id": "R3",
+   "name": "条目完整、无串扰",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "判定按细则：四项非空、无相邻行串行、备注与源条目一一对应；备注未列全仅记观察项"
+  },
+  {
+   "id": "R4",
+   "name": "乘数数值合法",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "区间 + 按球员明细重算（容差 0.005）"
+  },
+  {
+   "id": "R5",
+   "name": "去重、去冲突",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": ""
+  },
+  {
+   "id": "R6",
+   "name": "版本三方一致、单调不回退",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "本地/上一版/远端三处比对，version 与 updatedAt 对账"
+  },
+  {
+   "id": "R7",
+   "name": "差异可解释",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "对比 2026123002：新增 2、消失 0、变动 14；溯源豁免 1 条：Brighton·attack 已溯源：源站 Brighton & Hove Albion 今日 4 行：Evan Ferguson · CF Hamstring Injury out 45 days · 4 games missed · due back in 3 days；Kaoru Mitoma · LW Ankle Injury out since 18 Jan · 50 games missed · due back in 18 days；Lewis Dunk 伤缺；Malick Yalcouyé 伤缺。上一版 2 人为 Dunk、Yalcouyé，本版新增 Ferguson(CF)、Mitoma(LW) 两名进攻位（https://www.samsports.io/football/injuries，2026-12-31T08:35+08:00）"
+  },
+  {
+   "id": "R8",
+   "name": "简报场次与赛程一致",
+   "pass": true,
+   "pending": false,
+   "issues": [],
+   "note": "今日无简报（本侧不产简报），R8 不适用；目录里只有过期旧简报"
+  }
+ ],
+ "observations": {
+  "note_missing": [
+   {
+    "team": "Milan",
+    "players": [
+     "S. Chukwueze",
+     "Warren Bondo"
+    ]
+   },
+   {
+    "team": "Dortmund",
+    "players": [
+     "S. Inacio",
+     "W. Anton"
+    ]
+   },
+   {
+    "team": "Bournemouth",
+    "players": [
+     "Max Aarons",
+     "Veljko Milosavljevic"
+    ]
+   },
+   {
+    "team": "FC Cologne",
+    "players": [
+     "R. van den Berg",
+     "Thijs Dallinga"
+    ]
+   },
+   {
+    "team": "Liverpool",
+    "players": [
+     "Virgil van Dijk",
+     "Vitezslav Jaros",
+     "Wataru Endo"
+    ]
+   },
+   {
+    "team": "Lyon",
+    "players": [
+     "T. Morton"
+    ]
+   },
+   {
+    "team": "Napoli",
+    "players": [
+     "Luca Marianucci",
+     "S. Beukema"
+    ]
+   },
+   {
+    "team": "Stuttgart",
+    "players": [
+     "Y. Spalt"
+    ]
+   },
+   {
+    "team": "Villarreal",
+    "players": [
+     "T. Buchanan"
+    ]
+   }
+  ]
+ },
+ "log": [],
+ "gaps": [],
+ "seedGaps": [],
+ "summary": {
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "pending": 0,
+  "issueCount": 0
+ }
+}

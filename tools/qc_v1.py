@@ -208,7 +208,8 @@ def name_sim(ours, entry):
     """名字相似度：缩写↔全名互相包含优先，其次编辑距离，最后姓氏+首字母。"""
     o = norm_name(ours)
     best = 0.0
-    for cand in (entry.get("short"), entry.get("full")):
+    composite = " ".join(x for x in (entry.get("first"), entry.get("last")) if x)
+    for cand in (entry.get("short"), entry.get("full"), composite):
         c = norm_name(cand)
         if not c or not o:
             continue
@@ -242,6 +243,8 @@ def _surname_match(name, entry):
         c = norm_name(cand)
         if c and tail in (c[0], c[-1]):
             return True
+    if entry.get("last") and tail in norm_name(entry["last"]):
+        return True
     return False
 
 
@@ -283,7 +286,8 @@ def global_index(cache_dir, log):
             d = load_json(p)
             for a in d.get("athletes") or []:
                 idx.append({"team": name, "league": lid,
-                            "short": a.get("shortName") or "", "full": a.get("fullName") or ""})
+                            "short": a.get("shortName") or "", "full": a.get("fullName") or "",
+                            "first": a.get("firstName") or "", "last": a.get("lastName") or ""})
     json.dump(idx, open(path, "w", encoding="utf-8"), ensure_ascii=False)
     if missing:
         log.append("名单索引跳过 %d 队：%s" % (len(missing), ",".join(missing[:3])))

@@ -119,6 +119,18 @@
       "checked_at": "2026-12-28T09:19+08:00",
       "why": "源站今日新增两名进攻位伤停（Barcola、Gakpo），attackImpact 计入人数由 4 增至 6，0.870→0.750（Δ-0.120）与源站新增行一致，属真实新增伤停，非抽取错误；ESPN 实时名册（eng.1/team 364，36 人）内确认 Barcola、Gakpo 均属 Liverpool，归属无误",
       "by": "qc 侧回源核验"
+    },
+    {
+      "version": 2026123101,
+      "date": "2026-12-31",
+      "team": "Brighton",
+      "field": "attack",
+      "delta": 0.15,
+      "quote": "源站 Brighton & Hove Albion 今日 4 行：Evan Ferguson · CF Hamstring Injury out 45 days · 4 games missed · due back in 3 days；Kaoru Mitoma · LW Ankle Injury out since 18 Jan · 50 games missed · due back in 18 days；Lewis Dunk 伤缺；Malick Yalcouyé 伤缺。上一版 2 人为 Dunk、Yalcouyé，本版新增 Ferguson(CF)、Mitoma(LW) 两名进攻位",
+      "source": "https://www.samsports.io/football/injuries",
+      "checked_at": "2026-12-31T08:35+08:00",
+      "why": "源站今日新增两名进攻位伤停（Ferguson、Mitoma），attackImpact 计入人数由 2 增至 4，0.970→0.820（Δ-0.150）与源站新增行一致，属真实新增伤停，非抽取错误；ESPN 实时名册（eng.1/team 331，35 人）内确认 Ferguson、Mitoma 均属 Brighton，归属无误",
+      "by": "qc 侧回源核验"
     }
   ],
   "size_floor": 10240,

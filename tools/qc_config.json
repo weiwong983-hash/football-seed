@@ -131,6 +131,18 @@
       "checked_at": "2026-12-31T08:35+08:00",
       "why": "源站今日新增两名进攻位伤停（Ferguson、Mitoma），attackImpact 计入人数由 2 增至 4，0.970→0.820（Δ-0.150）与源站新增行一致，属真实新增伤停，非抽取错误；ESPN 实时名册（eng.1/team 331，35 人）内确认 Ferguson、Mitoma 均属 Brighton，归属无误",
       "by": "qc 侧回源核验"
+    },
+    {
+      "version": 2027010102,
+      "date": "2027-01-01",
+      "team": "Liverpool",
+      "field": "attack",
+      "delta": 0.11,
+      "quote": "源站 Liverpool 今日 7 行：Cody Gakpo · LW；Conor Bradley · RB；Federico Chiesa · ST；Hugo Ekitiké · ST；Virgil van Dijk · CB；Vitezslav Jaros · GK；Wataru Endo · CM。上一版 6 人为 Bradley Barcola、Cody Gakpo、Conor Bradley、Federico Chiesa、Hugo Ekitiké、Ryan Gravenberch；本版 Barcola(LW)、Gravenberch(CM) 已复出离榜，新增 van Dijk(CB)、Jaros(GK)、Endo(CM) 防守/中场位",
+      "source": "https://www.samsports.io/football/injuries",
+      "checked_at": "2027-01-01T08:37+08:00",
+      "why": "进攻位伤停由 Barcola、Gakpo、Chiesa、Ekitiké、Gravenberch 等减至 Gakpo、Chiesa、Ekitiké 等，进攻影响人数下降，attack 0.690→0.800（Δ+0.110）与源站复出/新增行一致，属真实状态变化，非抽取错误；ESPN 实时名册（eng.1/team 364，36 人）内确认 van Dijk、Jaros、Endo、Gakpo、Bradley、Chiesa、Ekitiké 均属 Liverpool，Barcola、Gravenberch 仍在册但今日不在伤停榜，归属无误",
+      "by": "qc 侧回源核验"
     }
   ],
   "size_floor": 10240,

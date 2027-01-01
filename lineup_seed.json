@@ -1,6 +1,6 @@
 {
-  "version": 2026123102,
-  "updatedAt": "2026-12-31T00:33:05.000Z",
+  "version": 2027010102,
+  "updatedAt": "2027-01-01T00:30:57.000Z",
   "source": "cloud:daily-refresh",
   "note": "全量快照：本文件列出的队就是当前有伤停影响的全部；没列出的队视为无影响",
   "items": [
@@ -30,15 +30,9 @@
     },
     {
       "team": "Aston Villa",
-      "attack": 0.9,
-      "defence": 1.02,
-      "note": "伤停：Amadou Onana 伤缺；João Gomes 停赛"
-    },
-    {
-      "team": "Atalanta",
-      "attack": 1.0,
-      "defence": 1.04,
-      "note": "伤停：M. Carnesecchi 伤缺"
+      "attack": 0.95,
+      "defence": 1.01,
+      "note": "伤停：Amadou Onana 伤缺"
     },
     {
       "team": "Ath Bilbao",
@@ -66,9 +60,9 @@
     },
     {
       "team": "Leverkusen",
-      "attack": 0.83,
-      "defence": 1.08,
-      "note": "伤停：K. Eichhorn 伤缺；M. Terrier 伤缺；R. Andrich 伤缺；T. Oermann 伤缺；V. Boniface 伤缺"
+      "attack": 0.84,
+      "defence": 1.02,
+      "note": "伤停：K. Eichhorn 伤缺；M. Terrier 伤缺；V. Boniface 伤缺"
     },
     {
       "team": "Bayern Munich",
@@ -85,8 +79,8 @@
     {
       "team": "Dortmund",
       "attack": 0.87,
-      "defence": 1.17,
-      "note": "伤停：E. Can 伤缺；G. Kobel 伤缺；G. Konstantelias 伤缺；J. Lerma 伤缺；J. Ryerson 停赛；L. Reggiani 伤缺"
+      "defence": 1.11,
+      "note": "伤停：E. Can 伤缺；G. Konstantelias 伤缺；J. Lerma 伤缺；J. Ryerson 停赛；L. Reggiani 伤缺；S. Inacio 伤缺"
     },
     {
       "team": "Borussia Monchengladbach",
@@ -126,15 +120,15 @@
     },
     {
       "team": "Celta Vigo",
-      "attack": 0.9,
-      "defence": 1.07,
-      "note": "伤停：Álvaro Núñez 伤缺；Iago Aspas 伤缺；Sebastián Cáceres 伤缺"
+      "attack": 0.89,
+      "defence": 1.11,
+      "note": "伤停：Álvaro Núñez 伤缺；C. Starfelt 伤缺；Iago Aspas 伤缺；Sebastián Cáceres 伤缺"
     },
     {
       "team": "Chelsea",
       "attack": 0.95,
-      "defence": 1.1,
-      "note": "伤停：Aarón Anselmino 伤缺；Emmanuel Emegha 伤缺；Jorrel Hato 伤缺；Reece James 伤缺"
+      "defence": 1.12,
+      "note": "伤停：Aarón Anselmino 伤缺；Emmanuel Emegha 伤缺；Jorrel Hato 伤缺；Marco Palestra 伤缺；Reece James 伤缺"
     },
     {
       "team": "Como",
@@ -169,20 +163,14 @@
     {
       "team": "FC Cologne",
       "attack": 0.77,
-      "defence": 1.11,
-      "note": "伤停：A. Castro-Montes 伤缺；E. Skhiri 伤缺；Imad Rondic 伤缺；J. Schmied 伤缺；M. Schwäbe 伤缺；R. Ache 伤缺"
+      "defence": 1.05,
+      "note": "伤停：A. Castro-Montes 伤缺；E. Skhiri 伤缺；Imad Rondic 伤缺；R. Ache 伤缺；R. van den Berg 伤缺；Thijs Dallinga 伤缺"
     },
     {
       "team": "Fiorentina",
       "attack": 0.98,
-      "defence": 1.04,
-      "note": "伤停：C. Inao OulaÃ¯ 停赛；F. Parisi 伤缺；V. Valdepenas 伤缺"
-    },
-    {
-      "team": "Freiburg",
-      "attack": 0.97,
-      "defence": 1.0,
-      "note": "伤停：D. Scherhant 伤缺"
+      "defence": 1.02,
+      "note": "伤停：C. Inao OulaÃ¯ 停赛；V. Valdepenas 伤缺"
     },
     {
       "team": "Fulham",
@@ -204,9 +192,9 @@
     },
     {
       "team": "Hamburg",
-      "attack": 0.87,
+      "attack": 0.89,
       "defence": 1.06,
-      "note": "伤停：B. Nadir 伤缺；M. Muheim 伤缺；N. Remberg 伤缺；W. Omari 伤缺"
+      "note": "伤停：M. Muheim 伤缺；N. Remberg 伤缺；W. Omari 伤缺"
     },
     {
       "team": "Hoffenheim",
@@ -222,9 +210,9 @@
     },
     {
       "team": "Juventus",
-      "attack": 0.8,
-      "defence": 1.08,
-      "note": "伤停：J. Cabal 伤缺；K. Thuram 伤缺；K. Yıldız 伤缺；Kamil Grabara 伤缺；M. Locatelli 伤缺"
+      "attack": 0.88,
+      "defence": 1.06,
+      "note": "伤停：J. Cabal 伤缺；K. Thuram 伤缺；Kamil Grabara 伤缺；M. Locatelli 伤缺"
     },
     {
       "team": "Lazio",
@@ -270,15 +258,15 @@
     },
     {
       "team": "Liverpool",
-      "attack": 0.69,
-      "defence": 1.13,
-      "note": "伤停：Bradley Barcola 伤缺；Cody Gakpo 伤缺；Conor Bradley 伤缺；Federico Chiesa 伤缺；Hugo Ekitiké 伤缺；Ryan Gravenberch 伤缺"
+      "attack": 0.8,
+      "defence": 1.12,
+      "note": "伤停：Cody Gakpo 伤缺；Conor Bradley 伤缺；Federico Chiesa 伤缺；Hugo Ekitiké 伤缺；Virgil van Dijk 伤缺；Vitezslav Jaros 伤缺"
     },
     {
       "team": "Lyon",
-      "attack": 0.74,
+      "attack": 0.77,
       "defence": 1.08,
-      "note": "伤停：Alejandro Gomes Rodriguez 伤缺；Clinton Mata 伤缺；L. Openda 伤缺；M. Bidstrup 伤缺；M. Ouédraogo 伤缺；P. Šulc 伤缺"
+      "note": "伤停：Clinton Mata 伤缺；L. Openda 伤缺；M. Bidstrup 伤缺；M. Ouédraogo 伤缺；P. Šulc 伤缺；T. Morton 伤缺"
     },
     {
       "team": "Mainz",
@@ -307,8 +295,8 @@
     {
       "team": "Napoli",
       "attack": 0.85,
-      "defence": 1.18,
-      "note": "伤停：A. Buongiorno 伤缺；A. Meret 伤缺；A. Vergara 伤缺；Costantino Favasuli 伤缺；Giovane 伤缺；K. De Bruyne 伤缺"
+      "defence": 1.14,
+      "note": "伤停：A. Buongiorno 伤缺；A. Meret 伤缺；A. Vergara 伤缺；Giovane 伤缺；K. De Bruyne 伤缺；S. Beukema 伤缺"
     },
     {
       "team": "Nice",
@@ -396,21 +384,21 @@
     },
     {
       "team": "Sevilla",
-      "attack": 0.88,
+      "attack": 0.9,
       "defence": 1.05,
-      "note": "伤停：Alfon González 伤缺；José Ángel Carmona 伤缺；L. Agoumé 停赛；M. Sierra 伤缺；Peque Fernández 伤缺"
+      "note": "伤停：Alfon González 伤缺；José Ángel Carmona 伤缺；L. Agoumé 停赛；Peque Fernández 伤缺"
     },
     {
       "team": "Strasbourg",
-      "attack": 0.84,
+      "attack": 0.9,
       "defence": 1.03,
-      "note": "伤停：Dário Essugo 伤缺；Fabio Amadu Uri Baldé 伤缺；G. Antwi 伤缺；I. Doukouré 伤缺；J. Panichelli 伤缺"
+      "note": "伤停：Dário Essugo 伤缺；Fabio Amadu Uri Baldé 伤缺；G. Antwi 伤缺；I. Doukouré 伤缺"
     },
     {
       "team": "Stuttgart",
-      "attack": 0.91,
-      "defence": 1.15,
-      "note": "伤停：A. Stiller 停赛；D. Zagadou 伤缺；J. Chabot 伤缺；L. Stergiou 伤缺；R. Hendriks 伤缺；S. Drljača 伤缺"
+      "attack": 0.92,
+      "defence": 1.11,
+      "note": "伤停：A. Stiller 停赛；D. Zagadou 伤缺；L. Stergiou 伤缺；R. Hendriks 伤缺；S. Drljača 伤缺；Y. Spalt 伤缺"
     },
     {
       "team": "Sunderland",
@@ -444,9 +432,9 @@
     },
     {
       "team": "Union Berlin",
-      "attack": 0.97,
-      "defence": 1.16,
-      "note": "伤停：Andrik Markgraf 伤缺；Felix Uduokhai 伤缺；J. Juranović 伤缺；R. Skov 伤缺；S. Nsoki 伤缺"
+      "attack": 0.98,
+      "defence": 1.12,
+      "note": "伤停：Andrik Markgraf 伤缺；Felix Uduokhai 伤缺；R. Skov 伤缺；S. Nsoki 伤缺"
     },
     {
       "team": "Valencia",
@@ -471,8 +459,8 @@
     "competitions": {
       "epl": 14,
       "laliga": 17,
-      "seriea": 17,
-      "bundesliga": 14,
+      "seriea": 16,
+      "bundesliga": 13,
       "ligue1": 15
     },
     "competitionsIncluded": [
